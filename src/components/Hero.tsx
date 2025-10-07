@@ -47,7 +47,7 @@ const Hero = ({ currentLang }: HeroProps) => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 lg:px-12 text-center pt-20">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold mb-6 tracking-tight">
+          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light mb-6 tracking-[0.2em] uppercase">
             {t.title}
           </h1>
           <p className="font-display text-2xl md:text-3xl lg:text-4xl font-light mb-8 text-muted-foreground">
