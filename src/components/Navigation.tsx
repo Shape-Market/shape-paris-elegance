@@ -61,12 +61,15 @@ const Navigation = ({ currentLang, onLanguageChange }: NavigationProps) => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#home" className="flex items-center">
+          <a href="#home" className="flex items-center gap-4">
             <img 
               src={logo} 
               alt="Shape Market" 
               className="h-12 w-auto"
             />
+            <span className="font-serif text-xl font-light tracking-[0.2em] uppercase">
+              SHAPE MARKET
+            </span>
           </a>
 
           {/* Desktop Navigation */}
