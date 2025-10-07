@@ -30,31 +30,31 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       title: "Notre Expertise",
       subtitle: "Excellence & Tradition",
       stats: [
-        { number: "50+", label: "Années d'Expérience" },
-        { number: "100%", label: "Artisanat Français" },
-        { number: "15", label: "Artisans Experts" }
+        { number: "15+", label: "Années d'Expérience" },
+        { number: "100%", label: "Verticalisé" },
+        { number: "Paris", label: "Atelier" }
       ],
-      description: "Notre atelier parisien perpétue une tradition d'excellence depuis plus de cinq décennies. Chaque création reflète notre engagement envers la qualité, le raffinement et l'innovation."
+      description: "Avec plus de 15 ans dans la mode haut de gamme, Shape Market est entièrement verticalisé — de la conception à la production — garantissant un contrôle qualité complet."
     },
     en: {
       title: "Our Expertise",
       subtitle: "Excellence & Tradition",
       stats: [
-        { number: "50+", label: "Years of Experience" },
-        { number: "100%", label: "French Craftsmanship" },
-        { number: "15", label: "Expert Artisans" }
+        { number: "15+", label: "Years of Experience" },
+        { number: "100%", label: "Verticalized" },
+        { number: "Paris", label: "Workshop" }
       ],
-      description: "Our Parisian workshop has perpetuated a tradition of excellence for over five decades. Each creation reflects our commitment to quality, refinement, and innovation."
+      description: "With over 15 years in high-end fashion, Shape Market is entirely verticalized — from design to production — ensuring complete quality control."
     },
     es: {
       title: "Nuestra Experiencia",
       subtitle: "Excelencia y Tradición",
       stats: [
-        { number: "50+", label: "Años de Experiencia" },
-        { number: "100%", label: "Artesanía Francesa" },
-        { number: "15", label: "Artesanos Expertos" }
+        { number: "15+", label: "Años de Experiencia" },
+        { number: "100%", label: "Verticalizado" },
+        { number: "París", label: "Taller" }
       ],
-      description: "Nuestro taller parisino perpetúa una tradición de excelencia desde hace más de cinco décadas. Cada creación refleja nuestro compromiso con la calidad, el refinamiento y la innovación."
+      description: "Con más de 15 años en moda de alta gama, Shape Market está completamente verticalizado — desde el diseño hasta la producción — garantizando un control de calidad completo."
     }
   };
 

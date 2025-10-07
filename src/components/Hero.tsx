@@ -14,19 +14,19 @@ const Hero = ({ currentLang }: HeroProps) => {
 
   const translations = {
     fr: {
-      title: "L'Excellence Parisienne",
-      subtitle: "Artisanat de Luxe pour Femmes",
-      description: "Découvrez notre savoir-faire unique dans la confection de vêtements d'exception"
+      title: "Shape Market",
+      subtitle: "L'Essence de l'Élégance Parisienne",
+      description: "Mode de luxe pour femmes, née à Paris et façonnée avec savoir-faire"
     },
     en: {
-      title: "Parisian Excellence",
-      subtitle: "Luxury Craftsmanship for Women",
-      description: "Discover our unique expertise in creating exceptional garments"
+      title: "Shape Market",
+      subtitle: "The Essence of Parisian Elegance",
+      description: "Luxury fashion for women, born in Paris and crafted with savoir-faire"
     },
     es: {
-      title: "Excelencia Parisina",
-      subtitle: "Artesanía de Lujo para Mujeres",
-      description: "Descubra nuestra experiencia única en la creación de prendas excepcionales"
+      title: "Shape Market",
+      subtitle: "La Esencia de la Elegancia Parisina",
+      description: "Moda de lujo para mujeres, nacida en París y elaborada con savoir-faire"
     }
   };
 

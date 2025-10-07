@@ -31,6 +31,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
   const translations = {
     fr: {
       title: "Notre Sélection",
+      subtitle: "Une sélection de pièces contemporaines et intemporelles — toujours en phase avec le présent",
       categories: [
         {
           name: "Double Face",
@@ -51,6 +52,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
     },
     en: {
       title: "Our Selection",
+      subtitle: "A selection of contemporary, timeless garments — always in tune with the present",
       categories: [
         {
           name: "Double Face",
@@ -71,6 +73,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
     },
     es: {
       title: "Nuestra Selección",
+      subtitle: "Una selección de prendas contemporáneas y atemporales — siempre en sintonía con el presente",
       categories: [
         {
           name: "Doble Cara",
@@ -101,9 +104,14 @@ const Selection = ({ currentLang }: SelectionProps) => {
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-20 text-center">
-            {t.title}
-          </h2>
+          <div className="text-center mb-20">
+            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+              {t.title}
+            </h2>
+            <p className="font-display text-xl md:text-2xl text-muted-foreground font-light max-w-4xl mx-auto">
+              {t.subtitle}
+            </p>
+          </div>
 
           <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
             {t.categories.map((category, index) => (

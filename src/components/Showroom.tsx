@@ -30,7 +30,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
   const translations = {
     fr: {
       title: "Notre Showroom",
-      subtitle: "Au Cœur de Paris",
+      subtitle: "Au cœur de Paris, notre showroom incarne le pouls créatif et l'excellence artisanale de la ville",
       address: "123 Rue du Faubourg Saint-Honoré",
       city: "75008 Paris, France",
       hours: "Lun - Sam: 10h - 19h",
@@ -44,7 +44,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
     },
     en: {
       title: "Our Showroom",
-      subtitle: "In the Heart of Paris",
+      subtitle: "In the heart of Paris, our showroom embodies the city's creative pulse and craftsmanship excellence",
       address: "123 Rue du Faubourg Saint-Honoré",
       city: "75008 Paris, France",
       hours: "Mon - Sat: 10am - 7pm",
@@ -58,7 +58,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
     },
     es: {
       title: "Nuestro Showroom",
-      subtitle: "En el Corazón de París",
+      subtitle: "En el corazón de París, nuestro showroom encarna el pulso creativo y la excelencia artesanal de la ciudad",
       address: "123 Rue du Faubourg Saint-Honoré",
       city: "75008 París, Francia",
       hours: "Lun - Sáb: 10h - 19h",

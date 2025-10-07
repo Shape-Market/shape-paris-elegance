@@ -29,7 +29,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     fr: {
       title: "Savoir-Faire",
       subtitle: "L'Art de la Confection",
-      description: "Chaque pièce est le fruit d'une expertise transmise de génération en génération. Nos artisans parisiens maîtrisent les techniques ancestrales pour créer des vêtements d'exception qui transcendent les modes éphémères.",
+      description: "Chaque pièce que nous créons incarne le savoir-faire français — précision, patience et passion.",
       points: [
         "Couture main traditionnelle",
         "Sélection rigoureuse des matières",
@@ -40,7 +40,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     en: {
       title: "Savoir-Faire",
       subtitle: "The Art of Craftsmanship",
-      description: "Each piece is the result of expertise passed down through generations. Our Parisian artisans master ancestral techniques to create exceptional garments that transcend fleeting trends.",
+      description: "Every piece we create embodies French savoir-faire — precision, patience, and passion.",
       points: [
         "Traditional hand sewing",
         "Rigorous material selection",
@@ -51,7 +51,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     es: {
       title: "Saber Hacer",
       subtitle: "El Arte de la Confección",
-      description: "Cada pieza es el resultado de una experiencia transmitida de generación en generación. Nuestros artesanos parisinos dominan las técnicas ancestrales para crear prendas excepcionales que trascienden las modas efímeras.",
+      description: "Cada pieza que creamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
       points: [
         "Costura a mano tradicional",
         "Selección rigurosa de materiales",
