@@ -32,7 +32,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contactez-Nous",
       subtitle: "Pour rendez-vous, collaborations ou demandes — nous vous accueillons dans notre showroom parisien",
       email: "contact@shapemarket.fr",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       address: "123 Rue du Faubourg Saint-Honoré, Paris",
       cta: "Prendre Rendez-vous"
     },
@@ -40,7 +40,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contact Us",
       subtitle: "For appointments, collaborations, or inquiries — we welcome you to our Paris showroom",
       email: "contact@shapemarket.fr",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       address: "123 Rue du Faubourg Saint-Honoré, Paris",
       cta: "Book an Appointment"
     },
@@ -48,7 +48,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contáctenos",
       subtitle: "Para citas, colaboraciones o consultas — le damos la bienvenida a nuestro showroom de París",
       email: "contact@shapemarket.fr",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       address: "123 Rue du Faubourg Saint-Honoré, París",
       cta: "Reservar Cita"
     }
