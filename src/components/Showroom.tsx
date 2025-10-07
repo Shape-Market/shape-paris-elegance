@@ -31,43 +31,43 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
     fr: {
       title: "Notre Showroom",
       subtitle: "Au cœur de Paris, notre showroom incarne le pouls créatif et l'excellence artisanale de la ville",
-      address: "123 Rue du Faubourg Saint-Honoré",
-      city: "75008 Paris, France",
+      address: "110 Rue Réaumur",
+      city: "75002 Paris, France",
       hours: "Lun - Sam: 10h - 19h",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       appointmentLabel: "Sur Rendez-vous",
       details: [
-        { icon: MapPin, text: "123 Rue du Faubourg Saint-Honoré, 75008 Paris" },
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
-        { icon: Phone, text: "+33 1 42 66 00 00" }
+        { icon: Phone, text: "+33 6 68 11 98 81" }
       ]
     },
     en: {
       title: "Our Showroom",
       subtitle: "In the heart of Paris, our showroom embodies the city's creative pulse and craftsmanship excellence",
-      address: "123 Rue du Faubourg Saint-Honoré",
-      city: "75008 Paris, France",
+      address: "110 Rue Réaumur",
+      city: "75002 Paris, France",
       hours: "Mon - Sat: 10am - 7pm",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       appointmentLabel: "By Appointment",
       details: [
-        { icon: MapPin, text: "123 Rue du Faubourg Saint-Honoré, 75008 Paris" },
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
-        { icon: Phone, text: "+33 1 42 66 00 00" }
+        { icon: Phone, text: "+33 6 68 11 98 81" }
       ]
     },
     es: {
       title: "Nuestro Showroom",
       subtitle: "En el corazón de París, nuestro showroom encarna el pulso creativo y la excelencia artesanal de la ciudad",
-      address: "123 Rue du Faubourg Saint-Honoré",
-      city: "75008 París, Francia",
+      address: "110 Rue Réaumur",
+      city: "75002 París, Francia",
       hours: "Lun - Sáb: 10h - 19h",
-      phone: "+33 1 42 66 00 00",
+      phone: "+33 6 68 11 98 81",
       appointmentLabel: "Con Cita Previa",
       details: [
-        { icon: MapPin, text: "123 Rue du Faubourg Saint-Honoré, 75008 París" },
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
-        { icon: Phone, text: "+33 1 42 66 00 00" }
+        { icon: Phone, text: "+33 6 68 11 98 81" }
       ]
     }
   };

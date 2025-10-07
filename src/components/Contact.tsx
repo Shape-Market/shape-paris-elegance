@@ -33,7 +33,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Pour rendez-vous, collaborations ou demandes — nous vous accueillons dans notre showroom parisien",
       email: "contact@shapemarket.fr",
       phone: "+33 6 68 11 98 81",
-      address: "123 Rue du Faubourg Saint-Honoré, Paris",
+      address: "110 Rue Réaumur, 75002 Paris",
       cta: "Prendre Rendez-vous"
     },
     en: {
@@ -41,7 +41,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "For appointments, collaborations, or inquiries — we welcome you to our Paris showroom",
       email: "contact@shapemarket.fr",
       phone: "+33 6 68 11 98 81",
-      address: "123 Rue du Faubourg Saint-Honoré, Paris",
+      address: "110 Rue Réaumur, 75002 Paris",
       cta: "Book an Appointment"
     },
     es: {
@@ -49,7 +49,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Para citas, colaboraciones o consultas — le damos la bienvenida a nuestro showroom de París",
       email: "contact@shapemarket.fr",
       phone: "+33 6 68 11 98 81",
-      address: "123 Rue du Faubourg Saint-Honoré, París",
+      address: "110 Rue Réaumur, 75002 París",
       cta: "Reservar Cita"
     }
   };
