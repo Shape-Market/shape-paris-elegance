@@ -29,7 +29,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     fr: {
       title: "Savoir-Faire",
       subtitle: "L'Art de la Confection",
-      description: "Chaque pièce que nous créons incarne le savoir-faire français — précision, patience et passion.",
+      description: "Chaque pièce que nous développons incarne le savoir-faire français — précision, patience et passion.",
       points: [
         "Couture main traditionnelle",
         "Sélection rigoureuse des matières",
@@ -40,7 +40,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     en: {
       title: "Savoir-Faire",
       subtitle: "The Art of Craftsmanship",
-      description: "Every piece we create embodies French savoir-faire — precision, patience, and passion.",
+      description: "Every piece we develop embodies French savoir-faire — precision, patience, and passion.",
       points: [
         "Traditional hand sewing",
         "Rigorous material selection",
@@ -51,7 +51,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     es: {
       title: "Saber Hacer",
       subtitle: "El Arte de la Confección",
-      description: "Cada pieza que creamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
+      description: "Cada pieza que desarrollamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
       points: [
         "Costura a mano tradicional",
         "Selección rigurosa de materiales",
