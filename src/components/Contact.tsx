@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import { Mail, MapPin } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 interface ContactProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -32,22 +31,19 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contactez-Nous",
       subtitle: "Pour rendez-vous, collaborations ou demandes — nous vous accueillons dans notre showroom parisien",
       email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 Paris",
-      cta: "Prendre Rendez-vous"
+      address: "110 Rue Réaumur, 75002 Paris"
     },
     en: {
       title: "Contact Us",
       subtitle: "For appointments, collaborations, or inquiries — we welcome you to our Paris showroom",
       email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 Paris",
-      cta: "Book an Appointment"
+      address: "110 Rue Réaumur, 75002 Paris"
     },
     es: {
       title: "Contáctenos",
       subtitle: "Para citas, colaboraciones o consultas — le damos la bienvenida a nuestro showroom de París",
       email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 París",
-      cta: "Reservar Cita"
+      address: "110 Rue Réaumur, 75002 París"
     }
   };
 
@@ -76,7 +72,7 @@ const Contact = ({ currentLang }: ContactProps) => {
           </div>
 
           <div className="max-w-3xl mx-auto">
-            <div className="space-y-8 mb-12">
+            <div className="space-y-8">
               {contactMethods.map((method, index) => (
                 <a
                   key={index}
@@ -88,15 +84,6 @@ const Contact = ({ currentLang }: ContactProps) => {
                   <span className="font-body text-lg">{method.label}</span>
                 </a>
               ))}
-            </div>
-
-            <div className="text-center">
-              <Button 
-                size="lg"
-                className="font-body text-base px-12 py-6 h-auto"
-              >
-                {t.cta}
-              </Button>
             </div>
           </div>
         </div>
