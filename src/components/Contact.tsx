@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface ContactProps {
@@ -32,7 +32,6 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contactez-Nous",
       subtitle: "Pour rendez-vous, collaborations ou demandes — nous vous accueillons dans notre showroom parisien",
       email: "contact@shapemarket.fr",
-      phone: "+33 6 68 11 98 81",
       address: "110 Rue Réaumur, 75002 Paris",
       cta: "Prendre Rendez-vous"
     },
@@ -40,7 +39,6 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contact Us",
       subtitle: "For appointments, collaborations, or inquiries — we welcome you to our Paris showroom",
       email: "contact@shapemarket.fr",
-      phone: "+33 6 68 11 98 81",
       address: "110 Rue Réaumur, 75002 Paris",
       cta: "Book an Appointment"
     },
@@ -48,7 +46,6 @@ const Contact = ({ currentLang }: ContactProps) => {
       title: "Contáctenos",
       subtitle: "Para citas, colaboraciones o consultas — le damos la bienvenida a nuestro showroom de París",
       email: "contact@shapemarket.fr",
-      phone: "+33 6 68 11 98 81",
       address: "110 Rue Réaumur, 75002 París",
       cta: "Reservar Cita"
     }
@@ -58,7 +55,6 @@ const Contact = ({ currentLang }: ContactProps) => {
 
   const contactMethods = [
     { icon: Mail, label: t.email, href: `mailto:${t.email}` },
-    { icon: Phone, label: t.phone, href: `tel:${t.phone}` },
     { icon: MapPin, label: t.address, href: "#showroom" }
   ];
 

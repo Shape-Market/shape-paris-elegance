@@ -34,7 +34,6 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Lun - Sam: 10h - 19h",
-      phone: "contact@shapemarket.fr",
       appointmentLabel: "Sur Rendez-vous",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
@@ -48,7 +47,6 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Mon - Sat: 10am - 7pm",
-      phone: "contact@shapemarket.fr",
       appointmentLabel: "By Appointment",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
@@ -62,7 +60,6 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 París, Francia",
       hours: "Lun - Sáb: 10h - 19h",
-      phone: "contact@shapemarket.fr",
       appointmentLabel: "Con Cita Previa",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
