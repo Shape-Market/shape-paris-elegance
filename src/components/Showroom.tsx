@@ -34,12 +34,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Lun - Sam: 10h - 19h",
-      phone: "+33 6 68 11 98 81",
+      phone: "+33 7 63 74 80 20",
       appointmentLabel: "Sur Rendez-vous",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
-        { icon: Phone, text: "+33 6 68 11 98 81" }
+        { icon: Phone, text: "+33 7 63 74 80 20" }
       ]
     },
     en: {
@@ -48,12 +48,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Mon - Sat: 10am - 7pm",
-      phone: "+33 6 68 11 98 81",
+      phone: "+33 7 63 74 80 20",
       appointmentLabel: "By Appointment",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
-        { icon: Phone, text: "+33 6 68 11 98 81" }
+        { icon: Phone, text: "+33 7 63 74 80 20" }
       ]
     },
     es: {
@@ -62,12 +62,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 París, Francia",
       hours: "Lun - Sáb: 10h - 19h",
-      phone: "+33 6 68 11 98 81",
+      phone: "+33 7 63 74 80 20",
       appointmentLabel: "Con Cita Previa",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
-        { icon: Phone, text: "+33 6 68 11 98 81" }
+        { icon: Phone, text: "+33 7 63 74 80 20" }
       ]
     }
   };
