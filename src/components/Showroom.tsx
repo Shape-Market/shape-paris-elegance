@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { MapPin, Clock, Phone } from "lucide-react";
+import { MapPin, Clock, Mail } from "lucide-react";
 import parisImage from "@/assets/paris-location.jpg";
 
 interface ShowroomProps {
@@ -34,12 +34,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Lun - Sam: 10h - 19h",
-      phone: "+33 7 63 74 80 20",
+      phone: "contact@shapemarket.fr",
       appointmentLabel: "Sur Rendez-vous",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
-        { icon: Phone, text: "+33 7 63 74 80 20" }
+        { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
     en: {
@@ -48,12 +48,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
       hours: "Mon - Sat: 10am - 7pm",
-      phone: "+33 7 63 74 80 20",
+      phone: "contact@shapemarket.fr",
       appointmentLabel: "By Appointment",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
-        { icon: Phone, text: "+33 7 63 74 80 20" }
+        { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
     es: {
@@ -62,12 +62,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       address: "110 Rue Réaumur",
       city: "75002 París, Francia",
       hours: "Lun - Sáb: 10h - 19h",
-      phone: "+33 7 63 74 80 20",
+      phone: "contact@shapemarket.fr",
       appointmentLabel: "Con Cita Previa",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
-        { icon: Phone, text: "+33 7 63 74 80 20" }
+        { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }
   };
