@@ -15,17 +15,17 @@ const Hero = ({ currentLang }: HeroProps) => {
   const translations = {
     fr: {
       title: "Shape Market",
-      subtitle: "L'Essence de l'Élégance Parisienne",
+      subtitle: "Bureau de Développement de Produits à Paris",
       description: "Mode de luxe pour femmes, née à Paris et façonnée avec savoir-faire"
     },
     en: {
       title: "Shape Market",
-      subtitle: "The Essence of Parisian Elegance",
+      subtitle: "Product Development Office in Paris",
       description: "Luxury fashion for women, born in Paris and crafted with savoir-faire"
     },
     es: {
       title: "Shape Market",
-      subtitle: "La Esencia de la Elegancia Parisina",
+      subtitle: "Oficina de Desarrollo de Productos en París",
       description: "Moda de lujo para mujeres, nacida en París y elaborada con savoir-faire"
     }
   };
