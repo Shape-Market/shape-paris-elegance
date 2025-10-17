@@ -32,15 +32,15 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
   const translations = {
     fr: {
       title: "À propos",
-      text: "Un service complet de conception de mode et de maille offrant des solutions end to end, du concept initial à la production finale. L'expertise en tendances, tissus et technologies garantit la création de vêtements uniques et de haute qualité."
+      text: "Un studio showroom parisien qui présente une sélection de produits innovants et intéressants, en parfaite adéquation avec les tendances du moment. Une approche unique alliant vision créative et savoir-faire d'excellence."
     },
     en: {
       title: "About",
-      text: "A full-service fashion and knitwear design offering end-to-end solutions, from initial concept to final production. Expertise in trends, fabrics, and knit technologies ensures the creation of unique, high-quality garments."
+      text: "A Parisian studio showroom presenting a selection of innovative and compelling products, perfectly aligned with current trends. A unique approach combining creative vision and excellence in craftsmanship."
     },
     es: {
       title: "Acerca de",
-      text: "Un servicio completo de diseño de moda y prendas de punto que ofrece soluciones end to end, desde el concepto inicial hasta la producción final. La experiencia en tendencias, tejidos y tecnologías garantiza la creación de prendas únicas y de alta calidad."
+      text: "Un estudio showroom parisino que presenta una selección de productos innovadores e interesantes, en perfecta sintonía con las tendencias actuales. Un enfoque único que combina visión creativa y artesanía de excelencia."
     }
   };
 
