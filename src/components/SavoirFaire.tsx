@@ -35,7 +35,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         "Couture de haute qualité",
         "Sélection rigoureuse des matières",
         "Finitions impeccables",
-        "Respect des traditions parisiennes"
+        "Connecté aux tendances européennes"
       ]
     },
     en: {
@@ -47,7 +47,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         "High quality sewing",
         "Rigorous material selection",
         "Impeccable finishes",
-        "Respect for Parisian traditions"
+        "Connected to European trends"
       ]
     },
     es: {
@@ -59,7 +59,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         "Costura de alta calidad",
         "Selección rigurosa de materiales",
         "Acabados impecables",
-        "Respeto por las tradiciones parisinas"
+        "Conectado a las tendencias europeas"
       ]
     }
   };
