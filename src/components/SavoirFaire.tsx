@@ -30,6 +30,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       title: "Savoir-Faire",
       subtitle: "L'Art de la Confection",
       description: "Chaque pièce que nous développons incarne le savoir-faire français — précision, patience et passion.",
+      additional: "Depuis notre studio parisien, nous développons des vêtements de luxe qui unissent vision créative et savoir-faire exceptionnel à travers l'Europe et l'Asie — bien au-delà du simple sourcing.",
       points: [
         "Couture main traditionnelle",
         "Sélection rigoureuse des matières",
@@ -41,6 +42,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       title: "Savoir-Faire",
       subtitle: "The Art of Craftsmanship",
       description: "Every piece we develop embodies French savoir-faire — precision, patience, and passion.",
+      additional: "From our Paris studio, we develop luxury garments that unite creative vision and exceptional craftsmanship across Europe and Asia — far beyond sourcing.",
       points: [
         "Traditional hand sewing",
         "Rigorous material selection",
@@ -52,6 +54,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       title: "Saber Hacer",
       subtitle: "El Arte de la Confección",
       description: "Cada pieza que desarrollamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
+      additional: "Desde nuestro estudio en París, desarrollamos prendas de lujo que unen visión creativa y artesanía excepcional en Europa y Asia — mucho más allá del simple abastecimiento.",
       points: [
         "Costura a mano tradicional",
         "Selección rigurosa de materiales",
@@ -81,8 +84,12 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
           </div>
 
           <div className="max-w-4xl mx-auto">
-            <p className="font-body text-lg md:text-xl leading-relaxed mb-12 text-center">
+            <p className="font-body text-lg md:text-xl leading-relaxed mb-8 text-center">
               {t.description}
+            </p>
+            
+            <p className="font-body text-lg md:text-xl leading-relaxed mb-12 text-center">
+              {t.additional}
             </p>
 
             <div className="grid md:grid-cols-2 gap-8">
