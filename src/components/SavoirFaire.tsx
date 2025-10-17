@@ -85,11 +85,11 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
 
           <div className="max-w-4xl mx-auto">
             <p className="font-body text-lg md:text-xl leading-relaxed mb-8 text-center">
-              {t.description}
+              {t.additional}
             </p>
             
             <p className="font-body text-lg md:text-xl leading-relaxed mb-12 text-center">
-              {t.additional}
+              {t.description}
             </p>
 
             <div className="grid md:grid-cols-2 gap-8">
