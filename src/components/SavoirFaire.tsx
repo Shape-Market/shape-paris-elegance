@@ -124,7 +124,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
                 <h3 className="font-display text-xl md:text-2xl font-bold mb-4">
                   {concept.title}
                 </h3>
-                <p className="font-body text-base md:text-lg leading-relaxed text-muted-foreground">
+                <p className="font-body text-sm md:text-base leading-relaxed text-muted-foreground">
                   {concept.description}
                 </p>
               </div>
