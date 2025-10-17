@@ -97,7 +97,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     <section 
       id="savoir-faire" 
       ref={sectionRef}
-      className="py-32 bg-white"
+      className="py-32 bg-secondary"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
