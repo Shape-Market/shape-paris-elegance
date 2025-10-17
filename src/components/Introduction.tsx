@@ -32,15 +32,15 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
   const translations = {
     fr: {
       title: "À propos",
-      text: "Un studio showroom parisien qui présente une sélection de produits innovants et intéressants, en parfaite adéquation avec les tendances du moment. Une approche unique alliant vision créative et savoir-faire d'excellence."
+      text: "Un studio de conception de mode offrant des solutions complètes, du concept initial à la production finale. Notre expertise en tendances, tissus et technologies garantit une sélection de produits innovants et de haute qualité, en phase avec les tendances du moment."
     },
     en: {
       title: "About",
-      text: "A Parisian studio showroom presenting a selection of innovative and compelling products, perfectly aligned with current trends. A unique approach combining creative vision and excellence in craftsmanship."
+      text: "A fashion design studio offering complete solutions, from initial concept to final production. Our expertise in trends, fabrics, and technologies ensures a selection of innovative, high-quality products, aligned with current trends."
     },
     es: {
       title: "Acerca de",
-      text: "Un estudio showroom parisino que presenta una selección de productos innovadores e interesantes, en perfecta sintonía con las tendencias actuales. Un enfoque único que combina visión creativa y artesanía de excelencia."
+      text: "Un estudio de diseño de moda que ofrece soluciones completas, desde el concepto inicial hasta la producción final. Nuestra experiencia en tendencias, tejidos y tecnologías garantiza una selección de productos innovadores y de alta calidad, alineados con las tendencias actuales."
     }
   };
 
