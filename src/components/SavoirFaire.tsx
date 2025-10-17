@@ -32,7 +32,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       description: "Chaque pièce que nous développons incarne le savoir-faire français — précision, patience et passion.",
       additional: "Depuis notre studio parisien, nous développons des vêtements de luxe qui unissent vision créative et savoir-faire exceptionnel à travers l'Europe et l'Asie — bien au-delà du simple sourcing.",
       points: [
-        "Couture de haute qualité",
+        "Connecté aux tendances européennes",
         "Sélection rigoureuse des matières",
         "Finitions impeccables",
         "Respect des traditions parisiennes"
@@ -44,7 +44,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       description: "Every piece we develop embodies French savoir-faire — precision, patience, and passion.",
       additional: "From our Paris studio, we develop luxury garments that unite creative vision and exceptional craftsmanship across Europe and Asia — far beyond sourcing.",
       points: [
-        "High quality sewing",
+        "Connected to European trends",
         "Rigorous material selection",
         "Impeccable finishes",
         "Respect for Parisian traditions"
@@ -56,7 +56,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       description: "Cada pieza que desarrollamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
       additional: "Desde nuestro estudio en París, desarrollamos prendas de lujo que unen visión creativa y artesanía excepcional en Europa y Asia — mucho más allá del simple abastecimiento.",
       points: [
-        "Costura de alta calidad",
+        "Conectado a las tendencias europeas",
         "Selección rigurosa de materiales",
         "Acabados impecables",
         "Respeto por las tradiciones parisinas"
