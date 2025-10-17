@@ -78,9 +78,6 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
               {t.title}
             </h2>
-            <p className="font-display text-xl md:text-2xl text-muted-foreground font-light">
-              {t.subtitle}
-            </p>
           </div>
 
           <div className="max-w-4xl mx-auto">
