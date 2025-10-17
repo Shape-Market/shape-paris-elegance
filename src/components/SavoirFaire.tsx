@@ -44,7 +44,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Gestion de Production et Logistique",
-          description: "Suivi et coordination pour assurer l'excellence à chaque étape de production.",
+          description: "Suivi et coordination pour assurer l'excellence à chaque étape, de la production à la livraison.",
           image: approachProduction
         }
       ]
@@ -64,7 +64,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Production Management & Logistic",
-          description: "Monitoring and coordination to ensure excellence at every production stage.",
+          description: "Monitoring and coordination to ensure excellence at every stage, from production to delivery.",
           image: approachProduction
         }
       ]
@@ -84,7 +84,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Gestión de Producción y Logística",
-          description: "Seguimiento y coordinación para asegurar la excelencia en cada etapa de producción.",
+          description: "Seguimiento y coordinación para asegurar la excelencia en cada etapa, desde la producción hasta la entrega.",
           image: approachProduction
         }
       ]
