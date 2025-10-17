@@ -32,15 +32,15 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
   const translations = {
     fr: {
       title: "À propos",
-      text: "Un service complet de conception de mode et de maille offrant des solutions end to end, du concept initial à la production finale. L'expertise en tendances, tissus et technologies garantit la création de vêtements uniques et de haute qualité. L'équipe combine créativité et précision technique pour le design, patronage, sourcing, prototypage et production."
+      text: "Un service complet de conception de mode et de maille offrant des solutions end to end, du concept initial à la production finale. L'expertise en tendances, tissus et technologies garantit la création de vêtements uniques et de haute qualité."
     },
     en: {
       title: "About",
-      text: "A full-service fashion and knitwear design offering end-to-end solutions, from initial concept to final production. Expertise in trends, fabrics, and knit technologies ensures the creation of unique, high-quality garments. The team combines creativity with technical precision for design, pattern making, sourcing, prototyping, and production."
+      text: "A full-service fashion and knitwear design offering end-to-end solutions, from initial concept to final production. Expertise in trends, fabrics, and knit technologies ensures the creation of unique, high-quality garments."
     },
     es: {
       title: "Acerca de",
-      text: "Un servicio completo de diseño de moda y prendas de punto que ofrece soluciones end to end, desde el concepto inicial hasta la producción final. La experiencia en tendencias, tejidos y tecnologías garantiza la creación de prendas únicas y de alta calidad. El equipo combina creatividad con precisión técnica para diseño, patronaje, sourcing, prototipado y producción."
+      text: "Un servicio completo de diseño de moda y prendas de punto que ofrece soluciones end to end, desde el concepto inicial hasta la producción final. La experiencia en tendencias, tejidos y tecnologías garantiza la creación de prendas únicas y de alta calidad."
     }
   };
 
