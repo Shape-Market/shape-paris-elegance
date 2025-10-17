@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
+import Introduction from "@/components/Introduction";
 import SavoirFaire from "@/components/SavoirFaire";
 import Selection from "@/components/Selection";
 import Expertise from "@/components/Expertise";
@@ -15,6 +16,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Navigation currentLang={currentLang} onLanguageChange={setCurrentLang} />
       <Hero currentLang={currentLang} />
+      <Introduction currentLang={currentLang} />
       <SavoirFaire currentLang={currentLang} />
       <Selection currentLang={currentLang} />
       <Expertise currentLang={currentLang} />
