@@ -1,4 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import approachDesign from "@/assets/approach-design.jpg";
+import approachSourcing from "@/assets/approach-sourcing.jpg";
+import approachProduction from "@/assets/approach-production.jpg";
 
 interface SavoirFaireProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -27,39 +30,63 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
 
   const translations = {
     fr: {
-      title: "Savoir-Faire",
-      subtitle: "Développement de Produits",
-      description: "Chaque pièce que nous développons incarne le savoir-faire français — précision, patience et passion.",
-      additional: "Depuis notre studio parisien, nous développons des vêtements de luxe qui unissent vision créative et savoir-faire exceptionnel à travers l'Europe et l'Asie — bien au-delà du simple sourcing.",
-      points: [
-        "Couture de haute qualité",
-        "Sélection rigoureuse des matières",
-        "Finitions impeccables",
-        "Connecté aux tendances européennes"
+      title: "Notre Approche",
+      concepts: [
+        {
+          title: "Design de Produit et Développement",
+          description: "Accompagnement des entreprises pour optimiser les processus et réduire les coûts.",
+          image: approachDesign
+        },
+        {
+          title: "Sourcing Matériaux et Produits",
+          description: "Sélection rigoureuse auprès de partenaires historiques pour garantir la qualité.",
+          image: approachSourcing
+        },
+        {
+          title: "Gestion de Production et Logistique",
+          description: "Suivi et coordination pour assurer l'excellence à chaque étape de production.",
+          image: approachProduction
+        }
       ]
     },
     en: {
-      title: "Savoir-Faire",
-      subtitle: "Product Development",
-      description: "Every piece we develop embodies French savoir-faire — precision, patience, and passion.",
-      additional: "From our Paris studio, we develop luxury garments that unite creative vision and exceptional craftsmanship across Europe and Asia — far beyond sourcing.",
-      points: [
-        "High quality sewing",
-        "Rigorous material selection",
-        "Impeccable finishes",
-        "Connected to European trends"
+      title: "Our Approach",
+      concepts: [
+        {
+          title: "Product Design and Development",
+          description: "Helping businesses streamline processes and reduce costs.",
+          image: approachDesign
+        },
+        {
+          title: "Sourcing Materials and Products",
+          description: "Rigorous selection with long-standing partners to guarantee quality.",
+          image: approachSourcing
+        },
+        {
+          title: "Production Management & Logistic",
+          description: "Monitoring and coordination to ensure excellence at every production stage.",
+          image: approachProduction
+        }
       ]
     },
     es: {
-      title: "Saber Hacer",
-      subtitle: "Desarrollo de Productos",
-      description: "Cada pieza que desarrollamos encarna el savoir-faire francés — precisión, paciencia y pasión.",
-      additional: "Desde nuestro estudio en París, desarrollamos prendas de lujo que unen visión creativa y artesanía excepcional en Europa y Asia — mucho más allá del simple abastecimiento.",
-      points: [
-        "Costura de alta calidad",
-        "Selección rigurosa de materiales",
-        "Acabados impecables",
-        "Conectado a las tendencias europeas"
+      title: "Nuestro Enfoque",
+      concepts: [
+        {
+          title: "Diseño de Producto y Desarrollo",
+          description: "Ayudando a las empresas a optimizar procesos y reducir costos.",
+          image: approachDesign
+        },
+        {
+          title: "Abastecimiento de Materiales y Productos",
+          description: "Selección rigurosa con socios históricos para garantizar la calidad.",
+          image: approachSourcing
+        },
+        {
+          title: "Gestión de Producción y Logística",
+          description: "Seguimiento y coordinación para asegurar la excelencia en cada etapa de producción.",
+          image: approachProduction
+        }
       ]
     }
   };
@@ -70,7 +97,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
     <section 
       id="savoir-faire" 
       ref={sectionRef}
-      className="py-32 bg-secondary"
+      className="py-32 bg-white"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
@@ -80,26 +107,28 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
             </h2>
           </div>
 
-          <div className="max-w-4xl mx-auto">
-            <p className="font-body text-lg md:text-xl leading-relaxed mb-8 text-center">
-              {t.additional}
-            </p>
-            
-            <p className="font-body text-lg md:text-xl leading-relaxed mb-12 text-center">
-              {t.description}
-            </p>
-
-            <div className="grid md:grid-cols-2 gap-8">
-              {t.points.map((point, index) => (
-                <div 
-                  key={index}
-                  className="border-l-2 border-foreground pl-6 py-2"
-                  style={{ transitionDelay: `${index * 100}ms` }}
-                >
-                  <p className="font-body text-lg">{point}</p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            {t.concepts.map((concept, index) => (
+              <div 
+                key={index}
+                className="group"
+                style={{ transitionDelay: `${index * 100}ms` }}
+              >
+                <div className="overflow-hidden rounded-lg mb-6 aspect-[4/3]">
+                  <img 
+                    src={concept.image} 
+                    alt={concept.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-              ))}
-            </div>
+                <h3 className="font-display text-xl md:text-2xl font-bold mb-4">
+                  {concept.title}
+                </h3>
+                <p className="font-body text-base md:text-lg leading-relaxed text-muted-foreground">
+                  {concept.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </div>
