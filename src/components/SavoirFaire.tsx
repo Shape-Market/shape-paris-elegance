@@ -39,7 +39,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Sourcing Matériaux et Produits",
-          description: "Sélection rigoureuse auprès de partenaires historiques pour garantir la qualité et répondre aux exigences éco-responsables.",
+          description: "Sélection rigoureuse auprès de partenaires clés pour garantir la qualité et répondre aux exigences éco-responsables.",
           image: approachSourcing
         },
         {
@@ -59,7 +59,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Sourcing Materials and Products",
-          description: "Rigorous selection with long-standing partners to guarantee quality and meet eco-responsible requirements.",
+          description: "Rigorous selection with key partners to guarantee quality and meet eco-responsible requirements.",
           image: approachSourcing
         },
         {
@@ -79,7 +79,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         },
         {
           title: "Abastecimiento de Materiales y Productos",
-          description: "Selección rigurosa con socios históricos para garantizar la calidad y cumplir con los requisitos eco-responsables.",
+          description: "Selección rigurosa con socios clave para garantizar la calidad y cumplir con los requisitos eco-responsables.",
           image: approachSourcing
         },
         {
