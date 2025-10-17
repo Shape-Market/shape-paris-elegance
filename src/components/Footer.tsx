@@ -28,18 +28,9 @@ const Footer = ({ currentLang }: FooterProps) => {
   return (
     <footer className="border-t border-border bg-background">
       <div className="container mx-auto px-6 lg:px-12 py-12">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="flex justify-center items-center">
           <div className="font-display text-2xl font-semibold">
             SHAPE MARKET
-          </div>
-          
-          <div className="flex gap-8 font-body text-sm">
-            <a href="#" className="hover:text-grey-600 transition-colors">
-              {t.privacy}
-            </a>
-            <a href="#" className="hover:text-grey-600 transition-colors">
-              {t.terms}
-            </a>
           </div>
         </div>
         
