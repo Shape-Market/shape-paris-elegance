@@ -84,7 +84,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
                 className="text-center"
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
-                <div className="font-display text-5xl md:text-6xl lg:text-7xl font-bold mb-4">
+                <div className={`font-display font-bold mb-4 ${stat.number.length > 4 ? 'text-3xl md:text-4xl lg:text-5xl' : 'text-5xl md:text-6xl lg:text-7xl'}`}>
                   {stat.number}
                 </div>
                 <div className="font-body text-base md:text-lg opacity-80 font-light">
