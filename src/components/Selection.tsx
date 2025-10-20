@@ -35,7 +35,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Manteaux et pièces d'exception aux finitions impeccables",
+          description: "Spécialistes de l'outerwear premium, nous transformons vos designs en pièces d'exception. Grâce à notre expertise, chaque modèle est réalisé avec précision, qualité et fidèle à vos standards",
           image: outerwearImg,
           type: "image"
         },
@@ -59,7 +59,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Exceptional coats with impeccable finishes",
+          description: "Premium outerwear specialists, we transform your designs into exceptional pieces. Through our expertise, each model is crafted with precision, quality and faithful to your standards",
           image: outerwearImg,
           type: "image"
         },
@@ -83,7 +83,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Abrigos excepcionales con acabados impecables",
+          description: "Especialistas en outerwear premium, transformamos sus diseños en piezas excepcionales. Gracias a nuestra experiencia, cada modelo se realiza con precisión, calidad y fiel a sus estándares",
           image: outerwearImg,
           type: "image"
         },
