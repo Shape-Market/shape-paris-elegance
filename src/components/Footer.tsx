@@ -1,3 +1,5 @@
+import logoImage from "@/assets/shape-market-logo.png";
+
 interface FooterProps {
   currentLang: 'fr' | 'en' | 'es';
 }
@@ -29,9 +31,11 @@ const Footer = ({ currentLang }: FooterProps) => {
     <footer className="border-t border-border bg-background">
       <div className="container mx-auto px-6 lg:px-12 py-12">
         <div className="flex justify-center items-center">
-          <div className="font-display text-2xl font-semibold">
-            SHAPE MARKET
-          </div>
+          <img 
+            src={logoImage} 
+            alt="Shape Market" 
+            className="h-16 md:h-20 w-auto"
+          />
         </div>
         
         <div className="luxury-divider my-8" />
