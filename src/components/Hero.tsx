@@ -15,18 +15,15 @@ const Hero = ({ currentLang }: HeroProps) => {
   const translations = {
     fr: {
       title: "Shape Market",
-      subtitle: "Studio de Développement de Produits à Paris",
-      description: "Mode de luxe pour femmes, née à Paris et façonnée avec savoir-faire"
+      description: "Née à Paris et façonnée avec savoir-faire"
     },
     en: {
       title: "Shape Market",
-      subtitle: "Product Development Studio in Paris",
-      description: "Luxury fashion for women, born in Paris and crafted with savoir-faire"
+      description: "Born in Paris and crafted with savoir-faire"
     },
     es: {
       title: "Shape Market",
-      subtitle: "Estudio de Desarrollo de Productos en París",
-      description: "Moda de lujo para mujeres, nacida en París y elaborada con savoir-faire"
+      description: "Nacida en París y elaborada con savoir-faire"
     }
   };
 
@@ -50,10 +47,7 @@ const Hero = ({ currentLang }: HeroProps) => {
           <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light mb-6 tracking-[0.2em] uppercase">
             {t.title}
           </h1>
-          <p className="font-display text-2xl md:text-3xl lg:text-4xl font-light mb-8 text-muted-foreground">
-            {t.subtitle}
-          </p>
-          <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-muted-foreground font-light">
+          <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-foreground font-light italic">
             {t.description}
           </p>
         </div>
