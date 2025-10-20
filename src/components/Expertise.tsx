@@ -32,7 +32,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       stats: [
         { number: "15+", label: "Années d'Expérience" },
         { number: "100%", label: "Verticalisé" },
-        { number: "Paris", label: "Showroom" }
+        { number: "Innovation", label: "Produit" }
       ],
       description: "Avec plus de 15 ans dans la mode haut de gamme, Shape Market est entièrement verticalisé — de la conception à la production — garantissant un contrôle qualité complet."
     },
@@ -42,7 +42,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       stats: [
         { number: "15+", label: "Years of Experience" },
         { number: "100%", label: "Verticalized" },
-        { number: "Paris", label: "Showroom" }
+        { number: "Innovation", label: "Product" }
       ],
       description: "With over 15 years in high-end fashion, Shape Market is entirely verticalized — from design to production — ensuring complete quality control."
     },
@@ -52,7 +52,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       stats: [
         { number: "15+", label: "Años de Experiencia" },
         { number: "100%", label: "Verticalizado" },
-        { number: "París", label: "Showroom" }
+        { number: "Innovación", label: "Producto" }
       ],
       description: "Con más de 15 años en moda de alta gama, Shape Market está completamente verticalizado — desde el diseño hasta la producción — garantizando un control de calidad completo."
     }
