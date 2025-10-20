@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import outerwearImg from "@/assets/selection-outerwear.jpg";
+import outerwearImg from "@/assets/selection-doubleface.jpg";
 import knitwearImg from "@/assets/selection-knitwear.jpg";
 
 interface SelectionProps {
