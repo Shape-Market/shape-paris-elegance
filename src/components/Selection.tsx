@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import doubleFaceImg from "@/assets/fabric-double-face.jpg";
-import leatherImg from "@/assets/fabric-leather.jpg";
-import knitwearImg from "@/assets/fabric-knitwear.jpg";
+import outerwearImg from "@/assets/selection-outerwear.jpg";
+import knitwearImg from "@/assets/selection-knitwear.jpg";
 
 interface SelectionProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -34,19 +33,22 @@ const Selection = ({ currentLang }: SelectionProps) => {
       subtitle: "Une sélection de pièces contemporaines et intemporelles — toujours en phase avec le présent",
       categories: [
         {
-          name: "Double Face",
-          description: "Cachemire et laine de qualité exceptionnelle",
-          image: doubleFaceImg
+          name: "Outerwear",
+          description: "Manteaux et pièces d'exception aux finitions impeccables",
+          image: outerwearImg,
+          type: "image"
         },
         {
-          name: "Cuir & Daim",
-          description: "Peaux nobles sélectionnées avec soin",
-          image: leatherImg
+          name: "Knitwear",
+          description: "Maille raffinée et détails techniques sophistiqués",
+          image: knitwearImg,
+          type: "image"
         },
         {
-          name: "Maille",
-          description: "Tricot raffiné et intemporel",
-          image: knitwearImg
+          name: "Techwear",
+          description: "Innovation technique et design contemporain",
+          video: "/techwear-video.mp4",
+          type: "video"
         }
       ]
     },
@@ -55,19 +57,22 @@ const Selection = ({ currentLang }: SelectionProps) => {
       subtitle: "A selection of contemporary, timeless garments — always in tune with the present",
       categories: [
         {
-          name: "Double Face",
-          description: "Exceptional quality cashmere and wool",
-          image: doubleFaceImg
-        },
-        {
-          name: "Leather & Suede",
-          description: "Noble skins carefully selected",
-          image: leatherImg
+          name: "Outerwear",
+          description: "Exceptional coats with impeccable finishes",
+          image: outerwearImg,
+          type: "image"
         },
         {
           name: "Knitwear",
-          description: "Refined and timeless knit",
-          image: knitwearImg
+          description: "Refined knit and sophisticated technical details",
+          image: knitwearImg,
+          type: "image"
+        },
+        {
+          name: "Techwear",
+          description: "Technical innovation and contemporary design",
+          video: "/techwear-video.mp4",
+          type: "video"
         }
       ]
     },
@@ -76,19 +81,22 @@ const Selection = ({ currentLang }: SelectionProps) => {
       subtitle: "Una selección de prendas contemporáneas y atemporales — siempre en sintonía con el presente",
       categories: [
         {
-          name: "Doble Cara",
-          description: "Cachemira y lana de calidad excepcional",
-          image: doubleFaceImg
+          name: "Outerwear",
+          description: "Abrigos excepcionales con acabados impecables",
+          image: outerwearImg,
+          type: "image"
         },
         {
-          name: "Cuero & Ante",
-          description: "Pieles nobles seleccionadas con cuidado",
-          image: leatherImg
+          name: "Knitwear",
+          description: "Punto refinado y detalles técnicos sofisticados",
+          image: knitwearImg,
+          type: "image"
         },
         {
-          name: "Tejido",
-          description: "Punto refinado y atemporal",
-          image: knitwearImg
+          name: "Techwear",
+          description: "Innovación técnica y diseño contemporáneo",
+          video: "/techwear-video.mp4",
+          type: "video"
         }
       ]
     }
@@ -121,11 +129,22 @@ const Selection = ({ currentLang }: SelectionProps) => {
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <div className="aspect-square overflow-hidden mb-6 bg-grey-100">
-                  <img 
-                    src={category.image}
-                    alt={category.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
+                  {category.type === "video" ? (
+                    <video 
+                      src={category.video}
+                      className="w-full h-full object-cover filter grayscale"
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                    />
+                  ) : (
+                    <img 
+                      src={category.image}
+                      alt={category.name}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  )}
                 </div>
                 <h3 className="font-display text-2xl md:text-3xl font-semibold mb-3">
                   {category.name}
