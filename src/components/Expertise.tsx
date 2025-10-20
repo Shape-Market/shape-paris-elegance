@@ -34,7 +34,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
         { number: "100%", label: "Verticalisé" },
         { number: "Innovation", label: "Produit" }
       ],
-      description: "Avec plus de 15 ans d'expérience dans la mode haut de gamme, Shape Market s'appuie sur une structure entièrement verticalisée, assurant un suivi rigoureux de la conception à la production"
+      description: "Avec plus de 15 ans d'expérience dans la mode haut de gamme, Shape Market s'appuie sur une structure entièrement verticalisée, assurant un suivi rigoureux de la conception à la production."
     },
     en: {
       title: "Our Expertise",
