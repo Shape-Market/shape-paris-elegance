@@ -88,32 +88,13 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-            <div className="aspect-[4/3] overflow-hidden">
+          <div className="max-w-4xl mx-auto">
+            <div className="aspect-[16/9] overflow-hidden">
               <img 
                 src={parisImage}
                 alt="Paris location"
                 className="w-full h-full object-cover"
               />
-            </div>
-
-            <div className="space-y-8">
-              {t.details.map((detail, index) => (
-                <div 
-                  key={index}
-                  className="flex items-start gap-4"
-                  style={{ transitionDelay: `${index * 100}ms` }}
-                >
-                  <detail.icon className="w-6 h-6 mt-1 flex-shrink-0" />
-                  <p className="font-body text-lg">{detail.text}</p>
-                </div>
-              ))}
-              
-              <div className="pt-4 border-t border-border">
-                <p className="font-body text-base text-muted-foreground italic">
-                  {t.appointmentLabel}
-                </p>
-              </div>
             </div>
           </div>
         </div>

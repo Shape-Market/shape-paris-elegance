@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Clock } from "lucide-react";
 
 interface ContactProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -29,30 +29,34 @@ const Contact = ({ currentLang }: ContactProps) => {
   const translations = {
     fr: {
       title: "Contactez-Nous",
-      subtitle: "Pour rendez-vous, collaborations ou demandes — nous vous accueillons dans notre showroom parisien",
-      email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 Paris"
+      subtitle: "Pour rendez-vous, collaborations ou demandes",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
+        { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
     },
     en: {
       title: "Contact Us",
-      subtitle: "For appointments, collaborations, or inquiries — we welcome you to our Paris showroom",
-      email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 Paris"
+      subtitle: "For appointments, collaborations, or inquiries",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
+        { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
     },
     es: {
       title: "Contáctenos",
-      subtitle: "Para citas, colaboraciones o consultas — le damos la bienvenida a nuestro showroom de París",
-      email: "contact@shapemarket.fr",
-      address: "110 Rue Réaumur, 75002 París"
+      subtitle: "Para citas, colaboraciones o consultas",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
+        { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
     }
   };
 
   const t = translations[currentLang];
-
-  const contactMethods = [
-    { icon: Mail, label: t.email, href: `mailto:${t.email}` },
-    { icon: MapPin, label: t.address, href: "#showroom" }
-  ];
 
   return (
     <section 
@@ -62,27 +66,24 @@ const Contact = ({ currentLang }: ContactProps) => {
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <div className="text-center mb-20">
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+          <div className="max-w-4xl">
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               {t.title}
             </h2>
-            <p className="font-display text-xl md:text-2xl text-muted-foreground font-light">
+            <p className="font-display text-lg md:text-xl text-muted-foreground font-light mb-12">
               {t.subtitle}
             </p>
-          </div>
-
-          <div className="max-w-3xl mx-auto">
-            <div className="space-y-8">
-              {contactMethods.map((method, index) => (
-                <a
+            
+            <div className="space-y-4">
+              {t.details.map((detail, index) => (
+                <div 
                   key={index}
-                  href={method.href}
-                  className="flex items-center gap-6 p-6 border border-border hover:border-foreground transition-colors luxury-hover"
+                  className="flex items-start gap-4"
                   style={{ transitionDelay: `${index * 100}ms` }}
                 >
-                  <method.icon className="w-6 h-6 flex-shrink-0" />
-                  <span className="font-body text-lg">{method.label}</span>
-                </a>
+                  <detail.icon className="w-5 h-5 mt-0.5 flex-shrink-0" />
+                  <p className="font-body text-base">{detail.text}</p>
+                </div>
               ))}
             </div>
           </div>
