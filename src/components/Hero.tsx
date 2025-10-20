@@ -47,7 +47,7 @@ const Hero = ({ currentLang }: HeroProps) => {
           <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light mb-6 tracking-[0.2em] uppercase">
             {t.title}
           </h1>
-          <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-foreground font-light italic">
+          <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-foreground font-light">
             {t.description}
           </p>
         </div>
