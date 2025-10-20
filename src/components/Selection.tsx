@@ -41,7 +41,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Knitwear",
-          description: "Maille raffinée et détails techniques sophistiqués",
+          description: "Maîtrisant les gauges de 3 à 18, la maille technique aux textures toujours plus innovantes et le seamless, nous repoussons les limites techniques pour donner vie à votre créativité.",
           image: knitwearImg,
           type: "image"
         },
@@ -65,7 +65,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Knitwear",
-          description: "Refined knit and sophisticated technical details",
+          description: "Mastering gauges from 3 to 18, technical knitwear with increasingly innovative textures and seamless construction, we push technical boundaries to bring your creativity to life.",
           image: knitwearImg,
           type: "image"
         },
@@ -89,7 +89,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Knitwear",
-          description: "Punto refinado y detalles técnicos sofisticados",
+          description: "Dominando galgas de 3 a 18, punto técnico con texturas cada vez más innovadoras y sin costuras, empujamos los límites técnicos para dar vida a su creatividad.",
           image: knitwearImg,
           type: "image"
         },
