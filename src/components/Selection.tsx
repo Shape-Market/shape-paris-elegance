@@ -129,11 +129,11 @@ const Selection = ({ currentLang }: SelectionProps) => {
               return (
                 <div 
                   key={index}
-                  className={`flex flex-col ${isImageRight ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8 lg:gap-16 items-center`}
+                  className={`flex flex-col md:flex-row ${isImageRight ? '' : 'md:flex-row-reverse'} gap-8 md:gap-12 lg:gap-16`}
                   style={{ transitionDelay: `${index * 100}ms` }}
                 >
-                  <div className="w-full lg:w-1/2">
-                    <div className="aspect-[4/5] overflow-hidden bg-grey-100 group luxury-hover">
+                  <div className="w-full md:w-1/2">
+                    <div className="aspect-[4/5] overflow-hidden bg-grey-100 group luxury-hover h-full">
                       <img 
                         src={category.image}
                         alt={category.name}
@@ -141,7 +141,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
                       />
                     </div>
                   </div>
-                  <div className="w-full lg:w-1/2">
+                  <div className="w-full md:w-1/2 flex flex-col justify-center">
                     <h3 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold mb-6">
                       {category.name}
                     </h3>
