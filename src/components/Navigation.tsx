@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/shape_market_logo.jpg";
+import logo from "@/assets/shape-market-full-logo.png";
 
 interface NavigationProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -61,15 +61,12 @@ const Navigation = ({ currentLang, onLanguageChange }: NavigationProps) => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-3">
+          <a href="#home" className="flex items-center">
             <img 
               src={logo} 
               alt="Shape Market" 
-              className="h-8 w-auto"
+              className="h-10 w-auto"
             />
-            <span className="font-serif text-sm font-light tracking-[0.2em] uppercase">
-              SHAPE MARKET
-            </span>
           </a>
 
           {/* Desktop Navigation */}
