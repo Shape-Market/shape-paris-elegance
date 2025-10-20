@@ -96,6 +96,9 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
                 className="w-full h-full object-cover"
               />
             </div>
+            <p className="text-xs italic text-muted-foreground mt-2 text-center">
+              (rue Réaumur, Paris)
+            </p>
           </div>
         </div>
       </div>
