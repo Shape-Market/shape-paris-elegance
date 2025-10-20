@@ -49,7 +49,7 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
   return (
     <section 
       ref={sectionRef}
-      className={`py-32 bg-white transition-opacity duration-1000 ${
+      className={`py-16 bg-white transition-opacity duration-1000 ${
         isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'
       }`}
     >

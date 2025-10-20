@@ -62,7 +62,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     <section 
       id="contact" 
       ref={sectionRef}
-      className="py-32"
+      className="py-16"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>

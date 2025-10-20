@@ -109,7 +109,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
     <section 
       id="selection" 
       ref={sectionRef}
-      className="py-32"
+      className="py-16"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
