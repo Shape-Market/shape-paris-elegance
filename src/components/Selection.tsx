@@ -142,7 +142,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
                     <img 
                       src={category.image}
                       alt={category.name}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${category.name === "Outerwear" ? "grayscale" : ""}`}
                     />
                   )}
                 </div>
