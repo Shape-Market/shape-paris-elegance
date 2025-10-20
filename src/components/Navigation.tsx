@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/shape-market-full-logo.png";
+import logo from "@/assets/shape-market-logo.png";
 
 interface NavigationProps {
   currentLang: 'fr' | 'en' | 'es';
