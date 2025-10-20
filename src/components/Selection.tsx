@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import outerwearImg from "@/assets/selection-outerwear.jpg";
 import knitwearImg from "@/assets/selection-knitwear.jpg";
+import techwearImg from "@/assets/selection-techwear.jpg";
 
 interface SelectionProps {
   currentLang: 'fr' | 'en' | 'es';
@@ -47,8 +48,8 @@ const Selection = ({ currentLang }: SelectionProps) => {
         {
           name: "Techwear",
           description: "Innovation technique et design contemporain",
-          video: "/techwear-video.mp4",
-          type: "video"
+          image: techwearImg,
+          type: "image"
         }
       ]
     },
@@ -71,8 +72,8 @@ const Selection = ({ currentLang }: SelectionProps) => {
         {
           name: "Techwear",
           description: "Technical innovation and contemporary design",
-          video: "/techwear-video.mp4",
-          type: "video"
+          image: techwearImg,
+          type: "image"
         }
       ]
     },
@@ -95,8 +96,8 @@ const Selection = ({ currentLang }: SelectionProps) => {
         {
           name: "Techwear",
           description: "Innovación técnica y diseño contemporáneo",
-          video: "/techwear-video.mp4",
-          type: "video"
+          image: techwearImg,
+          type: "image"
         }
       ]
     }
@@ -129,22 +130,11 @@ const Selection = ({ currentLang }: SelectionProps) => {
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <div className="aspect-square overflow-hidden mb-6 bg-grey-100">
-                  {category.type === "video" ? (
-                    <video 
-                      src={category.video}
-                      className="w-full h-full object-cover filter grayscale"
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                    />
-                  ) : (
-                    <img 
-                      src={category.image}
-                      alt={category.name}
-                      className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${category.name === "Outerwear" ? "grayscale" : ""}`}
-                    />
-                  )}
+                  <img 
+                    src={category.image}
+                    alt={category.name}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale"
+                  />
                 </div>
                 <h3 className="font-display text-2xl md:text-3xl font-semibold mb-3">
                   {category.name}
