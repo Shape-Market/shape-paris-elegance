@@ -35,7 +35,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Spécialistes de l'outerwear premium, nous transformons vos designs en pièces d'exception. Grâce à notre expertise, chaque modèle est réalisé avec précision, qualité et fidèle à vos standards",
+          description: "Spécialistes de l'outerwear premium, nous transformons vos designs en pièces d'exception. Grâce à notre expertise, chaque modèle est réalisé avec précision, qualité et fidèle à vos standards.",
           image: outerwearImg,
           type: "image"
         },
@@ -47,7 +47,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Alliant techniques avancées et technologies de pointe, nous réalisons vos modèles de techwear à la demande. Association de matières contrastées, embossage 3D, découpe laser ou tissage technique thermique : chaque pièce offre des possibilités techniques inédites pour concrétiser vos idées les plus ambitieuses",
+          description: "Alliant techniques avancées et technologies de pointe, nous réalisons vos modèles de techwear à la demande. Association de matières contrastées, embossage 3D, découpe laser ou tissage technique thermique : chaque pièce offre des possibilités techniques inédites pour concrétiser vos idées les plus ambitieuses.",
           image: techwearImg,
           type: "image"
         }
@@ -59,7 +59,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Premium outerwear specialists, we transform your designs into exceptional pieces. Through our expertise, each model is crafted with precision, quality and faithful to your standards",
+          description: "Premium outerwear specialists, we transform your designs into exceptional pieces. Through our expertise, each model is crafted with precision, quality and faithful to your standards.",
           image: outerwearImg,
           type: "image"
         },
@@ -71,7 +71,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Combining advanced techniques and cutting-edge technologies, we create your techwear models on demand. Contrasting material combinations, 3D embossing, laser cutting or technical thermal weaving: each piece offers unprecedented technical possibilities to realize your most ambitious ideas",
+          description: "Combining advanced techniques and cutting-edge technologies, we create your techwear models on demand. Contrasting material combinations, 3D embossing, laser cutting or technical thermal weaving: each piece offers unprecedented technical possibilities to realize your most ambitious ideas.",
           image: techwearImg,
           type: "image"
         }
@@ -83,7 +83,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
       categories: [
         {
           name: "Outerwear",
-          description: "Especialistas en outerwear premium, transformamos sus diseños en piezas excepcionales. Gracias a nuestra experiencia, cada modelo se realiza con precisión, calidad y fiel a sus estándares",
+          description: "Especialistas en outerwear premium, transformamos sus diseños en piezas excepcionales. Gracias a nuestra experiencia, cada modelo se realiza con precisión, calidad y fiel a sus estándares.",
           image: outerwearImg,
           type: "image"
         },
@@ -95,7 +95,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Combinando técnicas avanzadas y tecnologías de vanguardia, realizamos sus modelos de techwear bajo demanda. Asociación de materiales contrastados, relieve 3D, corte láser o tejido técnico térmico: cada pieza ofrece posibilidades técnicas inéditas para concretar sus ideas más ambiciosas",
+          description: "Combinando técnicas avanzadas y tecnologías de vanguardia, realizamos sus modelos de techwear bajo demanda. Asociación de materiales contrastados, relieve 3D, corte láser o tejido técnico térmico: cada pieza ofrece posibilidades técnicas inéditas para concretar sus ideas más ambiciosas.",
           image: techwearImg,
           type: "image"
         }
@@ -122,28 +122,36 @@ const Selection = ({ currentLang }: SelectionProps) => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
-            {t.categories.map((category, index) => (
-              <div 
-                key={index}
-                className="group luxury-hover"
-                style={{ transitionDelay: `${index * 100}ms` }}
-              >
-                <div className="aspect-square overflow-hidden mb-6 bg-grey-100">
-                  <img 
-                    src={category.image}
-                    alt={category.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale"
-                  />
+          <div className="space-y-24 lg:space-y-32">
+            {t.categories.map((category, index) => {
+              const isImageRight = index % 2 === 0;
+              
+              return (
+                <div 
+                  key={index}
+                  className={`flex flex-col ${isImageRight ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8 lg:gap-16 items-center`}
+                  style={{ transitionDelay: `${index * 100}ms` }}
+                >
+                  <div className="w-full lg:w-1/2">
+                    <div className="aspect-[4/5] overflow-hidden bg-grey-100 group luxury-hover">
+                      <img 
+                        src={category.image}
+                        alt={category.name}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale"
+                      />
+                    </div>
+                  </div>
+                  <div className="w-full lg:w-1/2">
+                    <h3 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold mb-6">
+                      {category.name}
+                    </h3>
+                    <p className="font-body text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
+                      {category.description}
+                    </p>
+                  </div>
                 </div>
-                <h3 className="font-display text-2xl md:text-3xl font-semibold mb-3">
-                  {category.name}
-                </h3>
-                <p className="font-body text-base md:text-lg text-muted-foreground font-light">
-                  {category.description}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
