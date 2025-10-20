@@ -47,7 +47,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Innovation technique et design contemporain",
+          description: "Alliant techniques avancées et technologies de pointe, nous réalisons vos modèles de techwear à la demande. Association de matières contrastées, embossage 3D, découpe laser ou tissage technique thermique : chaque pièce offre des possibilités techniques inédites pour concrétiser vos idées les plus ambitieuses",
           image: techwearImg,
           type: "image"
         }
@@ -71,7 +71,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Technical innovation and contemporary design",
+          description: "Combining advanced techniques and cutting-edge technologies, we create your techwear models on demand. Contrasting material combinations, 3D embossing, laser cutting or technical thermal weaving: each piece offers unprecedented technical possibilities to realize your most ambitious ideas",
           image: techwearImg,
           type: "image"
         }
@@ -95,7 +95,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
         },
         {
           name: "Techwear",
-          description: "Innovación técnica y diseño contemporáneo",
+          description: "Combinando técnicas avanzadas y tecnologías de vanguardia, realizamos sus modelos de techwear bajo demanda. Asociación de materiales contrastados, relieve 3D, corte láser o tejido técnico térmico: cada pieza ofrece posibilidades técnicas inéditas para concretar sus ideas más ambiciosas",
           image: techwearImg,
           type: "image"
         }
