@@ -32,7 +32,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Pour rendez-vous, collaborations ou demandes",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
+        { icon: Clock, text: "Lundi - Vendredi: 10h - 19h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -41,7 +41,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "For appointments, collaborations, or inquiries",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
+        { icon: Clock, text: "Monday - Friday: 10am - 7pm" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -50,7 +50,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Para citas, colaboraciones o consultas",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
-        { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
+        { icon: Clock, text: "Lunes - Viernes: 10h - 19h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }
