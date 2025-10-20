@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { MapPin, Clock, Mail } from "lucide-react";
-import parisImage from "@/assets/paris-location.jpg";
+import parisImage from "@/assets/paris-reaumur-bw.jpg";
 
 interface ShowroomProps {
   currentLang: 'fr' | 'en' | 'es';
