@@ -34,7 +34,7 @@ const Footer = ({ currentLang }: FooterProps) => {
           <img 
             src={logoImage} 
             alt="Shape Market" 
-            className="h-24 md:h-32 w-auto"
+            className="h-36 md:h-48 w-auto"
           />
         </div>
         
