@@ -29,7 +29,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
 
   const translations = {
     fr: {
-      title: "Notre Studio Produit",
+      title: "Le studio Produit",
       subtitle: "Au cœur de Paris, notre showroom incarne le pouls créatif et l'excellence artisanale de la ville",
       address: "110 Rue Réaumur",
       city: "75002 Paris, France",
