@@ -81,10 +81,10 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
             {t.stats.map((stat, index) => (
               <div 
                 key={index}
-                className="text-center"
+                className="text-center flex flex-col items-center"
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
-                <div className={`font-display font-bold mb-4 ${stat.number.length > 4 ? 'text-3xl md:text-4xl lg:text-5xl' : 'text-5xl md:text-6xl lg:text-7xl'}`}>
+                <div className={`font-display font-bold mb-4 min-h-[4rem] md:min-h-[5rem] lg:min-h-[6rem] flex items-center justify-center ${stat.number.length > 4 ? 'text-3xl md:text-4xl lg:text-5xl' : 'text-4xl md:text-5xl lg:text-6xl'}`}>
                   {stat.number}
                 </div>
                 <div className="font-body text-base md:text-lg opacity-80 font-light">
