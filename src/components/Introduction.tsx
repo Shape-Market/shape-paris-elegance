@@ -35,11 +35,11 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
       text: "Un studio de conception de mode offrant des solutions complètes, du concept initial à la production finale. Notre expertise en tendances, tissus et technologies garantit une sélection de produits innovants et de haute qualité, en phase avec les tendances du moment."
     },
     en: {
-      title: "About",
+      title: "About us",
       text: "A fashion design studio offering complete solutions, from initial concept to final production. Our expertise in trends, fabrics, and technologies ensures a selection of innovative, high-quality products, aligned with current trends."
     },
     es: {
-      title: "Acerca de",
+      title: "Sobre nosotros",
       text: "Un estudio de diseño de moda que ofrece soluciones completas, desde el concepto inicial hasta la producción final. Nuestra experiencia en tendencias, tejidos y tecnologías garantiza una selección de productos innovadores y de alta calidad, alineados con las tendencias actuales."
     },
     it: {
@@ -47,7 +47,7 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
       text: "Uno studio di design di moda che offre soluzioni complete, dal concept iniziale alla produzione finale. La nostra esperienza in tendenze, tessuti e tecnologie garantisce una selezione di prodotti innovativi e di alta qualità, in linea con le tendenze attuali."
     },
     pt: {
-      title: "Sobre",
+      title: "Sobre nós",
       text: "Um estúdio de design de moda que oferece soluções completas, desde o conceito inicial até a produção final. Nossa experiência em tendências, tecidos e tecnologias garante uma seleção de produtos inovadores e de alta qualidade, alinhados com as tendências atuais."
     },
     zh: {
