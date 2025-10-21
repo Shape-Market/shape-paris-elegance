@@ -34,7 +34,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "Design de Produit et Développement",
-          description: "Accompagnement des entreprises pour optimiser les processus et réduire les coûts.",
+          description: "Accompagnement des entreprises pour optimiser les processus et maximiser la création de valeur.",
           image: approachDesign
         },
         {
@@ -54,7 +54,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "Product Design and Development",
-          description: "Helping businesses streamline processes and reduce costs.",
+          description: "Helping businesses streamline processes and maximize value creation.",
           image: approachDesign
         },
         {
@@ -74,7 +74,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "Diseño de Producto y Desarrollo",
-          description: "Ayudando a las empresas a optimizar procesos y reducir costos.",
+          description: "Ayudando a las empresas a optimizar procesos y maximizar la creación de valor.",
           image: approachDesign
         },
         {
@@ -94,7 +94,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "Design e Sviluppo Prodotto",
-          description: "Aiutiamo le aziende a ottimizzare i processi e ridurre i costi.",
+          description: "Aiutiamo le aziende a ottimizzare i processi e massimizzare la creazione di valore.",
           image: approachDesign
         },
         {
@@ -114,7 +114,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "Design e Desenvolvimento de Produto",
-          description: "Ajudando empresas a otimizar processos e reduzir custos.",
+          description: "Ajudando empresas a otimizar processos e maximizar a criação de valor.",
           image: approachDesign
         },
         {
@@ -134,7 +134,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
       concepts: [
         {
           title: "产品设计与开发",
-          description: "帮助企业优化流程并降低成本。",
+          description: "帮助企业优化流程并最大化价值创造。",
           image: approachDesign
         },
         {
