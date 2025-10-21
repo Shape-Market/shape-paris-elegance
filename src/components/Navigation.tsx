@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, Globe } from "lucide-react";
+import { Menu, X, Globe, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/shape_market_logo.jpg";
 interface NavigationProps {
@@ -12,76 +12,91 @@ const Navigation = ({
 }: NavigationProps) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isLangOpen, setIsLangOpen] = useState(false);
+  const [isSelectionOpen, setIsSelectionOpen] = useState(false);
+
   const translations = {
     fr: {
-      home: "Accueil",
-      savoirFaire: "Savoir-Faire",
-      selection: "Sélection",
+      about: "À Propos",
+      approach: "Notre Approche",
+      selection: "Notre Sélection",
+      outerwear: "Outerwear",
+      knitwear: "Knitwear",
+      techwear: "Techwear",
       expertise: "Expertise",
-      showroom: "Showroom",
+      studio: "Studio",
       contact: "Contact"
     },
     en: {
-      home: "Home",
-      savoirFaire: "Savoir-Faire",
-      selection: "Selection",
+      about: "About",
+      approach: "Our Approach",
+      selection: "Our Selection",
+      outerwear: "Outerwear",
+      knitwear: "Knitwear",
+      techwear: "Techwear",
       expertise: "Expertise",
-      showroom: "Showroom",
+      studio: "Studio",
       contact: "Contact"
     },
     es: {
-      home: "Inicio",
-      savoirFaire: "Saber Hacer",
-      selection: "Selección",
+      about: "Acerca de",
+      approach: "Nuestro Enfoque",
+      selection: "Nuestra Selección",
+      outerwear: "Outerwear",
+      knitwear: "Knitwear",
+      techwear: "Techwear",
       expertise: "Experiencia",
-      showroom: "Showroom",
+      studio: "Estudio",
       contact: "Contacto"
     },
     it: {
-      home: "Home",
-      savoirFaire: "Savoir-Faire",
-      selection: "Selezione",
+      about: "Chi Siamo",
+      approach: "Il Nostro Approccio",
+      selection: "La Nostra Selezione",
+      outerwear: "Outerwear",
+      knitwear: "Knitwear",
+      techwear: "Techwear",
       expertise: "Competenza",
-      showroom: "Showroom",
+      studio: "Studio",
       contact: "Contatto"
     },
     pt: {
-      home: "Início",
-      savoirFaire: "Savoir-Faire",
-      selection: "Seleção",
+      about: "Sobre",
+      approach: "Nossa Abordagem",
+      selection: "Nossa Seleção",
+      outerwear: "Outerwear",
+      knitwear: "Knitwear",
+      techwear: "Techwear",
       expertise: "Experiência",
-      showroom: "Showroom",
+      studio: "Estúdio",
       contact: "Contato"
     },
     zh: {
-      home: "首页",
-      savoirFaire: "专业技艺",
-      selection: "精选系列",
+      about: "关于",
+      approach: "我们的方法",
+      selection: "我们的精选",
+      outerwear: "外套系列",
+      knitwear: "针织系列",
+      techwear: "科技服装",
       expertise: "专业能力",
-      showroom: "展厅",
+      studio: "工作室",
       contact: "联系我们"
     }
   };
   const t = translations[currentLang];
-  const navItems = [{
-    label: t.home,
-    href: "#home"
-  }, {
-    label: t.savoirFaire,
-    href: "#savoir-faire"
-  }, {
-    label: t.selection,
-    href: "#selection"
-  }, {
-    label: t.expertise,
-    href: "#expertise"
-  }, {
-    label: t.showroom,
-    href: "#showroom"
-  }, {
-    label: t.contact,
-    href: "#contact"
-  }];
+  
+  const navItems = [
+    { label: t.about, href: "#introduction" },
+    { label: t.approach, href: "#savoir-faire" },
+    { label: t.expertise, href: "#expertise" },
+    { label: t.studio, href: "#showroom" },
+    { label: t.contact, href: "#contact" }
+  ];
+
+  const selectionSubItems = [
+    { label: t.outerwear, href: "#selection" },
+    { label: t.knitwear, href: "#selection" },
+    { label: t.techwear, href: "#selection" }
+  ];
   const languages = [{
     code: 'fr' as const,
     label: 'FR'
@@ -114,9 +129,49 @@ const Navigation = ({
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
-            {navItems.map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
+            {navItems.slice(0, 2).map(item => (
+              <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
                 {item.label}
-              </a>)}
+              </a>
+            ))}
+            
+            {/* Selection Dropdown */}
+            <div className="relative">
+              <button 
+                onClick={() => setIsSelectionOpen(!isSelectionOpen)}
+                onMouseEnter={() => setIsSelectionOpen(true)}
+                onMouseLeave={() => setIsSelectionOpen(false)}
+                className="flex items-center gap-1 text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors"
+              >
+                {t.selection}
+                <ChevronDown className="w-3 h-3" />
+              </button>
+              
+              {isSelectionOpen && (
+                <div 
+                  className="absolute top-full left-0 mt-2 bg-background border border-border shadow-lg min-w-[160px]"
+                  onMouseEnter={() => setIsSelectionOpen(true)}
+                  onMouseLeave={() => setIsSelectionOpen(false)}
+                >
+                  {selectionSubItems.map(subItem => (
+                    <a
+                      key={subItem.label}
+                      href={subItem.href}
+                      className="block px-6 py-3 text-sm font-body font-light tracking-wide hover:bg-secondary transition-colors"
+                      onClick={() => setIsSelectionOpen(false)}
+                    >
+                      {subItem.label}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {navItems.slice(2).map(item => (
+              <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
+                {item.label}
+              </a>
+            ))}
             
             {/* Language Selector */}
             <div className="relative">
@@ -145,9 +200,34 @@ const Navigation = ({
         {/* Mobile Navigation */}
         {isMenuOpen && <div className="lg:hidden border-t border-border py-6">
             <div className="flex flex-col gap-6">
-              {navItems.map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
+              {navItems.slice(0, 2).map(item => (
+                <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
                   {item.label}
-                </a>)}
+                </a>
+              ))}
+              
+              {/* Mobile Selection with Submenu */}
+              <div className="flex flex-col gap-2">
+                <span className="text-sm font-body font-light tracking-wide">{t.selection}</span>
+                <div className="flex flex-col gap-3 pl-4">
+                  {selectionSubItems.map(subItem => (
+                    <a
+                      key={subItem.label}
+                      href={subItem.href}
+                      className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {subItem.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              {navItems.slice(2).map(item => (
+                <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
+                  {item.label}
+                </a>
+              ))}
               
               <div className="flex gap-4 pt-4 border-t border-border">
                 {languages.map(lang => <button key={lang.code} onClick={() => {
