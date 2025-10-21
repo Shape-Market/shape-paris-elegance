@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import approachDesign from "@/assets/approach-design.jpg";
-import approachSourcing from "@/assets/fabric-rolls-sourcing-original.jpg";
+import approachSourcing from "@/assets/fabric-rolls-sourcing-sharp.jpg";
 import approachProduction from "@/assets/approach-production.jpg";
 
 interface SavoirFaireProps {
