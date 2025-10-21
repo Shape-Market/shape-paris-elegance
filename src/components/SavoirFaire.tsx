@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import approachDesign from "@/assets/approach-design.jpg";
-import approachSourcing from "@/assets/fabric-rolls-sourcing.jpg";
+import approachSourcing from "@/assets/fabric-rolls-stacked.jpg";
 import approachProduction from "@/assets/approach-production.jpg";
 
 interface SavoirFaireProps {
@@ -178,6 +178,8 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
                   <img 
                     src={concept.image} 
                     alt={concept.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
