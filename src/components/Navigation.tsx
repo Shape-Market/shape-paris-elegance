@@ -17,8 +17,8 @@ const Navigation = ({
   const translations = {
     fr: {
       about: "À Propos",
-      approach: "Notre Approche",
-      selection: "Notre Sélection",
+      approach: "Approche",
+      selection: "Sélection",
       outerwear: "Outerwear",
       knitwear: "Knitwear",
       techwear: "Techwear",
@@ -28,8 +28,8 @@ const Navigation = ({
     },
     en: {
       about: "About",
-      approach: "Our Approach",
-      selection: "Our Selection",
+      approach: "Approach",
+      selection: "Selection",
       outerwear: "Outerwear",
       knitwear: "Knitwear",
       techwear: "Techwear",
@@ -39,8 +39,8 @@ const Navigation = ({
     },
     es: {
       about: "Acerca de",
-      approach: "Nuestro Enfoque",
-      selection: "Nuestra Selección",
+      approach: "Enfoque",
+      selection: "Selección",
       outerwear: "Outerwear",
       knitwear: "Knitwear",
       techwear: "Techwear",
@@ -50,8 +50,8 @@ const Navigation = ({
     },
     it: {
       about: "Chi Siamo",
-      approach: "Il Nostro Approccio",
-      selection: "La Nostra Selezione",
+      approach: "Approccio",
+      selection: "Selezione",
       outerwear: "Outerwear",
       knitwear: "Knitwear",
       techwear: "Techwear",
@@ -61,8 +61,8 @@ const Navigation = ({
     },
     pt: {
       about: "Sobre",
-      approach: "Nossa Abordagem",
-      selection: "Nossa Seleção",
+      approach: "Abordagem",
+      selection: "Seleção",
       outerwear: "Outerwear",
       knitwear: "Knitwear",
       techwear: "Techwear",
@@ -72,8 +72,8 @@ const Navigation = ({
     },
     zh: {
       about: "关于",
-      approach: "我们的方法",
-      selection: "我们的精选",
+      approach: "方法",
+      selection: "精选",
       outerwear: "外套系列",
       knitwear: "针织系列",
       techwear: "科技服装",
