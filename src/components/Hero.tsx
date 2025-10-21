@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import heroImage from "@/assets/hero-craftsmanship.jpg";
 
 interface HeroProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Hero = ({ currentLang }: HeroProps) => {
@@ -24,6 +24,18 @@ const Hero = ({ currentLang }: HeroProps) => {
     es: {
       title: "Shape Market",
       description: "Nacida en París y elaborada con savoir-faire"
+    },
+    it: {
+      title: "Shape Market",
+      description: "Nata a Parigi e creata con savoir-faire"
+    },
+    pt: {
+      title: "Shape Market",
+      description: "Nascida em Paris e criada com savoir-faire"
+    },
+    zh: {
+      title: "Shape Market",
+      description: "诞生于巴黎，以法式工艺精心打造"
     }
   };
 

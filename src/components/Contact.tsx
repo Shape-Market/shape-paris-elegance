@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Mail, MapPin, Clock } from "lucide-react";
 
 interface ContactProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Contact = ({ currentLang }: ContactProps) => {
@@ -51,6 +51,33 @@ const Contact = ({ currentLang }: ContactProps) => {
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Viernes: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    it: {
+      title: "Contattaci",
+      subtitle: "Per appuntamenti, collaborazioni o richieste",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
+        { icon: Clock, text: "Lunedì - Venerdì: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    pt: {
+      title: "Contate-nos",
+      subtitle: "Para agendamentos, colaborações ou consultas",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
+        { icon: Clock, text: "Segunda - Sexta: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    zh: {
+      title: "联系我们",
+      subtitle: "预约、合作或咨询",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
+        { icon: Clock, text: "周一至周五：10h - 19h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }

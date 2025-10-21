@@ -3,7 +3,7 @@ import { MapPin, Clock, Mail } from "lucide-react";
 import parisImage from "@/assets/paris-reaumur-bw.jpg";
 
 interface ShowroomProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Showroom = ({ currentLang }: ShowroomProps) => {
@@ -64,6 +64,45 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    it: {
+      title: "Il Nostro Showroom",
+      subtitle: "Nel cuore di Parigi, il nostro showroom incarna il battito creativo e l'eccellenza artigianale della città",
+      address: "110 Rue Réaumur",
+      city: "75002 Parigi, Francia",
+      hours: "Lun - Sab: 10h - 19h",
+      appointmentLabel: "Su Appuntamento",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
+        { icon: Clock, text: "Lunedì - Sabato: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    pt: {
+      title: "Nosso Showroom",
+      subtitle: "No coração de Paris, nosso showroom incorpora o pulso criativo e a excelência artesanal da cidade",
+      address: "110 Rue Réaumur",
+      city: "75002 Paris, França",
+      hours: "Seg - Sáb: 10h - 19h",
+      appointmentLabel: "Com Hora Marcada",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
+        { icon: Clock, text: "Segunda - Sábado: 10h - 19h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    zh: {
+      title: "我们的展厅",
+      subtitle: "位于巴黎市中心，我们的展厅体现了这座城市的创意脉搏和工艺卓越",
+      address: "110 Rue Réaumur",
+      city: "75002 巴黎，法国",
+      hours: "周一至周六：10h - 19h",
+      appointmentLabel: "需预约",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
+        { icon: Clock, text: "周一至周六：10h - 19h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }

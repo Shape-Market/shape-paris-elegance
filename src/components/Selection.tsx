@@ -4,7 +4,7 @@ import knitwearImg from "@/assets/selection-knitwear.jpg";
 import techwearImg from "@/assets/selection-techwear.jpg";
 
 interface SelectionProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Selection = ({ currentLang }: SelectionProps) => {
@@ -96,6 +96,78 @@ const Selection = ({ currentLang }: SelectionProps) => {
         {
           name: "Techwear",
           description: "Combinando técnicas avanzadas y tecnologías de vanguardia, realizamos sus modelos de techwear bajo demanda. Asociación de materiales contrastados, relieve 3D, corte láser o tejido técnico térmico: cada pieza ofrece posibilidades técnicas inéditas para concretar sus ideas más ambiciosas.",
+          image: techwearImg,
+          type: "image"
+        }
+      ]
+    },
+    it: {
+      title: "La Nostra Selezione",
+      subtitle: "Una selezione di capi contemporanei e senza tempo — sempre in sintonia con il presente",
+      categories: [
+        {
+          name: "Outerwear",
+          description: "Specialisti in outerwear premium, trasformiamo i vostri design in capi eccezionali. Grazie alla nostra esperienza, ogni modello è realizzato con precisione, qualità e fedele ai vostri standard.",
+          image: outerwearImg,
+          type: "image"
+        },
+        {
+          name: "Knitwear",
+          description: "Padroneggiando calibri da 3 a 18, maglieria tecnica con texture sempre più innovative e senza cuciture, spingiamo i confini tecnici per dare vita alla vostra creatività.",
+          image: knitwearImg,
+          type: "image"
+        },
+        {
+          name: "Techwear",
+          description: "Combinando tecniche avanzate e tecnologie all'avanguardia, realizziamo i vostri modelli techwear su richiesta. Associazione di materiali contrastanti, rilievo 3D, taglio laser o tessitura tecnica termica: ogni capo offre possibilità tecniche inedite per concretizzare le vostre idee più ambiziose.",
+          image: techwearImg,
+          type: "image"
+        }
+      ]
+    },
+    pt: {
+      title: "Nossa Seleção",
+      subtitle: "Uma seleção de peças contemporâneas e atemporais — sempre em sintonia com o presente",
+      categories: [
+        {
+          name: "Outerwear",
+          description: "Especialistas em outerwear premium, transformamos seus designs em peças excepcionais. Através de nossa expertise, cada modelo é realizado com precisão, qualidade e fiel aos seus padrões.",
+          image: outerwearImg,
+          type: "image"
+        },
+        {
+          name: "Knitwear",
+          description: "Dominando calibres de 3 a 18, malha técnica com texturas cada vez mais inovadoras e construção sem costura, ultrapassamos os limites técnicos para dar vida à sua criatividade.",
+          image: knitwearImg,
+          type: "image"
+        },
+        {
+          name: "Techwear",
+          description: "Combinando técnicas avançadas e tecnologias de ponta, criamos seus modelos de techwear sob demanda. Combinação de materiais contrastantes, relevo 3D, corte a laser ou tecelagem técnica térmica: cada peça oferece possibilidades técnicas inéditas para realizar suas ideias mais ambiciosas.",
+          image: techwearImg,
+          type: "image"
+        }
+      ]
+    },
+    zh: {
+      title: "我们的精选系列",
+      subtitle: "当代与永恒的服装精选——始终与当下保持同步",
+      categories: [
+        {
+          name: "外套系列",
+          description: "作为高端外套专家，我们将您的设计转化为卓越的作品。凭借我们的专业知识，每个款式都以精确、优质并忠于您的标准制作。",
+          image: outerwearImg,
+          type: "image"
+        },
+        {
+          name: "针织系列",
+          description: "掌握3至18号针织技术，采用日益创新的质地和无缝结构的技术针织，我们突破技术界限，让您的创意焕发生机。",
+          image: knitwearImg,
+          type: "image"
+        },
+        {
+          name: "科技服装",
+          description: "结合先进技术和尖端科技，我们按需制作您的科技服装款式。对比材料组合、3D压花、激光切割或技术热编织：每件作品都提供前所未有的技术可能性，实现您最雄心勃勃的想法。",
           image: techwearImg,
           type: "image"
         }

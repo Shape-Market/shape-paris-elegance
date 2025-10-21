@@ -4,7 +4,7 @@ import approachSourcing from "@/assets/approach-sourcing.jpg";
 import approachProduction from "@/assets/approach-production.jpg";
 
 interface SavoirFaireProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
@@ -85,6 +85,66 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Gestión de Producción y Logística",
           description: "Seguimiento y coordinación para asegurar la excelencia en cada etapa, desde la producción hasta la entrega.",
+          image: approachProduction
+        }
+      ]
+    },
+    it: {
+      title: "Il Nostro Approccio",
+      concepts: [
+        {
+          title: "Design e Sviluppo Prodotto",
+          description: "Aiutiamo le aziende a ottimizzare i processi e ridurre i costi.",
+          image: approachDesign
+        },
+        {
+          title: "Approvvigionamento Materiali e Prodotti",
+          description: "Selezione rigorosa con partner chiave per garantire la qualità e soddisfare i requisiti eco-responsabili.",
+          image: approachSourcing
+        },
+        {
+          title: "Gestione Produzione e Logistica",
+          description: "Monitoraggio e coordinamento per garantire l'eccellenza in ogni fase, dalla produzione alla consegna.",
+          image: approachProduction
+        }
+      ]
+    },
+    pt: {
+      title: "Nossa Abordagem",
+      concepts: [
+        {
+          title: "Design e Desenvolvimento de Produto",
+          description: "Ajudando empresas a otimizar processos e reduzir custos.",
+          image: approachDesign
+        },
+        {
+          title: "Fornecimento de Materiais e Produtos",
+          description: "Seleção rigorosa com parceiros-chave para garantir qualidade e atender requisitos eco-responsáveis.",
+          image: approachSourcing
+        },
+        {
+          title: "Gestão de Produção e Logística",
+          description: "Monitoramento e coordenação para garantir excelência em cada etapa, da produção à entrega.",
+          image: approachProduction
+        }
+      ]
+    },
+    zh: {
+      title: "我们的方法",
+      concepts: [
+        {
+          title: "产品设计与开发",
+          description: "帮助企业优化流程并降低成本。",
+          image: approachDesign
+        },
+        {
+          title: "材料和产品采购",
+          description: "与关键合作伙伴进行严格筛选，以确保质量并满足环保要求。",
+          image: approachSourcing
+        },
+        {
+          title: "生产管理与物流",
+          description: "监控和协调，确保从生产到交付的每个阶段都达到卓越标准。",
           image: approachProduction
         }
       ]

@@ -1,7 +1,7 @@
 import logoImage from "@/assets/shape-market-logo.png";
 
 interface FooterProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Footer = ({ currentLang }: FooterProps) => {
@@ -22,6 +22,21 @@ const Footer = ({ currentLang }: FooterProps) => {
       rights: "Todos los derechos reservados",
       privacy: "Privacidad",
       terms: "Términos"
+    },
+    it: {
+      rights: "Tutti i diritti riservati",
+      privacy: "Privacy",
+      terms: "Termini"
+    },
+    pt: {
+      rights: "Todos os direitos reservados",
+      privacy: "Privacidade",
+      terms: "Termos"
+    },
+    zh: {
+      rights: "版权所有",
+      privacy: "隐私政策",
+      terms: "条款"
     }
   };
 

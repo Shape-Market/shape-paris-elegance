@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 interface ExpertiseProps {
-  currentLang: 'fr' | 'en' | 'es';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
 
 const Expertise = ({ currentLang }: ExpertiseProps) => {
@@ -55,6 +55,36 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
         { number: "Innovación", label: "Producto" }
       ],
       description: "Con más de 15 años en moda de alta gama, Shape Market está completamente verticalizado — desde el diseño hasta la producción — garantizando un control de calidad completo."
+    },
+    it: {
+      title: "La Nostra Competenza",
+      subtitle: "Eccellenza e Tradizione",
+      stats: [
+        { number: "15+", label: "Anni di Esperienza" },
+        { number: "100%", label: "Verticalizzato" },
+        { number: "Innovazione", label: "Prodotto" }
+      ],
+      description: "Con oltre 15 anni nella moda di alta gamma, Shape Market è completamente verticalizzato — dal design alla produzione — garantendo un controllo qualità completo."
+    },
+    pt: {
+      title: "Nossa Experiência",
+      subtitle: "Excelência e Tradição",
+      stats: [
+        { number: "15+", label: "Anos de Experiência" },
+        { number: "100%", label: "Verticalizado" },
+        { number: "Inovação", label: "Produto" }
+      ],
+      description: "Com mais de 15 anos em moda de alta gama, a Shape Market é totalmente verticalizada — do design à produção — garantindo controle total de qualidade."
+    },
+    zh: {
+      title: "我们的专业能力",
+      subtitle: "卓越与传统",
+      stats: [
+        { number: "15+", label: "年经验" },
+        { number: "100%", label: "垂直整合" },
+        { number: "创新", label: "产品" }
+      ],
+      description: "凭借在高端时尚领域超过15年的经验，Shape Market实现了从设计到生产的完全垂直整合，确保全程质量控制。"
     }
   };
 

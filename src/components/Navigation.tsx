@@ -3,8 +3,8 @@ import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/shape_market_logo.jpg";
 interface NavigationProps {
-  currentLang: 'fr' | 'en' | 'es';
-  onLanguageChange: (lang: 'fr' | 'en' | 'es') => void;
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  onLanguageChange: (lang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh') => void;
 }
 const Navigation = ({
   currentLang,
@@ -36,6 +36,30 @@ const Navigation = ({
       expertise: "Experiencia",
       showroom: "Showroom",
       contact: "Contacto"
+    },
+    it: {
+      home: "Home",
+      savoirFaire: "Savoir-Faire",
+      selection: "Selezione",
+      expertise: "Competenza",
+      showroom: "Showroom",
+      contact: "Contatto"
+    },
+    pt: {
+      home: "Início",
+      savoirFaire: "Savoir-Faire",
+      selection: "Seleção",
+      expertise: "Experiência",
+      showroom: "Showroom",
+      contact: "Contato"
+    },
+    zh: {
+      home: "首页",
+      savoirFaire: "专业技艺",
+      selection: "精选系列",
+      expertise: "专业能力",
+      showroom: "展厅",
+      contact: "联系我们"
     }
   };
   const t = translations[currentLang];
@@ -67,6 +91,15 @@ const Navigation = ({
   }, {
     code: 'es' as const,
     label: 'ES'
+  }, {
+    code: 'it' as const,
+    label: 'IT'
+  }, {
+    code: 'pt' as const,
+    label: 'PT'
+  }, {
+    code: 'zh' as const,
+    label: '中文'
   }];
   return <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto px-6 lg:px-12">

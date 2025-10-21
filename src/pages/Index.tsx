@@ -10,7 +10,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 const Index = () => {
-  const [currentLang, setCurrentLang] = useState<'fr' | 'en' | 'es'>('fr');
+  const [currentLang, setCurrentLang] = useState<'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh'>('fr');
 
   return (
     <div className="min-h-screen">
