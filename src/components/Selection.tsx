@@ -185,26 +185,26 @@ const Selection = ({ currentLang }: SelectionProps) => {
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <div className="text-center mb-20">
-            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 whitespace-nowrap">
+          <div className="text-center mb-12 sm:mb-16 md:mb-20">
+            <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6">
               {t.title}
             </h2>
-            <p className="font-display text-lg sm:text-xl md:text-2xl text-muted-foreground font-light max-w-4xl mx-auto whitespace-nowrap">
+            <p className="font-display text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-muted-foreground font-light max-w-4xl mx-auto px-4">
               {t.subtitle}
             </p>
           </div>
 
-          <div className="space-y-24 lg:space-y-32">
+          <div className="space-y-16 sm:space-y-20 md:space-y-24 lg:space-y-32">
             {t.categories.map((category, index) => {
               const isImageRight = index % 2 === 0;
               
               return (
                 <div 
                   key={index}
-                  className={`flex flex-col md:flex-row ${isImageRight ? '' : 'md:flex-row-reverse'} gap-8 md:gap-12 lg:gap-16`}
+                  className={`flex flex-col sm:flex-row ${isImageRight ? '' : 'sm:flex-row-reverse'} gap-6 sm:gap-8 md:gap-12 lg:gap-16`}
                   style={{ transitionDelay: `${index * 100}ms` }}
                 >
-                  <div className="w-full md:w-1/2">
+                  <div className="w-full sm:w-1/2">
                     <div className="aspect-[4/5] overflow-hidden bg-grey-100 group luxury-hover h-full">
                       <img 
                         src={category.image}
@@ -213,11 +213,11 @@ const Selection = ({ currentLang }: SelectionProps) => {
                       />
                     </div>
                   </div>
-                  <div className="w-full md:w-1/2 flex flex-col justify-center">
-                    <h3 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold mb-6">
+                  <div className="w-full sm:w-1/2 flex flex-col justify-center">
+                    <h3 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold mb-4 sm:mb-6">
                       {category.name}
                     </h3>
-                    <p className="font-body text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
+                    <p className="font-body text-base sm:text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
                       {category.description}
                     </p>
                   </div>

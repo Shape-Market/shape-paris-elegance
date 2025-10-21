@@ -98,11 +98,11 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <div className="text-center mb-20">
-            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 whitespace-nowrap">
+          <div className="text-center mb-12 sm:mb-16 md:mb-20">
+            <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6">
               {t.title}
             </h2>
-            <p className="font-display text-lg sm:text-xl md:text-2xl font-light opacity-80">
+            <p className="font-display text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl font-light opacity-80">
               {t.subtitle}
             </p>
           </div>
