@@ -181,7 +181,7 @@ const Selection = ({ currentLang }: SelectionProps) => {
     <section 
       id="selection" 
       ref={sectionRef}
-      className="py-16"
+      className="py-16 scroll-mt-20"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>

@@ -114,7 +114,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
     <section 
       id="showroom" 
       ref={sectionRef}
-      className="py-16 bg-white"
+      className="py-16 bg-white scroll-mt-20"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>

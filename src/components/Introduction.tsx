@@ -60,8 +60,9 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
 
   return (
     <section 
+      id="introduction"
       ref={sectionRef}
-      className={`py-16 bg-white transition-opacity duration-1000 ${
+      className={`py-16 bg-white transition-opacity duration-1000 scroll-mt-20 ${
         isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'
       }`}
     >
