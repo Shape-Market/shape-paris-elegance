@@ -13,7 +13,6 @@ const Navigation = ({
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isLangOpen, setIsLangOpen] = useState(false);
   const [isSelectionOpen, setIsSelectionOpen] = useState(false);
-
   const translations = {
     fr: {
       about: "À Propos",
@@ -83,20 +82,32 @@ const Navigation = ({
     }
   };
   const t = translations[currentLang];
-  
-  const navItems = [
-    { label: t.about, href: "#introduction" },
-    { label: t.approach, href: "#savoir-faire" },
-    { label: t.expertise, href: "#expertise" },
-    { label: t.studio, href: "#showroom" },
-    { label: t.contact, href: "#contact" }
-  ];
-
-  const selectionSubItems = [
-    { label: t.outerwear, href: "#selection" },
-    { label: t.knitwear, href: "#selection" },
-    { label: t.techwear, href: "#selection" }
-  ];
+  const navItems = [{
+    label: t.about,
+    href: "#introduction"
+  }, {
+    label: t.approach,
+    href: "#savoir-faire"
+  }, {
+    label: t.expertise,
+    href: "#expertise"
+  }, {
+    label: t.studio,
+    href: "#showroom"
+  }, {
+    label: t.contact,
+    href: "#contact"
+  }];
+  const selectionSubItems = [{
+    label: t.outerwear,
+    href: "#selection"
+  }, {
+    label: t.knitwear,
+    href: "#selection"
+  }, {
+    label: t.techwear,
+    href: "#selection"
+  }];
   const languages = [{
     code: 'fr' as const,
     label: 'FR'
@@ -122,56 +133,34 @@ const Navigation = ({
           {/* Logo */}
           <a href="#home" className="flex items-center gap-1.5 sm:gap-2 md:gap-3 shrink-0">
             <img src={logo} alt="Shape Market" className="h-5 sm:h-6 md:h-8 w-auto" />
-            <span className="font-serif tracking-[0.1em] sm:tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs sm:text-sm md:text-lg font-normal whitespace-nowrap">
+            <span className="font-serif tracking-[0.1em] sm:tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs sm:text-sm font-normal whitespace-nowrap md:text-2xl">
               SHAPE MARKET
             </span>
           </a>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
-            {navItems.slice(0, 2).map(item => (
-              <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
+            {navItems.slice(0, 2).map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
                 {item.label}
-              </a>
-            ))}
+              </a>)}
             
             {/* Selection Dropdown */}
             <div className="relative">
-              <button 
-                onClick={() => setIsSelectionOpen(!isSelectionOpen)}
-                onMouseEnter={() => setIsSelectionOpen(true)}
-                onMouseLeave={() => setIsSelectionOpen(false)}
-                className="flex items-center gap-1 text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors"
-              >
+              <button onClick={() => setIsSelectionOpen(!isSelectionOpen)} onMouseEnter={() => setIsSelectionOpen(true)} onMouseLeave={() => setIsSelectionOpen(false)} className="flex items-center gap-1 text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
                 {t.selection}
                 <ChevronDown className="w-3 h-3" />
               </button>
               
-              {isSelectionOpen && (
-                <div 
-                  className="absolute top-full left-0 mt-2 bg-background border border-border shadow-lg min-w-[160px]"
-                  onMouseEnter={() => setIsSelectionOpen(true)}
-                  onMouseLeave={() => setIsSelectionOpen(false)}
-                >
-                  {selectionSubItems.map(subItem => (
-                    <a
-                      key={subItem.label}
-                      href={subItem.href}
-                      className="block px-6 py-3 text-sm font-body font-light tracking-wide hover:bg-secondary transition-colors"
-                      onClick={() => setIsSelectionOpen(false)}
-                    >
+              {isSelectionOpen && <div className="absolute top-full left-0 mt-2 bg-background border border-border shadow-lg min-w-[160px]" onMouseEnter={() => setIsSelectionOpen(true)} onMouseLeave={() => setIsSelectionOpen(false)}>
+                  {selectionSubItems.map(subItem => <a key={subItem.label} href={subItem.href} className="block px-6 py-3 text-sm font-body font-light tracking-wide hover:bg-secondary transition-colors" onClick={() => setIsSelectionOpen(false)}>
                       {subItem.label}
-                    </a>
-                  ))}
-                </div>
-              )}
+                    </a>)}
+                </div>}
             </div>
 
-            {navItems.slice(2).map(item => (
-              <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
+            {navItems.slice(2).map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors">
                 {item.label}
-              </a>
-            ))}
+              </a>)}
             
             {/* Language Selector */}
             <div className="relative">
@@ -200,34 +189,23 @@ const Navigation = ({
         {/* Mobile Navigation */}
         {isMenuOpen && <div className="lg:hidden border-t border-border py-6">
             <div className="flex flex-col gap-6">
-              {navItems.slice(0, 2).map(item => (
-                <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
+              {navItems.slice(0, 2).map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
                   {item.label}
-                </a>
-              ))}
+                </a>)}
               
               {/* Mobile Selection with Submenu */}
               <div className="flex flex-col gap-2">
                 <span className="text-sm font-body font-light tracking-wide">{t.selection}</span>
                 <div className="flex flex-col gap-3 pl-4">
-                  {selectionSubItems.map(subItem => (
-                    <a
-                      key={subItem.label}
-                      href={subItem.href}
-                      className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors"
-                      onClick={() => setIsMenuOpen(false)}
-                    >
+                  {selectionSubItems.map(subItem => <a key={subItem.label} href={subItem.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
                       {subItem.label}
-                    </a>
-                  ))}
+                    </a>)}
                 </div>
               </div>
 
-              {navItems.slice(2).map(item => (
-                <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
+              {navItems.slice(2).map(item => <a key={item.href} href={item.href} className="text-sm font-body font-light tracking-wide hover:text-grey-600 transition-colors" onClick={() => setIsMenuOpen(false)}>
                   {item.label}
-                </a>
-              ))}
+                </a>)}
               
               <div className="flex gap-4 pt-4 border-t border-border">
                 {languages.map(lang => <button key={lang.code} onClick={() => {
