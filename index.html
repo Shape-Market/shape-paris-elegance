@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="fr">
   <head>
+    <!-- Google Consent Mode v2 -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      
+      // Default consent to denied as a placeholder
+      // This will be updated when the user interacts with the banner
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+    </script>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MC02DX0Y4S"></script>
     <script>
@@ -8,7 +24,9 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'G-MC02DX0Y4S');
+      gtag('config', 'G-MC02DX0Y4S', {
+        'anonymize_ip': true
+      });
     </script>
     
     <meta charset="UTF-8" />

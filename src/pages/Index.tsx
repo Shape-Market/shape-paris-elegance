@@ -8,6 +8,7 @@ import Expertise from "@/components/Expertise";
 import Showroom from "@/components/Showroom";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import ConsentBanner from "@/components/ConsentBanner";
 
 const Index = () => {
   const [currentLang, setCurrentLang] = useState<'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh'>('fr');
@@ -23,6 +24,7 @@ const Index = () => {
       <Showroom currentLang={currentLang} />
       <Contact currentLang={currentLang} />
       <Footer currentLang={currentLang} />
+      <ConsentBanner />
     </div>
   );
 };
