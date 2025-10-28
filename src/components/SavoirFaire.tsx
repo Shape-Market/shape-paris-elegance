@@ -35,17 +35,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Design de Produit et Développement",
           description: "Accompagnement des entreprises pour optimiser les processus et maximiser la création de valeur.",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "Sourcing Matériaux et Produits",
           description: "Sélection rigoureuse auprès de partenaires clés pour garantir la qualité et répondre aux exigences éco-responsables.",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "Gestion de Production et Logistique",
           description: "Suivi et coordination pour assurer l'excellence à chaque étape, de la production à la livraison.",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     },
@@ -55,17 +58,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Product Design and Development",
           description: "Helping businesses streamline processes and maximize value creation.",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "Sourcing Materials and Products",
           description: "Rigorous selection with key partners to guarantee quality and meet eco-responsible requirements.",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "Production Management & Logistic",
           description: "Monitoring and coordination to ensure excellence at every stage, from production to delivery.",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     },
@@ -75,17 +81,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Diseño de Producto y Desarrollo",
           description: "Ayudando a las empresas a optimizar procesos y maximizar la creación de valor.",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "Abastecimiento de Materiales y Productos",
           description: "Selección rigurosa con socios clave para garantizar la calidad y cumplir con los requisitos eco-responsables.",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "Gestión de Producción y Logística",
           description: "Seguimiento y coordinación para asegurar la excelencia en cada etapa, desde la producción hasta la entrega.",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     },
@@ -95,17 +104,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Design e Sviluppo Prodotto",
           description: "Aiutiamo le aziende a ottimizzare i processi e massimizzare la creazione di valore.",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "Approvvigionamento Materiali e Prodotti",
           description: "Selezione rigorosa con partner chiave per garantire la qualità e soddisfare i requisiti eco-responsabili.",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "Gestione Produzione e Logistica",
           description: "Monitoraggio e coordinamento per garantire l'eccellenza in ogni fase, dalla produzione alla consegna.",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     },
@@ -115,17 +127,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "Design e Desenvolvimento de Produto",
           description: "Ajudando empresas a otimizar processos e maximizar a criação de valor.",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "Fornecimento de Materiais e Produtos",
           description: "Seleção rigorosa com parceiros-chave para garantir qualidade e atender requisitos eco-responsáveis.",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "Gestão de Produção e Logística",
           description: "Monitoramento e coordenação para garantir excelência em cada etapa, da produção à entrega.",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     },
@@ -135,17 +150,20 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
         {
           title: "产品设计与开发",
           description: "帮助企业优化流程并最大化价值创造。",
-          image: approachDesign
+          image: approachDesign,
+          imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
         },
         {
           title: "材料和产品采购",
           description: "与关键合作伙伴进行严格筛选，以确保质量并满足环保要求。",
-          image: approachSourcing
+          image: approachSourcing,
+          imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
         },
         {
           title: "生产管理与物流",
           description: "监控和协调，确保从生产到交付的每个阶段都达到卓越标准。",
-          image: approachProduction
+          image: approachProduction,
+          imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
         }
       ]
     }
@@ -177,7 +195,7 @@ const SavoirFaire = ({ currentLang }: SavoirFaireProps) => {
                 <div className="overflow-hidden rounded-lg mb-6 aspect-[4/3]">
                   <img 
                     src={concept.image} 
-                    alt={concept.title}
+                    alt={concept.imageAlt}
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 grayscale"

@@ -47,7 +47,7 @@ const Hero = ({ currentLang }: HeroProps) => {
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Luxury craftsmanship"
+          alt="Luxury fashion craftsmanship detail - premium fabric and haute couture techniques by Shape Market Paris"
           className="w-full h-full object-cover opacity-70"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/50 to-background" />

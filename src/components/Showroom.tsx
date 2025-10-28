@@ -131,7 +131,8 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
             <div className="aspect-[16/9] overflow-hidden">
               <img 
                 src={parisImage}
-                alt="Paris location"
+                alt="Shape Market showroom location - Rue Réaumur Paris 2nd arrondissement fashion district"
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
