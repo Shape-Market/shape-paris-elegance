@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { MapPin, Clock, Mail } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import parisImage from "@/assets/paris-reaumur-bw.jpg";
+import studioInterior1 from "@/assets/studio-interior-1.png";
+import studioInterior2 from "@/assets/studio-interior-2.png";
 
 interface ShowroomProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
@@ -8,7 +10,14 @@ interface ShowroomProps {
 
 const Showroom = ({ currentLang }: ShowroomProps) => {
   const [isVisible, setIsVisible] = useState(false);
+  const [currentSlide, setCurrentSlide] = useState(0);
   const sectionRef = useRef<HTMLDivElement>(null);
+
+  const images = [
+    { src: parisImage, alt: "Shape Market showroom location - Rue Réaumur Paris 2nd arrondissement fashion district" },
+    { src: studioInterior1, alt: "Shape Market studio interior - meeting room with fashion collections" },
+    { src: studioInterior2, alt: "Shape Market studio workspace - design area with clothing racks" }
+  ];
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -27,84 +36,44 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
     return () => observer.disconnect();
   }, []);
 
+  const nextSlide = () => {
+    setCurrentSlide((prev) => (prev + 1) % images.length);
+  };
+
+  const prevSlide = () => {
+    setCurrentSlide((prev) => (prev - 1 + images.length) % images.length);
+  };
+
   const translations = {
     fr: {
       title: "Le Studio Produit",
       subtitle: "Au cœur de Paris, notre studio est un lieu d'échange et d'expertise, où créativité et savoir-faire se rencontrent.",
-      address: "110 Rue Réaumur",
-      city: "75002 Paris, France",
-      hours: "Lun - Sam: 10h - 19h",
-      appointmentLabel: "Sur Rendez-vous",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Lundi - Samedi: 10h - 19h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, Paris)"
     },
     en: {
       title: "Our Showroom",
       subtitle: "In the heart of Paris, our showroom embodies the city's creative pulse and craftsmanship excellence",
-      address: "110 Rue Réaumur",
-      city: "75002 Paris, France",
-      hours: "Mon - Sat: 10am - 7pm",
-      appointmentLabel: "By Appointment",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Monday - Saturday: 10am - 7pm" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, Paris)"
     },
     es: {
       title: "Nuestro Showroom",
       subtitle: "En el corazón de París, nuestro showroom encarna el pulso creativo y la excelencia artesanal de la ciudad",
-      address: "110 Rue Réaumur",
-      city: "75002 París, Francia",
-      hours: "Lun - Sáb: 10h - 19h",
-      appointmentLabel: "Con Cita Previa",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
-        { icon: Clock, text: "Lunes - Sábado: 10h - 19h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, París)"
     },
     it: {
       title: "Il Nostro Showroom",
       subtitle: "Nel cuore di Parigi, il nostro showroom incarna il battito creativo e l'eccellenza artigianale della città",
-      address: "110 Rue Réaumur",
-      city: "75002 Parigi, Francia",
-      hours: "Lun - Sab: 10h - 19h",
-      appointmentLabel: "Su Appuntamento",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
-        { icon: Clock, text: "Lunedì - Sabato: 10h - 19h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, Parigi)"
     },
     pt: {
       title: "Nosso Showroom",
       subtitle: "No coração de Paris, nosso showroom incorpora o pulso criativo e a excelência artesanal da cidade",
-      address: "110 Rue Réaumur",
-      city: "75002 Paris, França",
-      hours: "Seg - Sáb: 10h - 19h",
-      appointmentLabel: "Com Hora Marcada",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Segunda - Sábado: 10h - 19h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, Paris)"
     },
     zh: {
       title: "我们的展厅",
       subtitle: "位于巴黎市中心，我们的展厅体现了这座城市的创意脉搏和工艺卓越",
-      address: "110 Rue Réaumur",
-      city: "75002 巴黎，法国",
-      hours: "周一至周六：10h - 19h",
-      appointmentLabel: "需预约",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
-        { icon: Clock, text: "周一至周六：10h - 19h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ]
+      caption: "(rue Réaumur, 巴黎)"
     }
   };
 
@@ -128,16 +97,48 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
           </div>
 
           <div className="max-w-4xl mx-auto">
-            <div className="aspect-[16/9] overflow-hidden">
-              <img 
-                src={parisImage}
-                alt="Shape Market showroom location - Rue Réaumur Paris 2nd arrondissement fashion district"
-                loading="lazy"
-                className="w-full h-full object-cover"
-              />
+            <div className="relative">
+              <div className="aspect-[16/9] overflow-hidden">
+                <img 
+                  src={images[currentSlide].src}
+                  alt={images[currentSlide].alt}
+                  loading="lazy"
+                  className="w-full h-full object-cover transition-opacity duration-500"
+                />
+              </div>
+              
+              {/* Navigation Arrows */}
+              <button 
+                onClick={prevSlide}
+                className="absolute left-4 top-1/2 -translate-y-1/2 bg-background/80 hover:bg-background p-2 rounded-full shadow-md transition-all duration-200 hover:scale-110"
+                aria-label="Previous image"
+              >
+                <ChevronLeft className="w-6 h-6" />
+              </button>
+              <button 
+                onClick={nextSlide}
+                className="absolute right-4 top-1/2 -translate-y-1/2 bg-background/80 hover:bg-background p-2 rounded-full shadow-md transition-all duration-200 hover:scale-110"
+                aria-label="Next image"
+              >
+                <ChevronRight className="w-6 h-6" />
+              </button>
+
+              {/* Dots Indicator */}
+              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+                {images.map((_, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setCurrentSlide(index)}
+                    className={`w-2 h-2 rounded-full transition-all duration-200 ${
+                      currentSlide === index ? 'bg-foreground w-4' : 'bg-foreground/40'
+                    }`}
+                    aria-label={`Go to slide ${index + 1}`}
+                  />
+                ))}
+              </div>
             </div>
             <p className="text-xs italic text-muted-foreground mt-2 text-center">
-              (rue Réaumur, Paris)
+              {t.caption}
             </p>
           </div>
         </div>
