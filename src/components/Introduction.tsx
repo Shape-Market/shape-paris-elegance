@@ -26,7 +26,7 @@ const Introduction = ({
   }, []);
   const translations = {
     fr: {
-      title: "À propos",
+      title: "À Propos",
       text: "Un studio de conception de mode offrant des solutions complètes, du concept initial à la production finale. Notre expertise en tendances, tissus et technologies garantit une sélection de produits innovants et de haute qualité, en phase avec les tendances du moment."
     },
     en: {
