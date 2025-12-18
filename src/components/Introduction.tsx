@@ -54,7 +54,7 @@ const Introduction = ({
   return <section id="introduction" ref={sectionRef} className={`py-16 bg-white transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-display text-4xl md:text-5xl font-bold mb-8 lg:text-4xl">
+          <h2 className="font-display text-4xl md:text-5xl font-bold mb-8 lg:text-5xl">
             {t.title}
           </h2>
           <p className="font-sans text-lg md:text-xl leading-relaxed text-foreground/90">
