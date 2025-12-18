@@ -1,34 +1,29 @@
 import { useEffect, useRef, useState } from "react";
-
 interface IntroductionProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
-
-const Introduction = ({ currentLang }: IntroductionProps) => {
+const Introduction = ({
+  currentLang
+}: IntroductionProps) => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-        }
-      },
-      { threshold: 0.1 }
-    );
-
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setIsVisible(true);
+      }
+    }, {
+      threshold: 0.1
+    });
     if (sectionRef.current) {
       observer.observe(sectionRef.current);
     }
-
     return () => {
       if (sectionRef.current) {
         observer.unobserve(sectionRef.current);
       }
     };
   }, []);
-
   const translations = {
     fr: {
       title: "À propos",
@@ -55,20 +50,11 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
       text: "一家时装设计工作室，提供从初步概念到最终生产的完整解决方案。我们在趋势、面料和技术方面的专业知识确保提供创新、高品质的产品选择，与当前趋势保持一致。"
     }
   };
-
   const t = translations[currentLang];
-
-  return (
-    <section 
-      id="introduction"
-      ref={sectionRef}
-      className={`py-16 bg-white transition-opacity duration-1000 scroll-mt-20 ${
-        isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'
-      }`}
-    >
+  return <section id="introduction" ref={sectionRef} className={`py-16 bg-white transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
+          <h2 className="font-display text-4xl md:text-5xl font-bold mb-8 lg:text-5xl">
             {t.title}
           </h2>
           <p className="font-sans text-lg md:text-xl leading-relaxed text-foreground/90">
@@ -76,8 +62,6 @@ const Introduction = ({ currentLang }: IntroductionProps) => {
           </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Introduction;
