@@ -133,7 +133,7 @@ const Navigation = ({
           {/* Logo */}
           <a href="#home" className="flex items-center gap-1.5 sm:gap-2 md:gap-3 shrink-0">
             <img src={logo} alt="Shape Market logo - luxury fashion design studio Paris" className="h-6 sm:h-8 md:h-10 w-auto" />
-            <img src={logoText} alt="Shape Market" className="h-6 sm:h-8 md:h-9 w-auto" />
+            
           </a>
 
           {/* Desktop Navigation */}
