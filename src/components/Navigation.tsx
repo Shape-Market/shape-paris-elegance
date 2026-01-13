@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/shape-market-logo.svg";
+import logo from "@/assets/shape-market-icon.svg";
 interface NavigationProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
   onLanguageChange: (lang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh') => void;
