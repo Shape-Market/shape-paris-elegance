@@ -1,4 +1,4 @@
-import logoImage from "@/assets/shape-market-logo.png";
+import logoImage from "@/assets/shape-market-logo.svg";
 
 interface FooterProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
