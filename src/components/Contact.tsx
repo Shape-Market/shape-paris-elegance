@@ -32,7 +32,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Pour rendez-vous, collaborations ou demandes",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Lundi - Vendredi: 10h - 19h" },
+        { icon: Clock, text: "Lundi - Vendredi: 9h - 20h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -41,7 +41,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "For appointments, collaborations, or inquiries",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Monday - Friday: 10am - 7pm" },
+        { icon: Clock, text: "Monday - Friday: 9am - 8pm" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -50,7 +50,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Para citas, colaboraciones o consultas",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
-        { icon: Clock, text: "Lunes - Viernes: 10h - 19h" },
+        { icon: Clock, text: "Lunes - Viernes: 9h - 20h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -59,7 +59,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Per appuntamenti, collaborazioni o richieste",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
-        { icon: Clock, text: "Lunedì - Venerdì: 10h - 19h" },
+        { icon: Clock, text: "Lunedì - Venerdì: 9h - 20h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -68,7 +68,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "Para agendamentos, colaborações ou consultas",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
-        { icon: Clock, text: "Segunda - Sexta: 10h - 19h" },
+        { icon: Clock, text: "Segunda - Sexta: 9h - 20h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     },
@@ -77,7 +77,7 @@ const Contact = ({ currentLang }: ContactProps) => {
       subtitle: "预约、合作或咨询",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
-        { icon: Clock, text: "周一至周五：10h - 19h" },
+        { icon: Clock, text: "周一至周五：9h - 20h" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }
