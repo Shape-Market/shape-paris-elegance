@@ -131,7 +131,7 @@ const Navigation = ({
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-1.5 sm:gap-2 md:gap-3 shrink-0">
-            <img src={logo} alt="Shape Market logo - luxury fashion design studio Paris" className="h-5 sm:h-6 md:h-8 w-auto" />
+            <img src={logo} alt="Shape Market logo - luxury fashion design studio Paris" className="h-6 sm:h-8 md:h-10 w-auto" />
             <span className="font-serif tracking-[0.1em] sm:tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs sm:text-sm font-normal whitespace-nowrap md:text-2xl">
               SHAPE MARKET
             </span>
