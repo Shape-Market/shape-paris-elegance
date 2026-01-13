@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import heroImage from "@/assets/hero-craftsmanship.jpg";
+import heroLogo from "@/assets/shape-market-hero-logo.svg";
 interface HeroProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
@@ -47,9 +48,7 @@ const Hero = ({
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 lg:px-12 text-center pt-20">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
-          <h1 className="font-serif text-5xl md:text-7xl font-light mb-6 tracking-[0.2em] uppercase lg:text-6xl">
-            {t.title}
-          </h1>
+          <img src={heroLogo} alt="Shape Market" className="h-32 md:h-48 lg:h-56 w-auto mx-auto mb-6" />
           <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-foreground font-light">
             {t.description}
           </p>
