@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/shape-market-icon.svg";
+import logoText from "@/assets/shape-market-text.svg";
 interface NavigationProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
   onLanguageChange: (lang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh') => void;
@@ -132,9 +133,7 @@ const Navigation = ({
           {/* Logo */}
           <a href="#home" className="flex items-center gap-1.5 sm:gap-2 md:gap-3 shrink-0">
             <img src={logo} alt="Shape Market logo - luxury fashion design studio Paris" className="h-6 sm:h-8 md:h-10 w-auto" />
-            <span className="font-serif tracking-[0.1em] sm:tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs sm:text-sm font-normal whitespace-nowrap md:text-2xl">
-              SHAPE MARKET
-            </span>
+            <img src={logoText} alt="Shape Market" className="h-4 sm:h-5 md:h-6 w-auto" />
           </a>
 
           {/* Desktop Navigation */}
