@@ -103,12 +103,12 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
 
           <div className="max-w-4xl mx-auto">
             <div className="relative">
-              <div className="aspect-[16/9] overflow-hidden">
+              <div className="overflow-hidden">
                 <img 
                   src={images[currentSlide].src}
                   alt={images[currentSlide].alt}
                   loading="lazy"
-                  className="w-full h-full object-cover object-[center_30%] transition-opacity duration-500"
+                  className="w-full h-auto grayscale transition-opacity duration-500"
                 />
               </div>
               
