@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import partnerFactoryImage from "@/assets/partner-factory.jpg";
+import partnerFactoryImage from "@/assets/partner-factory-new.jpg";
 interface PartnersProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
