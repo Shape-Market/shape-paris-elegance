@@ -103,7 +103,7 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
                   src={images[currentSlide].src}
                   alt={images[currentSlide].alt}
                   loading="lazy"
-                  className="w-full h-full object-cover transition-opacity duration-500"
+                  className="w-full h-full object-cover object-[center_30%] transition-opacity duration-500"
                 />
               </div>
               
