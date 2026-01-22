@@ -41,8 +41,8 @@ const Hero = ({
   return <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0">
-        <img src={heroImage} alt="Luxury fashion craftsmanship detail - premium fabric and haute couture techniques by Shape Market Paris" className="w-full h-full object-cover opacity-70" />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/50 to-background" />
+        <img src={heroImage} alt="Luxury fashion craftsmanship detail - premium fabric and haute couture techniques by Shape Market Paris" className="w-full h-full object-cover opacity-90" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-background/30 to-background" />
       </div>
 
       {/* Content */}
