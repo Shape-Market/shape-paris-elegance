@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import parisImage from "@/assets/paris-reaumur-bw.jpg";
+import parisImage from "@/assets/paris-building-clean.jpg";
 import studioInterior1 from "@/assets/studio-interior-1.png";
 import studioInterior2 from "@/assets/studio-interior-2.png";
 
