@@ -1,7 +1,7 @@
 import logoImage from "@/assets/logo-update.svg";
 
 interface FooterProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Footer = ({ currentLang }: FooterProps) => {
@@ -37,6 +37,11 @@ const Footer = ({ currentLang }: FooterProps) => {
       rights: "版权所有",
       privacy: "隐私政策",
       terms: "条款"
+    },
+    ar: {
+      rights: "جميع الحقوق محفوظة",
+      privacy: "الخصوصية",
+      terms: "الشروط"
     }
   };
 

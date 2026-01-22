@@ -13,7 +13,7 @@ import Footer from "@/components/Footer";
 import ConsentBanner from "@/components/ConsentBanner";
 
 const Index = () => {
-  const [currentLang, setCurrentLang] = useState<'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh'>('fr');
+  const [currentLang, setCurrentLang] = useState<'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar'>('fr');
 
   return (
     <div className="min-h-screen">

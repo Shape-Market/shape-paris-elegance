@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Mail, MapPin, Clock } from "lucide-react";
 
 interface ContactProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Contact = ({ currentLang }: ContactProps) => {
@@ -78,6 +78,15 @@ const Contact = ({ currentLang }: ContactProps) => {
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
         { icon: Clock, text: "周一至周五：9h - 20h" },
+        { icon: Mail, text: "contact@shapemarket.fr" }
+      ]
+    },
+    ar: {
+      title: "اتصل بنا",
+      subtitle: "للمواعيد أو الاستفسارات",
+      details: [
+        { icon: MapPin, text: "110 Rue Réaumur, 75002 باريس" },
+        { icon: Clock, text: "الاثنين - الجمعة: 9 صباحاً - 8 مساءً" },
         { icon: Mail, text: "contact@shapemarket.fr" }
       ]
     }

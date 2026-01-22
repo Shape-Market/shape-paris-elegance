@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 interface SustainabilityProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Sustainability = ({ currentLang }: SustainabilityProps) => {
@@ -65,6 +65,12 @@ const Sustainability = ({ currentLang }: SustainabilityProps) => {
       text: "我们的合作工厂致力于负责任和严格的生产，优先使用可持续材料和小批量手工制造。通过其主要国际认证，保证质量、可追溯性和环境保护。还确保安全、道德和公平的工作条件，体现对奢侈成衣生产卓越和责任的持久承诺。",
       environmental: "环境",
       social: "社会与道德"
+    },
+    ar: {
+      title: "التنمية المستدامة",
+      text: "تلتزم مصانعنا الشريكة بالإنتاج المسؤول والصارم، مع إعطاء الأولوية للمواد المستدامة والتصنيع الحرفي بدفعات صغيرة. من خلال شهاداتها الدولية الرئيسية، تضمن الجودة والتتبع واحترام البيئة. كما تضمن ظروف عمل آمنة وأخلاقية وعادلة، مما يعكس التزاماً دائماً بالتميز والمسؤولية في إنتاج الأزياء الجاهزة الفاخرة.",
+      environmental: "البيئة",
+      social: "الاجتماعي والأخلاقي"
     }
   };
 

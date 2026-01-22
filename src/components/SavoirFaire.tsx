@@ -3,7 +3,7 @@ import approachDesign from "@/assets/approach-design.jpg";
 import approachSourcing from "@/assets/fabric-rolls-sourcing-sharp.jpg";
 import approachProduction from "@/assets/approach-production.jpg";
 interface SavoirFaireProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 const SavoirFaire = ({
   currentLang
@@ -134,6 +134,25 @@ const SavoirFaire = ({
       }, {
         title: "生产管理与物流",
         description: "监控和协调，确保从生产到交付的每个阶段都达到卓越标准。",
+        image: approachProduction,
+        imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
+      }]
+    },
+    ar: {
+      title: "نهجنا",
+      concepts: [{
+        title: "تصميم وتطوير المنتجات",
+        description: "مساعدة الشركات على تحسين العمليات وتعظيم خلق القيمة.",
+        image: approachDesign,
+        imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
+      }, {
+        title: "توريد المواد والمنتجات",
+        description: "اختيار دقيق مع شركاء رئيسيين لضمان الجودة وتلبية متطلبات المسؤولية البيئية.",
+        image: approachSourcing,
+        imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
+      }, {
+        title: "إدارة الإنتاج والخدمات اللوجستية",
+        description: "المراقبة والتنسيق لضمان التميز في كل مرحلة، من الإنتاج إلى التسليم.",
         image: approachProduction,
         imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
       }]

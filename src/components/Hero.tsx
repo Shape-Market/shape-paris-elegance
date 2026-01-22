@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import heroImage from "@/assets/shape-market-office.svg";
 import heroLogo from "@/assets/logo-update.svg";
 interface HeroProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 const Hero = ({
   currentLang
@@ -35,6 +35,10 @@ const Hero = ({
     zh: {
       title: "Shape Market",
       description: "诞生于巴黎，以法式工艺精心打造"
+    },
+    ar: {
+      title: "Shape Market",
+      description: "وُلدت في باريس وصُنعت بالحرفية الفرنسية"
     }
   };
   const t = translations[currentLang];

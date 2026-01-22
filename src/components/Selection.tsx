@@ -4,7 +4,7 @@ import knitwearImg from "@/assets/selection-knitwear.jpg";
 import techwearImg from "@/assets/selection-techwear.jpg";
 
 interface SelectionProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Selection = ({ currentLang }: SelectionProps) => {
@@ -185,6 +185,33 @@ const Selection = ({ currentLang }: SelectionProps) => {
         {
           name: "科技服装",
           description: "结合先进技术和尖端科技，我们按需制作您的科技服装款式。对比材料组合、3D压花、激光切割或技术热编织：每件作品都提供前所未有的技术可能性，实现您最雄心勃勃的想法。",
+          image: techwearImg,
+          imageAlt: "Techwear technical fashion - innovative fabric technology and 3D embossing Paris",
+          type: "image"
+        }
+      ]
+    },
+    ar: {
+      title: "تشكيلتنا",
+      subtitle: "مجموعة من القطع المعاصرة والخالدة — دائماً في تناغم مع الحاضر",
+      categories: [
+        {
+          name: "الملابس الخارجية",
+          description: "متخصصون في الملابس الخارجية الفاخرة، نحول تصاميمكم إلى قطع استثنائية. بفضل خبرتنا، يتم تنفيذ كل موديل بدقة وجودة عالية وفقاً لمعاييركم.",
+          image: outerwearImg,
+          imageAlt: "Luxury outerwear collection - premium coats and jackets haute couture Paris fashion",
+          type: "image"
+        },
+        {
+          name: "التريكو",
+          description: "نتقن الغرز من 3 إلى 18، والتريكو التقني بأنسجة مبتكرة باستمرار والبناء السلس، ندفع الحدود التقنية لإحياء إبداعاتكم.",
+          image: knitwearImg,
+          imageAlt: "Technical knitwear gauge 3-18 - seamless knit fashion production Paris",
+          type: "image"
+        },
+        {
+          name: "الملابس التقنية",
+          description: "نجمع بين التقنيات المتقدمة والتكنولوجيا المتطورة لإنشاء موديلات الملابس التقنية حسب الطلب. مزيج من المواد المتباينة، والنقش ثلاثي الأبعاد، والقطع بالليزر أو النسيج الحراري التقني: كل قطعة تقدم إمكانيات تقنية غير مسبوقة لتحقيق أفكاركم الأكثر طموحاً.",
           image: techwearImg,
           imageAlt: "Techwear technical fashion - innovative fabric technology and 3D embossing Paris",
           type: "image"

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 interface ExpertiseProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Expertise = ({ currentLang }: ExpertiseProps) => {
@@ -85,6 +85,16 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
         { number: "创新", label: "产品" }
       ],
       description: "凭借在高端时尚领域超过15年的经验，Shape Market实现了从设计到生产的完全垂直整合，确保全程质量控制。"
+    },
+    ar: {
+      title: "خبرتنا",
+      subtitle: "التميز والتقاليد",
+      stats: [
+        { number: "15+", label: "سنوات الخبرة" },
+        { number: "100%", label: "تكامل عمودي" },
+        { number: "ابتكار", label: "المنتج" }
+      ],
+      description: "مع أكثر من 15 عاماً في مجال الأزياء الراقية، تتمتع Shape Market بهيكل متكامل عمودياً بالكامل، مما يضمن التتبع الدقيق من التصميم إلى الإنتاج."
     }
   };
 
