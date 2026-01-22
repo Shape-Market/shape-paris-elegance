@@ -22,6 +22,7 @@ const Navigation = ({
       knitwear: "Knitwear",
       techwear: "Techwear",
       expertise: "Expertise",
+      partners: "Nos Partenaires",
       studio: "Studio",
       contact: "Contact"
     },
@@ -33,6 +34,7 @@ const Navigation = ({
       knitwear: "Knitwear",
       techwear: "Techwear",
       expertise: "Expertise",
+      partners: "Our Partners",
       studio: "Studio",
       contact: "Contact"
     },
@@ -44,6 +46,7 @@ const Navigation = ({
       knitwear: "Knitwear",
       techwear: "Techwear",
       expertise: "Experiencia",
+      partners: "Nuestros Socios",
       studio: "Estudio",
       contact: "Contacto"
     },
@@ -55,6 +58,7 @@ const Navigation = ({
       knitwear: "Knitwear",
       techwear: "Techwear",
       expertise: "Competenza",
+      partners: "I Nostri Partner",
       studio: "Studio",
       contact: "Contatto"
     },
@@ -66,6 +70,7 @@ const Navigation = ({
       knitwear: "Knitwear",
       techwear: "Techwear",
       expertise: "Experiência",
+      partners: "Nossos Parceiros",
       studio: "Estúdio",
       contact: "Contato"
     },
@@ -77,6 +82,7 @@ const Navigation = ({
       knitwear: "针织系列",
       techwear: "科技服装",
       expertise: "专业能力",
+      partners: "我们的合作伙伴",
       studio: "工作室",
       contact: "联系我们"
     }
@@ -91,6 +97,9 @@ const Navigation = ({
   }, {
     label: t.expertise,
     href: "#expertise"
+  }, {
+    label: t.partners,
+    href: "#partners"
   }, {
     label: t.studio,
     href: "#showroom"
