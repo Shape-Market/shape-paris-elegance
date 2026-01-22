@@ -93,62 +93,59 @@ const Sustainability = ({ currentLang }: SustainabilityProps) => {
       }`}
     >
       <div className="container mx-auto px-6 lg:px-12">
-        <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 md:gap-12 lg:gap-16">
-          {/* Text Content - Left Side */}
-          <div className="w-full sm:w-1/2 flex flex-col justify-center">
-            <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 tracking-tight">
-              {t.title}
-            </h2>
-            
-            <p className="font-body text-base sm:text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
-              {t.text}
-            </p>
+        {/* Title - Centered */}
+        <div className="max-w-4xl mx-auto text-center mb-12 md:mb-16">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8 tracking-tight text-foreground">
+            {t.title}
+          </h2>
+          <p className="font-body text-base sm:text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
+            {t.text}
+          </p>
+        </div>
+
+        {/* Certifications Grid */}
+        <div className="grid md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
+          {/* Environmental Certifications */}
+          <div className="bg-background p-6 md:p-8 border border-border">
+            <h3 className="font-display text-lg md:text-xl font-bold mb-6 text-foreground tracking-tight text-center">
+              {t.environmental}
+            </h3>
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+              {environmentalCerts.map((cert, index) => (
+                <div 
+                  key={index} 
+                  className="flex flex-col items-center justify-center p-4 bg-muted/50 hover:bg-muted transition-colors duration-300"
+                >
+                  <span className="font-display text-sm md:text-base font-bold text-foreground tracking-tight">
+                    {cert.name}
+                  </span>
+                  <span className="font-body text-xs text-muted-foreground mt-1 text-center font-light">
+                    {cert.desc}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
 
-          {/* Certifications - Right Side */}
-          <div className="w-full sm:w-1/2 flex flex-col gap-6">
-            {/* Environmental Certifications */}
-            <div className="bg-background p-6 md:p-8 border border-border">
-              <h3 className="font-display text-lg md:text-xl font-bold mb-4 tracking-tight">
-                {t.environmental}
-              </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                {environmentalCerts.map((cert, index) => (
-                  <div 
-                    key={index} 
-                    className="flex flex-col items-center justify-center p-3 bg-muted/50 hover:bg-muted transition-colors duration-300"
-                  >
-                    <span className="font-display text-sm md:text-base font-bold text-foreground tracking-tight">
-                      {cert.name}
-                    </span>
-                    <span className="font-body text-xs text-muted-foreground mt-1 text-center font-light">
-                      {cert.desc}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Social Certifications */}
-            <div className="bg-background p-6 md:p-8 border border-border">
-              <h3 className="font-display text-lg md:text-xl font-bold mb-4 tracking-tight">
-                {t.social}
-              </h3>
-              <div className="grid grid-cols-2 gap-3">
-                {socialCerts.map((cert, index) => (
-                  <div 
-                    key={index} 
-                    className="flex flex-col items-center justify-center p-4 bg-muted/50 hover:bg-muted transition-colors duration-300"
-                  >
-                    <span className="font-display text-base md:text-lg font-bold text-foreground tracking-tight">
-                      {cert.name}
-                    </span>
-                    <span className="font-body text-xs text-muted-foreground mt-1 text-center font-light">
-                      {cert.desc}
-                    </span>
-                  </div>
-                ))}
-              </div>
+          {/* Social Certifications */}
+          <div className="bg-background p-6 md:p-8 border border-border">
+            <h3 className="font-display text-lg md:text-xl font-bold mb-6 text-foreground tracking-tight text-center">
+              {t.social}
+            </h3>
+            <div className="grid grid-cols-2 gap-4">
+              {socialCerts.map((cert, index) => (
+                <div 
+                  key={index} 
+                  className="flex flex-col items-center justify-center p-6 bg-muted/50 hover:bg-muted transition-colors duration-300"
+                >
+                  <span className="font-display text-base md:text-lg font-bold text-foreground tracking-tight">
+                    {cert.name}
+                  </span>
+                  <span className="font-body text-xs text-muted-foreground mt-1 text-center font-light">
+                    {cert.desc}
+                  </span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
