@@ -29,7 +29,7 @@ const Contact = ({ currentLang }: ContactProps) => {
   const translations = {
     fr: {
       title: "Contactez-Nous",
-      subtitle: "Pour rendez-vous, collaborations ou demandes",
+      subtitle: "Pour rendez-vous ou demandes",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Lundi - Vendredi: 9h - 20h" },
@@ -38,7 +38,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     },
     en: {
       title: "Contact Us",
-      subtitle: "For appointments, collaborations, or inquiries",
+      subtitle: "For appointments or inquiries",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Monday - Friday: 9am - 8pm" },
@@ -47,7 +47,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     },
     es: {
       title: "Contáctenos",
-      subtitle: "Para citas, colaboraciones o consultas",
+      subtitle: "Para citas o consultas",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 París" },
         { icon: Clock, text: "Lunes - Viernes: 9h - 20h" },
@@ -56,7 +56,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     },
     it: {
       title: "Contattaci",
-      subtitle: "Per appuntamenti, collaborazioni o richieste",
+      subtitle: "Per appuntamenti o richieste",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
         { icon: Clock, text: "Lunedì - Venerdì: 9h - 20h" },
@@ -65,7 +65,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     },
     pt: {
       title: "Contate-nos",
-      subtitle: "Para agendamentos, colaborações ou consultas",
+      subtitle: "Para agendamentos ou consultas",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 Paris" },
         { icon: Clock, text: "Segunda - Sexta: 9h - 20h" },
@@ -74,7 +74,7 @@ const Contact = ({ currentLang }: ContactProps) => {
     },
     zh: {
       title: "联系我们",
-      subtitle: "预约、合作或咨询",
+      subtitle: "预约或咨询",
       details: [
         { icon: MapPin, text: "110 Rue Réaumur, 75002 巴黎" },
         { icon: Clock, text: "周一至周五：9h - 20h" },
