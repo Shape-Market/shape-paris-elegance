@@ -99,7 +99,7 @@ const Partners = ({ currentLang }: PartnersProps) => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
           {/* Text Content - Left Side (2/3) */}
-          <div className="order-2 lg:order-1 lg:col-span-2">
+          <div className="lg:col-span-2">
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-10 tracking-tight">
               {t.title}
             </h2>
@@ -117,7 +117,7 @@ const Partners = ({ currentLang }: PartnersProps) => {
           </div>
 
           {/* Image - Right Side (1/3) */}
-          <div className="order-1 lg:order-2 lg:col-span-1">
+          <div className="lg:col-span-1">
             <div className="aspect-[3/4] bg-secondary/50 border border-border flex items-center justify-center overflow-hidden">
               {/* Placeholder for partner factory image */}
               <div className="text-center p-8">
