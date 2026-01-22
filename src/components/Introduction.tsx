@@ -27,7 +27,7 @@ const Introduction = ({
   const translations = {
     fr: {
       title: "À Propos",
-      text: "Un studio de développement produit proposant des solutions complètes, de l'idée initiale à la production finale. Forts de notre expertise, nous concevons et développons des produits innovants et de haute qualité, en parfaite adéquation avec les exigences du marché et les tendances actuelles."
+      text: "Un studio de développement produit proposant des solutions complètes, de l'idée initiale à la production finale. Forts de notre expertise, nous concevons et développons des produits innovants, en parfaite adéquation avec les exigences du marché."
     },
     en: {
       title: "About us",
