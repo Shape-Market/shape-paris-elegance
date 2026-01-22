@@ -58,7 +58,7 @@ const Partners = ({
     }
   };
   const t = translations[currentLang];
-  return <section id="partners" ref={sectionRef} className={`py-20 md:py-28 bg-muted transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
+  return <section id="partners" ref={sectionRef} className={`py-20 md:py-28 bg-background transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 md:gap-12 lg:gap-16">
           {/* Text Content - Left Side */}
@@ -67,7 +67,7 @@ const Partners = ({
               {t.title}
             </h2>
             
-            <ul className="space-y-4 sm:space-y-6">
+            <ul className="space-y-2 sm:space-y-3">
               {t.points.map((point, index) => <li key={index} className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-foreground rounded-full mt-2.5 shrink-0" />
                   <p className="font-body text-base sm:text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
