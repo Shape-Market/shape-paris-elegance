@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import heroImage from "@/assets/shape-market-office.svg";
-import heroLogo from "@/assets/shape-market-hero-logo.svg";
+import heroLogo from "@/assets/logo-update.svg";
 interface HeroProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
