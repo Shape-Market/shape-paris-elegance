@@ -94,7 +94,7 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
     <section 
       id="expertise" 
       ref={sectionRef}
-      className="-mt-20 -mb-20 relative z-10 py-24 md:py-32 bg-foreground text-background scroll-mt-20"
+      className="-mt-20 -mb-32 md:-mb-40 relative z-10 py-24 md:py-32 bg-foreground text-background scroll-mt-20"
     >
       <div className="container mx-auto px-6 lg:px-12">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
