@@ -27,7 +27,7 @@ const Introduction = ({
   const translations = {
     fr: {
       title: "À Propos",
-      text: "Un studio de conception de mode offrant des solutions complètes, du concept initial à la production finale. Notre expertise en tendances, tissus et technologies garantit une sélection de produits innovants et de haute qualité, en phase avec les tendances du moment."
+      text: "Un studio de développement produit proposant des solutions complètes, de l'idée initiale à la production finale. Forts de notre expertise, nous concevons et développons des produits innovants et de haute qualité, en parfaite adéquation avec les exigences du marché et les tendances actuelles."
     },
     en: {
       title: "About us",
