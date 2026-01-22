@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import partnerFactoryImage from "@/assets/partner-factory.jpg";
 interface PartnersProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
 }
@@ -78,9 +79,12 @@ const Partners = ({
 
           {/* Image - Right Side */}
           <div className="w-full sm:w-1/2">
-            <div className="aspect-[4/5] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full flex items-center justify-center">
-              {/* Placeholder for partner factory image */}
-              
+            <div className="aspect-[4/5] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full">
+              <img 
+                src={partnerFactoryImage} 
+                alt={t.imageAlt}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
             </div>
           </div>
         </div>
