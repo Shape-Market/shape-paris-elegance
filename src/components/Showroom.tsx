@@ -5,7 +5,7 @@ import studioInterior1 from "@/assets/studio-interior-1.png";
 import studioInterior2 from "@/assets/studio-interior-2.png";
 
 interface ShowroomProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 
 const Showroom = ({ currentLang }: ShowroomProps) => {
@@ -74,6 +74,11 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       title: "我们的展厅",
       subtitle: "位于巴黎市中心，我们的展厅体现了这座城市的创意脉搏和工艺卓越",
       caption: "(rue Réaumur, 巴黎)"
+    },
+    ar: {
+      title: "الاستوديو",
+      subtitle: "في قلب باريس، استوديونا هو مكان للتبادل والخبرة، حيث يلتقي الإبداع بالحرفية.",
+      caption: "(rue Réaumur, باريس)"
     }
   };
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 interface IntroductionProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 const Introduction = ({
   currentLang
@@ -48,6 +48,10 @@ const Introduction = ({
     zh: {
       title: "关于我们",
       text: "一家时装设计工作室，提供从初步概念到最终生产的完整解决方案。我们在趋势、面料和技术方面的专业知识确保提供创新、高品质的产品选择，与当前趋势保持一致。"
+    },
+    ar: {
+      title: "من نحن",
+      text: "استوديو تطوير منتجات يقدم حلولاً متكاملة، من الفكرة الأولية إلى الإنتاج النهائي. بفضل خبرتنا، نصمم ونطور منتجات مبتكرة تتماشى تماماً مع متطلبات السوق."
     }
   };
   const t = translations[currentLang];

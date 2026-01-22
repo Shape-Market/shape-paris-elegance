@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import partnerFactoryImage from "@/assets/partner-factory-new.jpg";
 interface PartnersProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh';
+  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
 const Partners = ({
   currentLang
@@ -55,6 +55,11 @@ const Partners = ({
       title: "我们的合作伙伴",
       points: ["超过40年高端制造专业经验", "专注于优质材料和环保替代品", "严格标准、道德与创新的生产流程"],
       imageAlt: "高端制造合作伙伴工厂"
+    },
+    ar: {
+      title: "شركاؤنا",
+      points: ["أكثر من 40 عاماً من الخبرة في التصنيع الراقي", "تخصص في المواد الفاخرة والبدائل الصديقة للبيئة", "معايير صارمة وعمليات أخلاقية ومبتكرة"],
+      imageAlt: "مصنع شريك للتصنيع الراقي"
     }
   };
   const t = translations[currentLang];
