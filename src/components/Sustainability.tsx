@@ -94,7 +94,7 @@ const Sustainability = ({ currentLang }: SustainabilityProps) => {
     <section
       id="sustainability"
       ref={sectionRef}
-      className={`py-20 md:py-28 bg-muted transition-opacity duration-1000 scroll-mt-20 ${
+      className={`-mt-16 md:-mt-20 py-20 md:py-28 bg-muted transition-opacity duration-1000 scroll-mt-20 ${
         isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'
       }`}
     >
