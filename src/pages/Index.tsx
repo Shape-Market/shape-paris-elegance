@@ -6,6 +6,7 @@ import SavoirFaire from "@/components/SavoirFaire";
 import Selection from "@/components/Selection";
 import Expertise from "@/components/Expertise";
 import Partners from "@/components/Partners";
+import Sustainability from "@/components/Sustainability";
 import Showroom from "@/components/Showroom";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -23,6 +24,7 @@ const Index = () => {
       <Selection currentLang={currentLang} />
       <Expertise currentLang={currentLang} />
       <Partners currentLang={currentLang} />
+      <Sustainability currentLang={currentLang} />
       <Showroom currentLang={currentLang} />
       <Contact currentLang={currentLang} />
       <Footer currentLang={currentLang} />

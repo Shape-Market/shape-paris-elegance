@@ -101,6 +101,9 @@ const Navigation = ({
     label: t.partners,
     href: "#partners"
   }, {
+    label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'it' ? 'Sostenibilità' : currentLang === 'pt' ? 'Sustentabilidade' : '可持续性',
+    href: "#sustainability"
+  }, {
     label: t.studio,
     href: "#showroom"
   }, {
