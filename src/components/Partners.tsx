@@ -97,18 +97,18 @@ const Partners = ({ currentLang }: PartnersProps) => {
       }`}
     >
       <div className="container mx-auto px-6 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
-          {/* Text Content - Left Side (2/3) */}
-          <div className="lg:col-span-2">
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-10 tracking-tight">
+        <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 md:gap-12 lg:gap-16">
+          {/* Text Content - Left Side */}
+          <div className="w-full sm:w-1/2 flex flex-col justify-center">
+            <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 tracking-tight">
               {t.title}
             </h2>
             
-            <ul className="space-y-6">
+            <ul className="space-y-4 sm:space-y-6">
               {t.points.map((point, index) => (
                 <li key={index} className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-foreground rounded-full mt-2.5 shrink-0" />
-                  <p className="font-sans text-lg md:text-xl leading-relaxed text-foreground/90">
+                  <p className="font-body text-base sm:text-lg md:text-xl text-muted-foreground font-light leading-relaxed">
                     {point}
                   </p>
                 </li>
@@ -116,9 +116,9 @@ const Partners = ({ currentLang }: PartnersProps) => {
             </ul>
           </div>
 
-          {/* Image - Right Side (1/3) */}
-          <div className="lg:col-span-1">
-            <div className="aspect-[3/4] bg-secondary/50 border border-border flex items-center justify-center overflow-hidden">
+          {/* Image - Right Side */}
+          <div className="w-full sm:w-1/2">
+            <div className="aspect-[4/5] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full flex items-center justify-center">
               {/* Placeholder for partner factory image */}
               <div className="text-center p-8">
                 <div className="w-20 h-20 mx-auto mb-4 border-2 border-dashed border-foreground/30 rounded-lg flex items-center justify-center">
