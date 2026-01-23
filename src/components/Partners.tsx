@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import partnerFactoryImage from "@/assets/building-partenaire.jpg";
+import partnerFactoryImage from "@/assets/building-partenaire-v2.jpg";
 interface PartnersProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
 }
@@ -82,14 +82,15 @@ const Partners = ({
             </ul>
           </div>
 
-          {/* Image - Right Side */}
           <div className="w-full sm:w-1/2">
-            <div className="aspect-[4/5] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full">
+            <div className="aspect-[3/4] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full relative">
               <img 
                 src={partnerFactoryImage} 
                 alt={t.imageAlt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 contrast-[1.1] brightness-[0.95]"
               />
+              {/* Subtle overlay to reduce logo visibility */}
+              <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
         </div>
