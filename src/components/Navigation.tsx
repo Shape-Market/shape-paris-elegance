@@ -120,6 +120,9 @@ const Navigation = ({
     label: t.partners,
     href: "#partners"
   }, {
+    label: t.portfolio,
+    href: "#portfolio"
+  }, {
     label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'it' ? 'Sostenibilità' : currentLang === 'pt' ? 'Sustentabilidade' : currentLang === 'ar' ? 'الاستدامة' : '可持续性',
     href: "#sustainability"
   }, {
