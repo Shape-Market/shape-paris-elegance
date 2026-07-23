@@ -23,6 +23,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Expertise",
       partners: "Nos Partenaires",
+      portfolio: "Réalisations",
       studio: "Studio",
       contact: "Contact"
     },
