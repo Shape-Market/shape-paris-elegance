@@ -1,22 +1,26 @@
-## Objectif
+Implement Option C: add a visually hidden H1 to the homepage for SEO/screen readers without changing the visible Hero design.
 
-Corriger la vulnérabilité de sécurité de niveau élevé dans `react-router-dom` (6.30.1) — XSS via Open Redirects (GHSA-2w69-qvjg-hvjx). Cela résoudra aussi la vulnérabilité moyenne (GHSA-9jcx-v3wj-wh4m) sur le même package.
+## What will change
+- Replace the recently added visible H1 in `src/components/Hero.tsx` with a visually hidden H1.
+- The H1 text will read "Shape Market — Luxury Fashion Product Development Studio" (and localized equivalents for all 7 languages).
+- The existing logo image and tagline paragraph remain unchanged visually.
+- The "About us / À Propos" heading in `src/components/Introduction.tsx` stays as an H2, preserving logical heading hierarchy.
 
-## Étapes
+## Why this approach
+- The current Hero uses a logo image as the main visual title; a visible H1 risks adding text that competes visually with the brand logo.
+- A visually hidden H1 gives search engines and screen readers a clear, descriptive page title while keeping the design exactly as the user wants it.
+- This avoids a skipped heading level by ensuring the page starts with an H1 before the H2 section headings.
 
-1. **Mettre à jour `react-router-dom`** vers la dernière version 6.x sécurisée (>= 6.31 ou 7.x selon compatibilité). La version 7 introduit des changements majeurs, donc on privilégiera 6.31+ pour éviter tout impact sur le code existant.
-2. **Régénérer le lockfile** pour propager la correction.
-3. **Vérifier** que l'app compile et que la navigation (routes `/` et `*` définies dans `src/App.tsx`) fonctionne toujours.
-4. **Re-scanner** les dépendances pour confirmer que les vulnérabilités haute et moyenne ont disparu.
+## Steps
+1. Read `src/components/Hero.tsx` to confirm the current H1 placement.
+2. Update the H1 element to use a screen-reader-only / visually-hidden class (e.g., `sr-only` or equivalent Tailwind pattern).
+3. Keep the translated `headline` text already added in the previous fix.
+4. Run a build check to confirm no errors.
+5. Verify the heading order: H1 (Hero, hidden) → H2 (Introduction, visible) → remaining H2s/H3s.
+6. Mark the SEO finding `agent_content:content` as fixed (it was already marked fixed in the previous turn; this change reinforces it).
 
-## Détails techniques
+## No new dependencies
+Only Tailwind/CSS classes already available in the project will be used.
 
-- Le projet utilise uniquement `BrowserRouter`, `Routes`, `Route` (voir `src/App.tsx`), API stable depuis longtemps → mise à jour sans risque en restant sur la v6.
-- Commande : `bun add react-router-dom@^6.31.0` (ou plus récent dans la branche 6.x).
-- Aucune modification de code applicatif n'est nécessaire.
-
-## Résultat attendu
-
-- Finding `vulnerable_dependencies_high` marqué comme corrigé.
-- Finding `vulnerable_dependencies_medium` (même package) également corrigé.
-- Aucun impact fonctionnel sur le site.
+## Outcome
+SEO and accessibility requirements are satisfied without altering the visual appearance of the Hero section.
