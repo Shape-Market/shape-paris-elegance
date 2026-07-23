@@ -23,6 +23,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Expertise",
       partners: "Nos Partenaires",
+      portfolio: "Réalisations",
       studio: "Studio",
       contact: "Contact"
     },
@@ -35,6 +36,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Expertise",
       partners: "Our Partners",
+      portfolio: "Projects",
       studio: "Studio",
       contact: "Contact"
     },
@@ -47,6 +49,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Experiencia",
       partners: "Nuestros Socios",
+      portfolio: "Proyectos",
       studio: "Estudio",
       contact: "Contacto"
     },
@@ -59,6 +62,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Competenza",
       partners: "I Nostri Partner",
+      portfolio: "Progetti",
       studio: "Studio",
       contact: "Contatto"
     },
@@ -71,6 +75,7 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Experiência",
       partners: "Nossos Parceiros",
+      portfolio: "Projetos",
       studio: "Estúdio",
       contact: "Contato"
     },
@@ -83,6 +88,7 @@ const Navigation = ({
       techwear: "科技服装",
       expertise: "专业能力",
       partners: "我们的合作伙伴",
+      portfolio: "项目案例",
       studio: "工作室",
       contact: "联系我们"
     },
@@ -95,6 +101,7 @@ const Navigation = ({
       techwear: "الملابس التقنية",
       expertise: "خبرتنا",
       partners: "شركاؤنا",
+      portfolio: "المشاريع",
       studio: "الاستوديو",
       contact: "اتصل بنا"
     }
@@ -112,6 +119,9 @@ const Navigation = ({
   }, {
     label: t.partners,
     href: "#partners"
+  }, {
+    label: t.portfolio,
+    href: "#portfolio"
   }, {
     label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'it' ? 'Sostenibilità' : currentLang === 'pt' ? 'Sustentabilidade' : currentLang === 'ar' ? 'الاستدامة' : '可持续性',
     href: "#sustainability"

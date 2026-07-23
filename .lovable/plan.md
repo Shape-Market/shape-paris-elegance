@@ -1,26 +1,56 @@
-Implement Option C: add a visually hidden H1 to the homepage for SEO/screen readers without changing the visible Hero design.
+Based on the current state of the site (SPA with 7 languages, GA4 + Consent Mode, SEO basics, no contact form, no Search Console link, no case studies), here is a prioritized improvement roadmap.
 
-## What will change
-- Replace the recently added visible H1 in `src/components/Hero.tsx` with a visually hidden H1.
-- The H1 text will read "Shape Market — Luxury Fashion Product Development Studio" (and localized equivalents for all 7 languages).
-- The existing logo image and tagline paragraph remain unchanged visually.
-- The "About us / À Propos" heading in `src/components/Introduction.tsx` stays as an H2, preserving logical heading hierarchy.
+Recommended improvement tracks
 
-## Why this approach
-- The current Hero uses a logo image as the main visual title; a visible H1 risks adding text that competes visually with the brand logo.
-- A visually hidden H1 gives search engines and screen readers a clear, descriptive page title while keeping the design exactly as the user wants it.
-- This avoids a skipped heading level by ensuring the page starts with an H1 before the H2 section headings.
+1. Finish Google Search Console setup (SEO / indexing)
+   - Connect the Google Search Console connector if not already completed.
+   - Verify ownership of `https://shapemarket.fr` (or `https://shape-paris-elegance.lovable.app/` during staging) with the META tag flow.
+   - Submit the existing `sitemap.xml` and request indexing for the homepage.
+   - Impact: mid. Effort: low.
 
-## Steps
-1. Read `src/components/Hero.tsx` to confirm the current H1 placement.
-2. Update the H1 element to use a screen-reader-only / visually-hidden class (e.g., `sr-only` or equivalent Tailwind pattern).
-3. Keep the translated `headline` text already added in the previous fix.
-4. Run a build check to confirm no errors.
-5. Verify the heading order: H1 (Hero, hidden) → H2 (Introduction, visible) → remaining H2s/H3s.
-6. Mark the SEO finding `agent_content:content` as fixed (it was already marked fixed in the previous turn; this change reinforces it).
+2. Add a contact form (conversion)
+   - Replace the static email-only Contact section with a validated form (name, email, subject, message) plus a mailto fallback.
+   - Connect to a backend email service (Lovable Cloud edge function or an App connector like SendGrid / Brevo) so submissions reach `contact@shapemarket.fr` without exposing the address to crawlers.
+   - Track "Contact" events in GA4 once consent is granted.
+   - Impact: high. Effort: medium.
 
-## No new dependencies
-Only Tailwind/CSS classes already available in the project will be used.
+3. Build a Portfolio / Case Studies section (trust & SEO)
+   - Add a "Réalisations" / "Projects" section with 3–6 anonymized or public projects (image, category, brief description, materials used).
+   - Gives visitors proof of expertise and creates long-tail keyword opportunities (e.g. "luxury outerwear production Paris").
+   - Impact: high. Effort: medium (needs content and images).
 
-## Outcome
-SEO and accessibility requirements are satisfied without altering the visual appearance of the Hero section.
+4. Add client testimonials / references (trust)
+   - 2–4 quote cards with client name, brand, and one sentence about collaboration.
+   - Can be placed between Partners and Sustainability or inside the Partners section.
+   - Impact: medium. Effort: low.
+
+5. Make language switching persist and shareable (UX / i18n)
+   - Store the selected language in `localStorage` and sync it to the URL (`?lang=fr`).
+   - Ensure Arabic (`ar`) renders RTL correctly across all sections.
+   - Impact: medium. Effort: low.
+
+6. Accessibility polish (a11y)
+   - Add `aria-label` to the mobile menu button and language selector toggle.
+   - Ensure all interactive elements have visible focus states.
+   - Review color contrast on muted text.
+   - Impact: medium. Effort: low.
+
+7. Performance / image optimization
+   - Convert large JPG/PNG assets to WebP with lazy loading and responsive `srcset`.
+   - Preload the hero background and logo fonts.
+   - Impact: medium. Effort: medium.
+
+8. Legal pages (trust / compliance)
+   - Add "Mentions Légales" and "Politique de Confidentialité" pages linked from the footer, especially since a contact form and analytics are in place.
+   - Impact: medium. Effort: low.
+
+Proposed first phase
+
+Step 1: Finish Google Search Console verification and sitemap submission.
+Step 2: Add a working contact form with email delivery and a "Mentions Légales" page.
+Step 3: Add a Portfolio / Projects section with 3 case-study cards.
+Step 4: Make language selection persist and fix RTL Arabic layout.
+
+This gives you the fastest mix of SEO visibility, lead capture, and credibility improvements without a large visual redesign.
+
+Which track would you like to start with? I can implement the first phase as described, or focus on a single track if you prefer.
