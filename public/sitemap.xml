@@ -48,6 +48,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- Portfolio Section -->
+  <url>
+    <loc>https://shapemarket.fr/#portfolio</loc>
+    <lastmod>2025-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   
   <!-- Showroom Section -->
   <url>
