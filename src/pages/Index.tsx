@@ -32,10 +32,17 @@ const Index = () => {
   const handleLanguageChange = (lang: Language) => {
     setCurrentLang(lang);
     localStorage.setItem(STORAGE_KEY, lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     const params = new URLSearchParams(window.location.search);
     params.set('lang', lang);
     window.history.replaceState({}, '', `${window.location.pathname}?${params.toString()}`);
   };
+
+  useEffect(() => {
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+  }, [currentLang]);
 
   const isRTL = currentLang === 'ar';
 
