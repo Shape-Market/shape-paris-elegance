@@ -60,6 +60,9 @@ const Hero = ({
       <div className="relative z-10 container mx-auto px-6 lg:px-12 text-center pt-20">
         <div className={`fade-in ${isVisible ? 'visible' : ''}`}>
           <img src={heroLogo} alt="Shape Market" className="h-64 md:h-96 lg:h-[28rem] w-auto mx-auto mb-6" />
+          <h1 className="font-display text-xl md:text-2xl lg:text-3xl font-medium tracking-wide max-w-3xl mx-auto mb-4 text-foreground">
+            {t.headline}
+          </h1>
           <p className="font-body text-base md:text-lg max-w-2xl mx-auto text-foreground font-light">
             {t.description}
           </p>
