@@ -1,7 +1,8 @@
+import type { Language } from "@/lib/i18n";
 import logoImage from "@/assets/logo-update.svg";
 
 interface FooterProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Footer = ({ currentLang }: FooterProps) => {
@@ -23,11 +24,6 @@ const Footer = ({ currentLang }: FooterProps) => {
       privacy: "Privacidad",
       terms: "Términos"
     },
-    it: {
-      rights: "Tutti i diritti riservati",
-      privacy: "Privacy",
-      terms: "Termini"
-    },
     pt: {
       rights: "Todos os direitos reservados",
       privacy: "Privacidade",
@@ -38,11 +34,6 @@ const Footer = ({ currentLang }: FooterProps) => {
       privacy: "隐私政策",
       terms: "条款"
     },
-    ar: {
-      rights: "جميع الحقوق محفوظة",
-      privacy: "الخصوصية",
-      terms: "الشروط"
-    }
   };
 
   const t = translations[currentLang];

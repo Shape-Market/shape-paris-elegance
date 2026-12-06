@@ -1,3 +1,4 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import parisImage from "@/assets/paris-reaumur-bw.jpg";
@@ -5,7 +6,7 @@ import studioInterior1 from "@/assets/studio-interior-1.jpg";
 import studioInterior2 from "@/assets/studio-interior-2.jpg";
 
 interface ShowroomProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Showroom = ({ currentLang }: ShowroomProps) => {
@@ -60,11 +61,6 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       subtitle: "En el corazón de París, nuestro showroom encarna el pulso creativo y la excelencia artesanal de la ciudad",
       caption: "(rue Réaumur, París)"
     },
-    it: {
-      title: "Il Nostro Showroom",
-      subtitle: "Nel cuore di Parigi, il nostro showroom incarna il battito creativo e l'eccellenza artigianale della città",
-      caption: "(rue Réaumur, Parigi)"
-    },
     pt: {
       title: "Nosso Showroom",
       subtitle: "No coração de Paris, nosso showroom incorpora o pulso criativo e a excelência artesanal da cidade",
@@ -75,11 +71,6 @@ const Showroom = ({ currentLang }: ShowroomProps) => {
       subtitle: "位于巴黎市中心，我们的展厅体现了这座城市的创意脉搏和工艺卓越",
       caption: "(rue Réaumur, 巴黎)"
     },
-    ar: {
-      title: "الاستوديو",
-      subtitle: "في قلب باريس، استوديونا هو مكان للتبادل والخبرة، حيث يلتقي الإبداع بالحرفية.",
-      caption: "(rue Réaumur, باريس)"
-    }
   };
 
   const t = translations[currentLang];

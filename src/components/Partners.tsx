@@ -1,7 +1,8 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import partnerFactoryImage from "@/assets/building-partenaire-v2.jpg";
 interface PartnersProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 const Partners = ({
   currentLang
@@ -41,11 +42,6 @@ const Partners = ({
       points: ["Más de 40 años de experiencia en fabricación de alta gama", "Especialización en materiales premium y alternativas ecoresponsables", "Estándares rigurosos, procesos éticos e innovadores"],
       imageAlt: "Fábrica asociada de fabricación de alta gama"
     },
-    it: {
-      title: "I Nostri Partner",
-      points: ["Oltre 40 anni di esperienza nella produzione di alta gamma", "Specializzazione in materiali premium e alternative eco-responsabili", "Standard rigorosi, processi etici e innovativi"],
-      imageAlt: "Fabbrica partner di produzione di alta gamma"
-    },
     pt: {
       title: "Nossos Parceiros",
       points: ["Mais de 40 anos de experiência em fabricação de alta qualidade", "Especialização em materiais premium e alternativas eco-responsáveis", "Padrões rigorosos, processos éticos e inovadores"],
@@ -56,11 +52,6 @@ const Partners = ({
       points: ["超过40年高端制造专业经验", "专注于优质材料和环保替代品", "严格标准、道德与创新的生产流程"],
       imageAlt: "高端制造合作伙伴工厂"
     },
-    ar: {
-      title: "شركاؤنا",
-      points: ["أكثر من 40 عاماً من الخبرة في التصنيع الراقي", "تخصص في المواد الفاخرة والبدائل الصديقة للبيئة", "معايير صارمة وعمليات أخلاقية ومبتكرة"],
-      imageAlt: "مصنع شريك للتصنيع الراقي"
-    }
   };
   const t = translations[currentLang];
   return <section id="partners" ref={sectionRef} className={`py-20 md:py-28 bg-background transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>

@@ -1,6 +1,7 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 interface IntroductionProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 const Introduction = ({
   currentLang
@@ -37,10 +38,6 @@ const Introduction = ({
       title: "Sobre nosotros",
       text: "Un estudio de diseño de moda que ofrece soluciones completas, desde el concepto inicial hasta la producción final. Nuestra experiencia en tendencias, tejidos y tecnologías garantiza una selección de productos innovadores y de alta calidad, alineados con las tendencias actuales."
     },
-    it: {
-      title: "Chi Siamo",
-      text: "Uno studio di design di moda che offre soluzioni complete, dal concept iniziale alla produzione finale. La nostra esperienza in tendenze, tessuti e tecnologie garantisce una selezione di prodotti innovativi e di alta qualità, in linea con le tendenze attuali."
-    },
     pt: {
       title: "Sobre nós",
       text: "Um estúdio de design de moda que oferece soluções completas, desde o conceito inicial até a produção final. Nossa experiência em tendências, tecidos e tecnologias garante uma seleção de produtos inovadores e de alta qualidade, alinhados com as tendências atuais."
@@ -49,10 +46,6 @@ const Introduction = ({
       title: "关于我们",
       text: "一家时装设计工作室，提供从初步概念到最终生产的完整解决方案。我们在趋势、面料和技术方面的专业知识确保提供创新、高品质的产品选择，与当前趋势保持一致。"
     },
-    ar: {
-      title: "من نحن",
-      text: "استوديو تطوير منتجات يقدم حلولاً متكاملة، من الفكرة الأولية إلى الإنتاج النهائي. بفضل خبرتنا، نصمم ونطور منتجات مبتكرة تتماشى تماماً مع متطلبات السوق."
-    }
   };
   const t = translations[currentLang];
   return <section id="introduction" ref={sectionRef} className={`py-16 bg-white transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>

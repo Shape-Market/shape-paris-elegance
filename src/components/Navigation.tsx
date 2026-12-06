@@ -1,11 +1,12 @@
+import type { Language } from "@/lib/i18n";
 import { useState } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo-update.svg";
 import logoText from "@/assets/shape-market-text.svg";
 interface NavigationProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
-  onLanguageChange: (lang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar') => void;
+  currentLang: Language;
+  onLanguageChange: (lang: Language) => void;
 }
 const Navigation = ({
   currentLang,
@@ -53,19 +54,6 @@ const Navigation = ({
       studio: "Estudio",
       contact: "Contacto"
     },
-    it: {
-      about: "Chi Siamo",
-      approach: "Approccio",
-      selection: "Selezione",
-      outerwear: "Outerwear",
-      knitwear: "Knitwear",
-      techwear: "Techwear",
-      expertise: "Competenza",
-      partners: "I Nostri Partner",
-      portfolio: "Progetti",
-      studio: "Studio",
-      contact: "Contatto"
-    },
     pt: {
       about: "Sobre",
       approach: "Abordagem",
@@ -92,19 +80,6 @@ const Navigation = ({
       studio: "工作室",
       contact: "联系我们"
     },
-    ar: {
-      about: "من نحن",
-      approach: "نهجنا",
-      selection: "تشكيلتنا",
-      outerwear: "الملابس الخارجية",
-      knitwear: "التريكو",
-      techwear: "الملابس التقنية",
-      expertise: "خبرتنا",
-      partners: "شركاؤنا",
-      portfolio: "المشاريع",
-      studio: "الاستوديو",
-      contact: "اتصل بنا"
-    }
   };
   const t = translations[currentLang];
   const navItems = [{
@@ -123,7 +98,7 @@ const Navigation = ({
     label: t.portfolio,
     href: "#portfolio"
   }, {
-    label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'it' ? 'Sostenibilità' : currentLang === 'pt' ? 'Sustentabilidade' : currentLang === 'ar' ? 'الاستدامة' : '可持续性',
+    label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'pt' ? 'Sustentabilidade' : '可持续性',
     href: "#sustainability"
   }, {
     label: t.studio,
@@ -152,17 +127,11 @@ const Navigation = ({
     code: 'es' as const,
     label: 'ES'
   }, {
-    code: 'it' as const,
-    label: 'IT'
-  }, {
     code: 'pt' as const,
     label: 'PT'
   }, {
     code: 'zh' as const,
     label: '中文'
-  }, {
-    code: 'ar' as const,
-    label: 'عربي'
   }];
   return <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto px-6 lg:px-12">

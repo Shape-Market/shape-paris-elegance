@@ -1,4 +1,7 @@
-import { useState, useEffect } from "react";
+import { useEffect } from "react";
+import { Navigate, useLocation, useNavigate, useParams } from "react-router-dom";
+import languages from "@/lib/languages.json";
+import { detectLanguage, htmlLang, isLanguage, STORAGE_KEY, type Language } from "@/lib/i18n";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Introduction from "@/components/Introduction";
@@ -13,42 +16,46 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import ConsentBanner from "@/components/ConsentBanner";
 
-export type Language = 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
-
-const supportedLangs: Language[] = ['fr', 'en', 'es', 'it', 'pt', 'zh', 'ar'];
-const STORAGE_KEY = 'shapemarket-language';
+export type { Language } from "@/lib/i18n";
 
 const Index = () => {
-  const [currentLang, setCurrentLang] = useState<Language>('fr');
+  const { lang } = useParams();
+  const navigate = useNavigate();
+  const location = useLocation();
 
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const urlLang = params.get('lang') as Language;
-    const storedLang = localStorage.getItem(STORAGE_KEY) as Language | null;
-    const initialLang = supportedLangs.includes(urlLang) ? urlLang : supportedLangs.includes(storedLang) ? storedLang : 'fr';
-    setCurrentLang(initialLang);
-  }, []);
+  // Unknown language in the URL (e.g. old /it or /ar links): send to the detected language.
+  if (!isLanguage(lang)) {
+    return <Navigate to={`/${detectLanguage()}/${location.hash}`} replace />;
+  }
+  const currentLang: Language = lang;
 
-  const handleLanguageChange = (lang: Language) => {
-    setCurrentLang(lang);
-    localStorage.setItem(STORAGE_KEY, lang);
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    const params = new URLSearchParams(window.location.search);
-    params.set('lang', lang);
-    window.history.replaceState({}, '', `${window.location.pathname}?${params.toString()}`);
+  const handleLanguageChange = (newLang: Language) => {
+    try {
+      localStorage.setItem(STORAGE_KEY, newLang);
+    } catch {
+      /* storage unavailable */
+    }
+    navigate(`/${newLang}/${window.location.hash}`);
   };
 
+  return <LanguagePage currentLang={currentLang} onLanguageChange={handleLanguageChange} />;
+};
+
+const LanguagePage = ({
+  currentLang,
+  onLanguageChange,
+}: {
+  currentLang: Language;
+  onLanguageChange: (lang: Language) => void;
+}) => {
   useEffect(() => {
-    document.documentElement.lang = currentLang;
-    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.lang = htmlLang(currentLang);
+    document.title = languages[currentLang].title;
   }, [currentLang]);
 
-  const isRTL = currentLang === 'ar';
-
   return (
-    <div className="min-h-screen" dir={isRTL ? 'rtl' : 'ltr'}>
-      <Navigation currentLang={currentLang} onLanguageChange={handleLanguageChange} />
+    <div className="min-h-screen">
+      <Navigation currentLang={currentLang} onLanguageChange={onLanguageChange} />
       <Hero currentLang={currentLang} />
       <Introduction currentLang={currentLang} />
       <SavoirFaire currentLang={currentLang} />

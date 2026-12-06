@@ -1,9 +1,10 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import approachDesign from "@/assets/approach-design.jpg";
 import approachSourcing from "@/assets/fabric-rolls-sourcing-sharp.jpg";
 import approachProduction from "@/assets/approach-production.jpg";
 interface SavoirFaireProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 const SavoirFaire = ({
   currentLang
@@ -81,25 +82,6 @@ const SavoirFaire = ({
         imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
       }]
     },
-    it: {
-      title: "Il Nostro Approccio",
-      concepts: [{
-        title: "Design e Sviluppo Prodotto",
-        description: "Aiutiamo le aziende a ottimizzare i processi e massimizzare la creazione di valore.",
-        image: approachDesign,
-        imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
-      }, {
-        title: "Approvvigionamento Materiali e Prodotti",
-        description: "Selezione rigorosa con partner chiave per garantire la qualità e soddisfare i requisiti eco-responsabili.",
-        image: approachSourcing,
-        imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
-      }, {
-        title: "Gestione Produzione e Logistica",
-        description: "Monitoraggio e coordinamento per garantire l'eccellenza in ogni fase, dalla produzione alla consegna.",
-        image: approachProduction,
-        imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
-      }]
-    },
     pt: {
       title: "Nossa Abordagem",
       concepts: [{
@@ -138,25 +120,6 @@ const SavoirFaire = ({
         imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
       }]
     },
-    ar: {
-      title: "نهجنا",
-      concepts: [{
-        title: "تصميم وتطوير المنتجات",
-        description: "مساعدة الشركات على تحسين العمليات وتعظيم خلق القيمة.",
-        image: approachDesign,
-        imageAlt: "Fashion design sketches and product development process - creative studio workspace Paris"
-      }, {
-        title: "توريد المواد والمنتجات",
-        description: "اختيار دقيق مع شركاء رئيسيين لضمان الجودة وتلبية متطلبات المسؤولية البيئية.",
-        image: approachSourcing,
-        imageAlt: "Premium fabric rolls sourcing - luxury textile selection for haute couture fashion Paris"
-      }, {
-        title: "إدارة الإنتاج والخدمات اللوجستية",
-        description: "المراقبة والتنسيق لضمان التميز في كل مرحلة، من الإنتاج إلى التسليم.",
-        image: approachProduction,
-        imageAlt: "Fashion production management and quality control - professional garment manufacturing Paris"
-      }]
-    }
   };
   const t = translations[currentLang];
   return <section id="savoir-faire" ref={sectionRef} className="py-16 bg-secondary scroll-mt-20">

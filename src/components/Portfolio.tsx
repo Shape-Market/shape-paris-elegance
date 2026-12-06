@@ -1,10 +1,11 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import portfolioOuterwear from "@/assets/portfolio-outerwear.jpg";
 import portfolioKnitwear from "@/assets/portfolio-knitwear.jpg";
 import portfolioTechwear from "@/assets/portfolio-techwear.jpg";
 
 interface PortfolioProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Portfolio = ({ currentLang }: PortfolioProps) => {
@@ -101,30 +102,6 @@ const Portfolio = ({ currentLang }: PortfolioProps) => {
         }
       ]
     },
-    it: {
-      title: "Progetti",
-      subtitle: "Una selezione di progetti che mostrano il nostro know-how applicato a brief esigenti.",
-      projects: [
-        {
-          title: "Outerwear Premium",
-          description: "Sviluppo di una linea di cappotti e giacche di alta gamma per una casa parigina, dal primo schizzo alla produzione finale.",
-          image: portfolioOuterwear,
-          imageAlt: "Cappotto outerwear premium in lana, progetto Shape Market"
-        },
-        {
-          title: "Maglieria Tecnica",
-          description: "Creazione di pezzi in maglieria tecnica senza cuciture, padroneggiando calibri da 3 a 18 per finiture precise.",
-          image: portfolioKnitwear,
-          imageAlt: "Texture di maglieria tecnica senza cuciture, progetto Shape Market"
-        },
-        {
-          title: "Techwear Innovativa",
-          description: "Progettazione di pezzi techwear che combinano tessuti tecnici, rilievo 3D e taglio laser per risultati unici.",
-          image: portfolioTechwear,
-          imageAlt: "Tessuto techwear tecnico con rilievo 3D, progetto Shape Market"
-        }
-      ]
-    },
     pt: {
       title: "Projetos",
       subtitle: "Uma seleção de projetos que demonstram nosso know-how aplicado a briefs exigentes.",
@@ -173,30 +150,6 @@ const Portfolio = ({ currentLang }: PortfolioProps) => {
         }
       ]
     },
-    ar: {
-      title: "المشاريع",
-      subtitle: "اختيار من المشاريع التي تُظهر خبرتنا المُطبقة على متطلبات صارمة.",
-      projects: [
-        {
-          title: "الملابس الخارجية الفاخرة",
-          description: "تطوير خط معاطف وسترات فاخرة لدار باريسية، من أول رسمة إلى الإنتاج النهائي.",
-          image: portfolioOuterwear,
-          imageAlt: "معطف خارجي فاخر من الصوف، مشروع Shape Market"
-        },
-        {
-          title: "التريكو التقني",
-          description: "إنشاء قطع تريكو تقنية بدون طبقات، مع إتقان الغرز من 3 إلى 18 لحصول على تشطيبات دقيقة.",
-          image: portfolioKnitwear,
-          imageAlt: "نسيج تريكو تقني بدون طبقات، مشروع Shape Market"
-        },
-        {
-          title: "الملابس التقنية المبتكرة",
-          description: "تصميم قطع تقنية تجمع بين الأنسجة التقنية والنقش ثلاثي الأبعاد والقطع بالليزر لنتائج فريدة.",
-          image: portfolioTechwear,
-          imageAlt: "قماش تقني بنقش ثلاثي الأبعاد، مشروع Shape Market"
-        }
-      ]
-    }
   };
 
   const t = translations[currentLang];

@@ -29,8 +29,6 @@ jobs:
         env:
           # Preview on github.io. Change to "/" when shapemarket.fr points to GitHub Pages.
           BASE_PATH: /shape-paris-elegance/
-      - name: SPA fallback
-        run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

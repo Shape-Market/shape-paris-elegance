@@ -1,10 +1,11 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import outerwearImg from "@/assets/selection-outerwear.jpg";
 import knitwearImg from "@/assets/selection-knitwear.jpg";
 import techwearImg from "@/assets/selection-techwear.jpg";
 
 interface SelectionProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Selection = ({ currentLang }: SelectionProps) => {
@@ -110,33 +111,6 @@ const Selection = ({ currentLang }: SelectionProps) => {
         }
       ]
     },
-    it: {
-      title: "La Nostra Selezione",
-      subtitle: "Una selezione di capi contemporanei e senza tempo — sempre in sintonia con il presente",
-      categories: [
-        {
-          name: "Outerwear",
-          description: "Specialisti in outerwear premium, trasformiamo i vostri design in capi eccezionali. Grazie alla nostra esperienza, ogni modello è realizzato con precisione, qualità e fedele ai vostri standard.",
-          image: outerwearImg,
-          imageAlt: "Luxury outerwear collection - premium coats and jackets haute couture Paris fashion",
-          type: "image"
-        },
-        {
-          name: "Knitwear",
-          description: "Padroneggiando calibri da 3 a 18, maglieria tecnica con texture sempre più innovative e senza cuciture, spingiamo i confini tecnici per dare vita alla vostra creatività.",
-          image: knitwearImg,
-          imageAlt: "Technical knitwear gauge 3-18 - seamless knit fashion production Paris",
-          type: "image"
-        },
-        {
-          name: "Techwear",
-          description: "Combinando tecniche avanzate e tecnologie all'avanguardia, realizziamo i vostri modelli techwear su richiesta. Associazione di materiali contrastanti, rilievo 3D, taglio laser o tessitura tecnica termica: ogni capo offre possibilità tecniche inedite per concretizzare le vostre idee più ambiziose.",
-          image: techwearImg,
-          imageAlt: "Techwear technical fashion - innovative fabric technology and 3D embossing Paris",
-          type: "image"
-        }
-      ]
-    },
     pt: {
       title: "Nossa Seleção",
       subtitle: "Uma seleção de peças contemporâneas e atemporais — sempre em sintonia com o presente",
@@ -191,33 +165,6 @@ const Selection = ({ currentLang }: SelectionProps) => {
         }
       ]
     },
-    ar: {
-      title: "تشكيلتنا",
-      subtitle: "مجموعة من القطع المعاصرة والخالدة — دائماً في تناغم مع الحاضر",
-      categories: [
-        {
-          name: "الملابس الخارجية",
-          description: "متخصصون في الملابس الخارجية الفاخرة، نحول تصاميمكم إلى قطع استثنائية. بفضل خبرتنا، يتم تنفيذ كل موديل بدقة وجودة عالية وفقاً لمعاييركم.",
-          image: outerwearImg,
-          imageAlt: "Luxury outerwear collection - premium coats and jackets haute couture Paris fashion",
-          type: "image"
-        },
-        {
-          name: "التريكو",
-          description: "نتقن الغرز من 3 إلى 18، والتريكو التقني بأنسجة مبتكرة باستمرار والبناء السلس، ندفع الحدود التقنية لإحياء إبداعاتكم.",
-          image: knitwearImg,
-          imageAlt: "Technical knitwear gauge 3-18 - seamless knit fashion production Paris",
-          type: "image"
-        },
-        {
-          name: "الملابس التقنية",
-          description: "نجمع بين التقنيات المتقدمة والتكنولوجيا المتطورة لإنشاء موديلات الملابس التقنية حسب الطلب. مزيج من المواد المتباينة، والنقش ثلاثي الأبعاد، والقطع بالليزر أو النسيج الحراري التقني: كل قطعة تقدم إمكانيات تقنية غير مسبوقة لتحقيق أفكاركم الأكثر طموحاً.",
-          image: techwearImg,
-          imageAlt: "Techwear technical fashion - innovative fabric technology and 3D embossing Paris",
-          type: "image"
-        }
-      ]
-    }
   };
 
   const t = translations[currentLang];

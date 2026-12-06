@@ -1,7 +1,8 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 
 interface ExpertiseProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Expertise = ({ currentLang }: ExpertiseProps) => {
@@ -56,16 +57,6 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       ],
       description: "Con más de 15 años en moda de alta gama, Shape Market está completamente verticalizado — desde el diseño hasta la producción — garantizando un control de calidad completo."
     },
-    it: {
-      title: "La Nostra Competenza",
-      subtitle: "Eccellenza e Tradizione",
-      stats: [
-        { number: "15+", label: "Anni di Esperienza" },
-        { number: "100%", label: "Verticalizzato" },
-        { number: "Innovazione", label: "Prodotto" }
-      ],
-      description: "Con oltre 15 anni nella moda di alta gamma, Shape Market è completamente verticalizzato — dal design alla produzione — garantendo un controllo qualità completo."
-    },
     pt: {
       title: "Nossa Experiência",
       subtitle: "Excelência e Tradição",
@@ -86,16 +77,6 @@ const Expertise = ({ currentLang }: ExpertiseProps) => {
       ],
       description: "凭借在高端时尚领域超过15年的经验，Shape Market实现了从设计到生产的完全垂直整合，确保全程质量控制。"
     },
-    ar: {
-      title: "خبرتنا",
-      subtitle: "التميز والتقاليد",
-      stats: [
-        { number: "15+", label: "سنوات الخبرة" },
-        { number: "100%", label: "تكامل عمودي" },
-        { number: "ابتكار", label: "المنتج" }
-      ],
-      description: "مع أكثر من 15 عاماً في مجال الأزياء الراقية، تتمتع Shape Market بهيكل متكامل عمودياً بالكامل، مما يضمن التتبع الدقيق من التصميم إلى الإنتاج."
-    }
   };
 
   const t = translations[currentLang];

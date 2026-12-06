@@ -1,3 +1,4 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import { Mail, MapPin, Clock, Send, CheckCircle } from "lucide-react";
 import { useForm } from "react-hook-form";
@@ -7,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 interface ContactProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 interface FormData {
@@ -107,28 +108,6 @@ const Contact = ({ currentLang }: ContactProps) => {
         mailSubject: "Solicitud de contacto Shape Market"
       }
     },
-    it: {
-      title: "Contattaci",
-      subtitle: "Per appuntamenti o richieste",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 Parigi" },
-        { icon: Clock, text: "Lunedì - Venerdì: 9h - 20h" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ],
-      form: {
-        name: "Nome",
-        email: "Email",
-        subject: "Oggetto",
-        message: "Messaggio",
-        submit: "Invia",
-        nameError: "Inserisci il tuo nome",
-        emailError: "Inserisci un'email valida",
-        subjectError: "Inserisci un oggetto",
-        messageError: "Il messaggio deve contenere almeno 20 caratteri",
-        success: "Grazie per il tuo messaggio. Ti ricontatteremo presto.",
-        mailSubject: "Richiesta di contatto Shape Market"
-      }
-    },
     pt: {
       title: "Contate-nos",
       subtitle: "Para agendamentos ou consultas",
@@ -173,28 +152,6 @@ const Contact = ({ currentLang }: ContactProps) => {
         mailSubject: "Shape Market 联系请求"
       }
     },
-    ar: {
-      title: "اتصل بنا",
-      subtitle: "للمواعيد أو الاستفسارات",
-      details: [
-        { icon: MapPin, text: "110 Rue Réaumur, 75002 باريس" },
-        { icon: Clock, text: "الاثنين - الجمعة: 9 صباحاً - 8 مساءً" },
-        { icon: Mail, text: "contact@shapemarket.fr" }
-      ],
-      form: {
-        name: "الاسم",
-        email: "البريد الإلكتروني",
-        subject: "الموضوع",
-        message: "الرسالة",
-        submit: "إرسال",
-        nameError: "الرجاء إدخال اسمك",
-        emailError: "الرجاء إدخال بريد إلكتروني صحيح",
-        subjectError: "الرجاء إدخال الموضوع",
-        messageError: "يجب أن تحتوي الرسالة على 20 حرفاً على الأقل",
-        success: "شكراً لرسالتك. سنتواصل معك قريباً.",
-        mailSubject: "طلب تواصل مع Shape Market"
-      }
-    }
   };
 
   const t = translations[currentLang];

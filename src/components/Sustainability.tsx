@@ -1,7 +1,8 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 
 interface SustainabilityProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 
 const Sustainability = ({ currentLang }: SustainabilityProps) => {
@@ -48,12 +49,6 @@ const Sustainability = ({ currentLang }: SustainabilityProps) => {
       environmental: "Medio Ambiente",
       social: "Social y Ética"
     },
-    it: {
-      title: "Sviluppo Sostenibile",
-      text: "Le nostre fabbriche partner si impegnano a produrre in modo responsabile e rigoroso, privilegiando materiali sostenibili e una produzione artigianale in piccole serie. Attraverso le loro principali certificazioni internazionali, garantiscono qualità, tracciabilità e rispetto dell'ambiente. Assicurano inoltre condizioni di lavoro sicure, etiche ed eque, riflettendo un impegno duraturo verso l'eccellenza e la responsabilità nella produzione di prêt-à-porter di lusso.",
-      environmental: "Ambiente",
-      social: "Sociale ed Etica"
-    },
     pt: {
       title: "Desenvolvimento Sustentável",
       text: "Nossas fábricas parceiras estão comprometidas em produzir de forma responsável e rigorosa, priorizando materiais sustentáveis e fabricação artesanal em pequenas séries. Através de suas principais certificações internacionais, garantem qualidade, rastreabilidade e respeito ao meio ambiente. Também asseguram condições de trabalho seguras, éticas e justas, refletindo um compromisso duradouro com a excelência e responsabilidade na produção de prêt-à-porter de luxo.",
@@ -66,12 +61,6 @@ const Sustainability = ({ currentLang }: SustainabilityProps) => {
       environmental: "环境",
       social: "社会与道德"
     },
-    ar: {
-      title: "التنمية المستدامة",
-      text: "تلتزم مصانعنا الشريكة بالإنتاج المسؤول والصارم، مع إعطاء الأولوية للمواد المستدامة والتصنيع الحرفي بدفعات صغيرة. من خلال شهاداتها الدولية الرئيسية، تضمن الجودة والتتبع واحترام البيئة. كما تضمن ظروف عمل آمنة وأخلاقية وعادلة، مما يعكس التزاماً دائماً بالتميز والمسؤولية في إنتاج الأزياء الجاهزة الفاخرة.",
-      environmental: "البيئة",
-      social: "الاجتماعي والأخلاقي"
-    }
   };
 
   const t = translations[currentLang];

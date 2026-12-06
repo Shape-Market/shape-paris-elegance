@@ -1,8 +1,9 @@
+import type { Language } from "@/lib/i18n";
 import { useEffect, useState } from "react";
 import heroImage from "@/assets/shape-market-office.svg";
 import heroLogo from "@/assets/logo-update.svg";
 interface HeroProps {
-  currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
+  currentLang: Language;
 }
 const Hero = ({
   currentLang
@@ -27,11 +28,6 @@ const Hero = ({
       headline: "Shape Market — Estudio de Desarrollo de Producto de Moda de Lujo",
       description: "Nacida en París y elaborada con savoir-faire"
     },
-    it: {
-      title: "Shape Market",
-      headline: "Shape Market — Studio di Sviluppo Prodotto Moda di Lusso",
-      description: "Nata a Parigi e creata con savoir-faire"
-    },
     pt: {
       title: "Shape Market",
       headline: "Shape Market — Estúdio de Desenvolvimento de Produto de Moda de Luxo",
@@ -42,11 +38,6 @@ const Hero = ({
       headline: "Shape Market — 奢华时尚产品开发工作室",
       description: "诞生于巴黎，以法式工艺精心打造"
     },
-    ar: {
-      title: "Shape Market",
-      headline: "Shape Market — استوديو تطوير منتجات الأزياء الفاخرة",
-      description: "وُلدت في باريس وصُنعت بالحرفية الفرنسية"
-    }
   };
   const t = translations[currentLang];
   return <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
