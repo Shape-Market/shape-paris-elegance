@@ -218,7 +218,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Demandes de contact",
         paragraphs: [
-          "Le formulaire de contact n'enregistre aucune donnée sur ce site : il prépare un e-mail dans votre propre messagerie, que vous choisissez d'envoyer ou non. Si vous nous écrivez, nous traitons les informations que vous nous communiquez (nom, adresse e-mail, objet, message).",
+          "Ce site ne comporte aucun formulaire et n'enregistre aucune donnée de contact. Si vous nous écrivez par e-mail, nous traitons les informations que vous nous communiquez (notamment nom, adresse e-mail et contenu du message).",
           "Finalité : répondre à votre demande et, le cas échéant, préparer une relation commerciale. Base légale : notre intérêt légitime à répondre aux demandes et les mesures précontractuelles prises à votre demande.",
           "Durée de conservation : 3 ans à compter du dernier échange, sauf relation contractuelle ultérieure.",
           "Destinataires : les seules personnes habilitées de Shape Market. Nos e-mails sont hébergés par Google (Google Workspace).",
@@ -261,7 +261,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Contact requests",
         paragraphs: [
-          "The contact form does not store any data on this website: it prepares an email in your own email application, which you choose whether to send. If you write to us, we process the information you provide (name, email address, subject, message).",
+          "This website has no contact form and does not store any contact data. If you email us, we process the information you provide (in particular your name, email address and the content of your message).",
           "Purpose: to answer your request and, where relevant, prepare a business relationship. Legal basis: our legitimate interest in answering requests and pre-contractual steps taken at your request.",
           "Retention: 3 years from our last exchange, unless a contractual relationship follows.",
           "Recipients: authorised Shape Market staff only. Our email is hosted by Google (Google Workspace).",
@@ -305,7 +305,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Solicitudes de contacto",
         paragraphs: [
-          "El formulario de contacto no almacena ningún dato en este sitio: prepara un correo electrónico en su propia aplicación de correo, que usted decide enviar o no. Si nos escribe, tratamos la información que nos comunica (nombre, correo electrónico, asunto, mensaje).",
+          "Este sitio no incluye ningún formulario ni almacena datos de contacto. Si nos escribe por correo electrónico, tratamos la información que nos comunica (en particular su nombre, dirección de correo electrónico y el contenido de su mensaje).",
           "Finalidad: responder a su solicitud y, en su caso, preparar una relación comercial. Base jurídica: nuestro interés legítimo en responder a las solicitudes y las medidas precontractuales adoptadas a petición suya.",
           "Plazo de conservación: 3 años desde el último intercambio, salvo relación contractual posterior.",
           "Destinatarios: únicamente el personal autorizado de Shape Market. Nuestro correo electrónico está alojado por Google (Google Workspace).",
@@ -349,7 +349,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Pedidos de contato",
         paragraphs: [
-          "O formulário de contato não armazena nenhum dado neste site: ele prepara um e-mail no seu próprio aplicativo de e-mail, que você decide enviar ou não. Se você nos escrever, tratamos as informações que nos fornecer (nome, e-mail, assunto, mensagem).",
+          "Este site não possui formulário e não armazena dados de contato. Se você nos escrever por e-mail, tratamos as informações que nos fornecer (em especial nome, endereço de e-mail e conteúdo da mensagem).",
           "Finalidade: responder ao seu pedido e, se for o caso, preparar uma relação comercial. Base legal: nosso interesse legítimo em responder aos pedidos e as medidas pré-contratuais tomadas a seu pedido.",
           "Prazo de conservação: 3 anos a partir do último contato, salvo relação contratual posterior.",
           "Destinatários: apenas as pessoas autorizadas da Shape Market. Nosso e-mail é hospedado pelo Google (Google Workspace).",
@@ -393,7 +393,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "联系请求",
         paragraphs: [
-          "联系表单不会在本网站存储任何数据：它会在您自己的邮件应用中生成一封邮件，由您决定是否发送。如您与我们联系，我们将处理您提供的信息（姓名、电子邮箱、主题、留言）。",
+          "本网站不设联系表单，也不存储任何联系数据。如您通过电子邮件与我们联系，我们将处理您提供的信息（尤其是姓名、电子邮箱及邮件内容）。",
           "目的：回复您的请求，并在适用时建立业务关系。法律依据：我们回复请求的合法利益，以及应您要求采取的合同前措施。",
           "保存期限：自最后一次往来起 3 年，后续建立合同关系的除外。",
           "接收方：仅限 Shape Market 授权人员。我们的电子邮件由 Google（Google Workspace）托管。",

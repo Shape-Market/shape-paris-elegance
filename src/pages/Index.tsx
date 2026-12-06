@@ -9,7 +9,6 @@ import SavoirFaire from "@/components/SavoirFaire";
 import Selection from "@/components/Selection";
 import Expertise from "@/components/Expertise";
 import Partners from "@/components/Partners";
-import Portfolio from "@/components/Portfolio";
 import Sustainability from "@/components/Sustainability";
 import Showroom from "@/components/Showroom";
 import Contact from "@/components/Contact";
@@ -62,7 +61,6 @@ const LanguagePage = ({
       <Selection currentLang={currentLang} />
       <Expertise currentLang={currentLang} />
       <Partners currentLang={currentLang} />
-      <Portfolio currentLang={currentLang} />
       <Sustainability currentLang={currentLang} />
       <Showroom currentLang={currentLang} />
       <Contact currentLang={currentLang} />

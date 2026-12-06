@@ -24,7 +24,6 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Expertise",
       partners: "Nos Partenaires",
-      portfolio: "Réalisations",
       studio: "Studio",
       contact: "Contact"
     },
@@ -37,7 +36,6 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Expertise",
       partners: "Our Partners",
-      portfolio: "Projects",
       studio: "Studio",
       contact: "Contact"
     },
@@ -50,7 +48,6 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Experiencia",
       partners: "Nuestros Socios",
-      portfolio: "Proyectos",
       studio: "Estudio",
       contact: "Contacto"
     },
@@ -63,7 +60,6 @@ const Navigation = ({
       techwear: "Techwear",
       expertise: "Experiência",
       partners: "Nossos Parceiros",
-      portfolio: "Projetos",
       studio: "Estúdio",
       contact: "Contato"
     },
@@ -76,7 +72,6 @@ const Navigation = ({
       techwear: "科技服装",
       expertise: "专业能力",
       partners: "我们的合作伙伴",
-      portfolio: "项目案例",
       studio: "工作室",
       contact: "联系我们"
     },
@@ -94,9 +89,7 @@ const Navigation = ({
   }, {
     label: t.partners,
     href: "#partners"
-  }, {
-    label: t.portfolio,
-    href: "#portfolio"
+
   }, {
     label: currentLang === 'fr' ? 'Durabilité' : currentLang === 'en' ? 'Sustainability' : currentLang === 'es' ? 'Sostenibilidad' : currentLang === 'pt' ? 'Sustentabilidade' : '可持续性',
     href: "#sustainability"
