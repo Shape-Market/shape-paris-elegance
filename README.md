@@ -1,73 +1,70 @@
-# Welcome to your Lovable project
+# shape-paris-elegance
 
-## Project info
+DESIGN PROMPT (for Lovable’s Design field)
 
-**URL**: https://lovable.dev/projects/067deda1-727e-4c0e-b553-d5a5f134de7a
+Create a minimalist and elegant website design for Shape Market, a Paris-based company specializing in women’s luxury fashion.
 
-## How can I edit this code?
+Design goals: Convey sophistication, craftsmanship, and timeless Parisian style. The visual identity should feel high-end and understated.
 
-There are several ways of editing your application.
+Style guide:
 
-**Use Lovable**
+Aesthetic: Minimalist, clean, and luxurious — inspired by brands like Céline, The Row, and Loro Piana.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/067deda1-727e-4c0e-b553-d5a5f134de7a) and start prompting.
+Colors: Black, white, and shades of grey only. Use strong contrast and texture to emphasize materials and depth.
 
-Changes made via Lovable will be committed automatically to this repo.
+Typography: Elegant serif font (Didot or Playfair Display) for headings + modern sans-serif (Helvetica Neue, Lato) for body text.
 
-**Use your preferred IDE**
+Imagery: Use high-quality black-and-white photos or muted color tones showing craftsmanship, fabrics, and Parisian scenes.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Layout: Generous white space, centered sections, clean grid, and soft motion animations.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Navigation: Simple top bar with: Home | Savoir-Faire | Selection | Expertise | Showroom | Contact | [Language selector].
 
-Follow these steps:
+Responsive: Fully responsive for mobile, tablet, and desktop.
+
+Performance: Fast-loading, optimized images, SEO-ready structure, and automatic HTTPS (SSL).
+
+Visual features:
+
+Hero section with large imagery or video loop showing artisans at work.
+
+Grid layout for product categories (Double Face, Simple Face, Leather/Suede, Knitwear, Seamless).
+
+Map or elegant Parisian background photo in the “Location” section.
+
+Subtle scroll-triggered fade-in animations for text and images.
+
+Additional visual directions:
+
+Combine black-and-white imagery with a few muted greys or beige tones for warmth.
+
+Use fine-line dividers and thin borders for elegance.
+
+Maintain visual harmony between text and imagery — prioritize balance, not clutter.
+
+Languages: French, English, and Spanish. Include a visible multilingual switcher in the header.
+
+Overall tone: Refined, feminine, confident, and Parisian. The design should express calm excellence.
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://shape-paris-elegance.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/067deda1-727e-4c0e-b553-d5a5f134de7a).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/067deda1-727e-4c0e-b553-d5a5f134de7a) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
