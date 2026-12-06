@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, migration-github-pages]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -27,8 +27,8 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Preview on github.io. Change to "/" when shapemarket.fr points to GitHub Pages.
-          BASE_PATH: /shape-paris-elegance/
+          # Site served at the root of https://shapemarket.fr
+          BASE_PATH: /
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
