@@ -221,7 +221,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
           "Ce site ne comporte aucun formulaire et n'enregistre aucune donnée de contact. Si vous nous écrivez par e-mail, nous traitons les informations que vous nous communiquez (notamment nom, adresse e-mail et contenu du message).",
           "Finalité : répondre à votre demande et, le cas échéant, préparer une relation commerciale. Base légale : notre intérêt légitime à répondre aux demandes et les mesures précontractuelles prises à votre demande.",
           "Durée de conservation : 3 ans à compter du dernier échange, sauf relation contractuelle ultérieure.",
-          "Destinataires : les seules personnes habilitées de Shape Market. Nos e-mails sont hébergés par Google (Google Workspace).",
+          "Destinataires : les seules personnes habilitées de Shape Market. Nos e-mails sont hébergés par Google (Google Workspace) et Microsoft (Microsoft 365).",
         ],
       },
       {
@@ -235,7 +235,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Hébergement et transferts hors de l'Union européenne",
         paragraphs: [
-          "Le site est hébergé par GitHub, Inc. (États-Unis), qui peut traiter des données techniques de connexion (adresse IP, navigateur) pour assurer la sécurité et le bon fonctionnement du service. Google LLC (États-Unis) intervient pour la mesure d'audience et la messagerie.",
+          "Le site est hébergé par GitHub, Inc. (États-Unis), qui peut traiter des données techniques de connexion (adresse IP, navigateur) pour assurer la sécurité et le bon fonctionnement du service. Google LLC (États-Unis) intervient pour la mesure d'audience et la messagerie, et Microsoft Corporation (États-Unis) pour la messagerie.",
           "Ces transferts sont encadrés par le cadre de protection des données UE-États-Unis (Data Privacy Framework) et, à défaut, par les clauses contractuelles types de la Commission européenne.",
         ],
       },
@@ -264,7 +264,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
           "This website has no contact form and does not store any contact data. If you email us, we process the information you provide (in particular your name, email address and the content of your message).",
           "Purpose: to answer your request and, where relevant, prepare a business relationship. Legal basis: our legitimate interest in answering requests and pre-contractual steps taken at your request.",
           "Retention: 3 years from our last exchange, unless a contractual relationship follows.",
-          "Recipients: authorised Shape Market staff only. Our email is hosted by Google (Google Workspace).",
+          "Recipients: authorised Shape Market staff only. Our email is hosted by Google (Google Workspace) and Microsoft (Microsoft 365).",
         ],
       },
       {
@@ -278,7 +278,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Hosting and transfers outside the European Union",
         paragraphs: [
-          "The website is hosted by GitHub, Inc. (United States), which may process technical connection data (IP address, browser) to keep the service secure and working. Google LLC (United States) provides audience measurement and email.",
+          "The website is hosted by GitHub, Inc. (United States), which may process technical connection data (IP address, browser) to keep the service secure and working. Google LLC (United States) provides audience measurement and email, and Microsoft Corporation (United States) provides email.",
           "These transfers are covered by the EU-US Data Privacy Framework and, failing that, by the European Commission's standard contractual clauses.",
         ],
       },
@@ -308,7 +308,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
           "Este sitio no incluye ningún formulario ni almacena datos de contacto. Si nos escribe por correo electrónico, tratamos la información que nos comunica (en particular su nombre, dirección de correo electrónico y el contenido de su mensaje).",
           "Finalidad: responder a su solicitud y, en su caso, preparar una relación comercial. Base jurídica: nuestro interés legítimo en responder a las solicitudes y las medidas precontractuales adoptadas a petición suya.",
           "Plazo de conservación: 3 años desde el último intercambio, salvo relación contractual posterior.",
-          "Destinatarios: únicamente el personal autorizado de Shape Market. Nuestro correo electrónico está alojado por Google (Google Workspace).",
+          "Destinatarios: únicamente el personal autorizado de Shape Market. Nuestro correo electrónico está alojado por Google (Google Workspace) y Microsoft (Microsoft 365).",
         ],
       },
       {
@@ -322,7 +322,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Alojamiento y transferencias fuera de la Unión Europea",
         paragraphs: [
-          "El sitio está alojado por GitHub, Inc. (Estados Unidos), que puede tratar datos técnicos de conexión (dirección IP, navegador) para garantizar la seguridad y el funcionamiento del servicio. Google LLC (Estados Unidos) interviene para la medición de audiencia y el correo electrónico.",
+          "El sitio está alojado por GitHub, Inc. (Estados Unidos), que puede tratar datos técnicos de conexión (dirección IP, navegador) para garantizar la seguridad y el funcionamiento del servicio. Google LLC (Estados Unidos) interviene para la medición de audiencia y el correo electrónico, y Microsoft Corporation (Estados Unidos) para el correo electrónico.",
           "Estas transferencias están amparadas por el Marco de Privacidad de Datos UE-EE. UU. y, en su defecto, por las cláusulas contractuales tipo de la Comisión Europea.",
         ],
       },
@@ -352,7 +352,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
           "Este site não possui formulário e não armazena dados de contato. Se você nos escrever por e-mail, tratamos as informações que nos fornecer (em especial nome, endereço de e-mail e conteúdo da mensagem).",
           "Finalidade: responder ao seu pedido e, se for o caso, preparar uma relação comercial. Base legal: nosso interesse legítimo em responder aos pedidos e as medidas pré-contratuais tomadas a seu pedido.",
           "Prazo de conservação: 3 anos a partir do último contato, salvo relação contratual posterior.",
-          "Destinatários: apenas as pessoas autorizadas da Shape Market. Nosso e-mail é hospedado pelo Google (Google Workspace).",
+          "Destinatários: apenas as pessoas autorizadas da Shape Market. Nosso e-mail é hospedado pelo Google (Google Workspace) e pela Microsoft (Microsoft 365).",
         ],
       },
       {
@@ -366,7 +366,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "Hospedagem e transferências para fora da União Europeia",
         paragraphs: [
-          "O site é hospedado pela GitHub, Inc. (Estados Unidos), que pode tratar dados técnicos de conexão (endereço IP, navegador) para garantir a segurança e o funcionamento do serviço. O Google LLC (Estados Unidos) atua na medição de audiência e no e-mail.",
+          "O site é hospedado pela GitHub, Inc. (Estados Unidos), que pode tratar dados técnicos de conexão (endereço IP, navegador) para garantir a segurança e o funcionamento do serviço. O Google LLC (Estados Unidos) atua na medição de audiência e no e-mail, e a Microsoft Corporation (Estados Unidos) no e-mail.",
           "Essas transferências são amparadas pelo Data Privacy Framework UE-EUA e, na falta dele, pelas cláusulas contratuais padrão da Comissão Europeia.",
         ],
       },
@@ -396,7 +396,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
           "本网站不设联系表单，也不存储任何联系数据。如您通过电子邮件与我们联系，我们将处理您提供的信息（尤其是姓名、电子邮箱及邮件内容）。",
           "目的：回复您的请求，并在适用时建立业务关系。法律依据：我们回复请求的合法利益，以及应您要求采取的合同前措施。",
           "保存期限：自最后一次往来起 3 年，后续建立合同关系的除外。",
-          "接收方：仅限 Shape Market 授权人员。我们的电子邮件由 Google（Google Workspace）托管。",
+          "接收方：仅限 Shape Market 授权人员。我们的电子邮件由 Google（Google Workspace）和 Microsoft（Microsoft 365）托管。",
         ],
       },
       {
@@ -410,7 +410,7 @@ export const privacyPolicy: Record<Language, LegalDoc> = {
       {
         heading: "托管及向欧盟以外地区的传输",
         paragraphs: [
-          "本网站由 GitHub, Inc.（美国）托管，其可能为保障服务安全与正常运行而处理技术连接数据（IP 地址、浏览器）。Google LLC（美国）提供访问统计和电子邮件服务。",
+          "本网站由 GitHub, Inc.（美国）托管，其可能为保障服务安全与正常运行而处理技术连接数据（IP 地址、浏览器）。Google LLC（美国）提供访问统计和电子邮件服务，Microsoft Corporation（美国）提供电子邮件服务。",
           "上述传输受欧盟-美国数据隐私框架（Data Privacy Framework）保护，如不适用，则受欧盟委员会标准合同条款保护。",
         ],
       },
