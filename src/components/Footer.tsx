@@ -1,5 +1,8 @@
 import type { Language } from "@/lib/i18n";
+import { Link } from "react-router-dom";
 import logoImage from "@/assets/logo-update.svg";
+import { legalUi } from "@/lib/legalContent";
+import { OPEN_CONSENT_EVENT } from "@/components/ConsentBanner";
 
 interface FooterProps {
   currentLang: Language;
@@ -54,6 +57,21 @@ const Footer = ({ currentLang }: FooterProps) => {
         <div className="text-center font-body text-sm text-muted-foreground">
           © {currentYear} Shape Market. {t.rights}.
         </div>
+        <nav className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 font-body text-sm text-muted-foreground">
+          <Link to={`/${currentLang}/legal`} className="hover:text-foreground transition-colors">
+            {legalUi[currentLang].legal}
+          </Link>
+          <Link to={`/${currentLang}/privacy`} className="hover:text-foreground transition-colors">
+            {legalUi[currentLang].privacy}
+          </Link>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
+            className="hover:text-foreground transition-colors"
+          >
+            {legalUi[currentLang].manageCookies}
+          </button>
+        </nav>
       </div>
     </footer>
   );

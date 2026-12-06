@@ -39,6 +39,17 @@ const page = (lang) => {
 for (const lang of codes) {
   mkdirSync(`dist/${lang}`, { recursive: true });
   writeFileSync(`dist/${lang}/index.html`, page(lang));
+  // Legal notice and privacy policy: real entry pages so they load directly (no 404).
+  for (const [slug, key] of [["legal", "legalTitle"], ["privacy", "privacyTitle"]]) {
+    const title = `${languages[lang][key]} | Shape Market`;
+    let html = page(lang)
+      .replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
+      .replace(`<link rel="canonical" href="${SITE}/${lang}/" />`, `<link rel="canonical" href="${SITE}/${lang}/${slug}/" />`)
+      .replace(alternates, codes.map((c) => `    <link rel="alternate" hreflang="${languages[c].hreflang}" href="${SITE}/${c}/${slug}/" />`).join("\n"));
+    html = setMeta(html, "property", "og:url", `${SITE}/${lang}/${slug}/`);
+    mkdirSync(`dist/${lang}/${slug}`, { recursive: true });
+    writeFileSync(`dist/${lang}/${slug}/index.html`, html);
+  }
 }
 // Root page: language-neutral entry point (redirects in the browser), with hreflang links.
 writeFileSync("dist/index.html", template.replace("</head>", `${alternates}\n  </head>`));

@@ -4,34 +4,44 @@
     "hreflang": "fr",
     "ogLocale": "fr_FR",
     "title": "Shape Market | Sourcing de tissus et studio de design mode à Paris",
-    "description": "Shape Market, studio parisien de sourcing de tissus et de design mode : outerwear de luxe, maille technique et techwear. Plus de 15 ans d'expertise haute couture. Showroom rue Réaumur, Paris 2e."
+    "description": "Shape Market, studio parisien de sourcing de tissus et de design mode : outerwear de luxe, maille technique et techwear. Plus de 15 ans d'expertise haute couture. Showroom rue Réaumur, Paris 2e.",
+    "legalTitle": "Mentions légales",
+    "privacyTitle": "Politique de confidentialité"
   },
   "en": {
     "htmlLang": "en",
     "hreflang": "en",
     "ogLocale": "en_GB",
     "title": "Shape Market | Fabric Sourcing & Fashion Design Studio in Paris",
-    "description": "Shape Market is a Paris fabric sourcing and fashion design studio: luxury outerwear, technical knitwear and techwear. Over 15 years of haute couture expertise. Showroom on rue Réaumur, Paris 2nd."
+    "description": "Shape Market is a Paris fabric sourcing and fashion design studio: luxury outerwear, technical knitwear and techwear. Over 15 years of haute couture expertise. Showroom on rue Réaumur, Paris 2nd.",
+    "legalTitle": "Legal notice",
+    "privacyTitle": "Privacy policy"
   },
   "es": {
     "htmlLang": "es",
     "hreflang": "es",
     "ogLocale": "es_ES",
     "title": "Shape Market | Abastecimiento de tejidos y estudio de diseño de moda en París",
-    "description": "Shape Market, estudio parisino de abastecimiento de tejidos y diseño de moda: outerwear de lujo, punto técnico y techwear. Más de 15 años de experiencia en alta costura. Showroom en la rue Réaumur, París 2."
+    "description": "Shape Market, estudio parisino de abastecimiento de tejidos y diseño de moda: outerwear de lujo, punto técnico y techwear. Más de 15 años de experiencia en alta costura. Showroom en la rue Réaumur, París 2.",
+    "legalTitle": "Aviso legal",
+    "privacyTitle": "Política de privacidad"
   },
   "pt": {
     "htmlLang": "pt-BR",
     "hreflang": "pt-BR",
     "ogLocale": "pt_BR",
     "title": "Shape Market | Sourcing de tecidos e estúdio de design de moda em Paris",
-    "description": "Shape Market, estúdio parisiense de sourcing de tecidos e design de moda: outerwear de luxo, tricô técnico e techwear. Mais de 15 anos de experiência em alta-costura. Showroom na rue Réaumur, Paris 2."
+    "description": "Shape Market, estúdio parisiense de sourcing de tecidos e design de moda: outerwear de luxo, tricô técnico e techwear. Mais de 15 anos de experiência em alta-costura. Showroom na rue Réaumur, Paris 2.",
+    "legalTitle": "Aviso legal",
+    "privacyTitle": "Política de privacidade"
   },
   "zh": {
     "htmlLang": "zh-Hans",
     "hreflang": "zh-Hans",
     "ogLocale": "zh_CN",
     "title": "Shape Market | 巴黎面料采购与时装设计工作室",
-    "description": "Shape Market 是位于巴黎的面料采购与时装设计工作室，专注于奢华外套、技术针织与机能服装。创始团队拥有逾15年高级定制经验。展厅位于巴黎二区 Réaumur 街。"
+    "description": "Shape Market 是位于巴黎的面料采购与时装设计工作室，专注于奢华外套、技术针织与机能服装。创始团队拥有逾15年高级定制经验。展厅位于巴黎二区 Réaumur 街。",
+    "legalTitle": "法律声明",
+    "privacyTitle": "隐私政策"
   }
 }

@@ -67,7 +67,7 @@ const LanguagePage = ({
       <Showroom currentLang={currentLang} />
       <Contact currentLang={currentLang} />
       <Footer currentLang={currentLang} />
-      <ConsentBanner />
+      <ConsentBanner currentLang={currentLang} />
     </div>
   );
 };
