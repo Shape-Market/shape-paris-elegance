@@ -1,6 +1,5 @@
 import type { Language } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
-import partnerFactoryImage from "@/assets/building-partenaire-v2.jpg";
 interface PartnersProps {
   currentLang: Language;
 }
@@ -54,11 +53,10 @@ const Partners = ({
     },
   };
   const t = translations[currentLang];
-  return <section id="partners" ref={sectionRef} className={`py-20 md:py-28 bg-background transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
+  return <section id="partners" ref={sectionRef} className={`pt-20 md:pt-44 lg:pt-52 pb-20 md:pb-28 bg-background transition-opacity duration-1000 scroll-mt-20 ${isVisible ? 'opacity-100 animate-fade-in' : 'opacity-0'}`}>
       <div className="container mx-auto px-6 lg:px-12">
-        <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 md:gap-12 lg:gap-16">
-          {/* Text Content - Left Side */}
-          <div className="w-full sm:w-1/2 flex flex-col justify-center">
+        <div className="flex flex-col">
+          <div className="w-full max-w-4xl flex flex-col justify-center">
             <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 tracking-tight">
               {t.title}
             </h2>
@@ -71,18 +69,6 @@ const Partners = ({
                   </p>
                 </li>)}
             </ul>
-          </div>
-
-          <div className="w-full sm:w-1/2">
-            <div className="aspect-[3/4] overflow-hidden bg-secondary/50 border border-border group luxury-hover h-full relative">
-              <img 
-                src={partnerFactoryImage} 
-                alt={t.imageAlt}
-                className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 contrast-[1.1] brightness-[0.95]"
-              />
-              {/* Subtle overlay to reduce logo visibility */}
-              <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-transparent pointer-events-none" />
-            </div>
           </div>
         </div>
       </div>
