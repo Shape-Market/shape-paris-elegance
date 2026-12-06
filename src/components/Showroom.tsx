@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import parisImage from "@/assets/paris-reaumur-bw.jpg";
-import studioInterior1 from "@/assets/studio-interior-1.png";
-import studioInterior2 from "@/assets/studio-interior-2.png";
+import studioInterior1 from "@/assets/studio-interior-1.jpg";
+import studioInterior2 from "@/assets/studio-interior-2.jpg";
 
 interface ShowroomProps {
   currentLang: 'fr' | 'en' | 'es' | 'it' | 'pt' | 'zh' | 'ar';
